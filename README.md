@@ -1,4 +1,4 @@
-# GRAD: Granular Robustness Assessment for Document-level NMT
+# GRAD: Gradient of Representational Adequacy with Degradation for NMT
 
 Evaluation framework for assessing Neural Machine Translation quality across sentence-length buckets using the GRAD-v3 metric.
 
