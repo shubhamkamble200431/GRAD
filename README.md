@@ -6,9 +6,8 @@ Translation quality degradation across sentence-length buckets.**
 This repository accompanies the rebuttal materials for GRAD and contains the full
 data-construction, zero-shot-inference, and scoring pipeline used to produce all
 reported numbers: bucketed test-set builders, the multi-model zero-shot batch
-runner, the GRAD-v3 scoring/ablation/statistics scripts, and corpus-level
-reference-metric computation (BLEU, chrF, chrF++, TER, METEOR, COMET, BERTScore,
-BLEURT).
+runner, the GRAD-v3/PMS scoring scripts, and corpus-level reference-metric
+computation (BLEU, chrF, chrF++, TER, METEOR, COMET, BERTScore, BLEURT).
 
 ---
 
@@ -66,48 +65,45 @@ Buckets B1–B10 (10-token bins) are a 2× generalization of the original 5-buck
 windows proportionally rescaled to preserve the same "short buckets scored
 tightly, long buckets scored loosely, first/last 60% used for slope" structure.
 
-`scripts/grad_ablation.py` additionally reports 8 metric variants (GRAD-v1
-through GRAD-univ) isolating the effect of each fix — adaptive SSC, relative
-(mean-normalized) slope, cube-root scaling, language-pair-aware SSC scaling,
-and bidirectional PCS — with bootstrap significance testing on the ranking gaps.
-`scripts/grad_stats.py` reports BLEU/chrF per bucket, Spearman/Kendall rank
-correlation between GRAD and BLEU/chrF, and Wilcoxon/bootstrap pairwise
-significance tests. `scripts/compute_pms.py` reports the Profile Monotonicity
-Score (R² of an OLS fit on the per-bucket G-profile) as an independent
-smoothness diagnostic.
+`scripts/compute_pms.py` reports the Profile Monotonicity Score (R² of an OLS
+fit on the per-bucket G-profile) as an independent smoothness diagnostic.
 
 ## 3. Repository structure
 
 ```
-GRAD_rebuttal/
+GRAD/
 ├── data/
 │   ├── LOW/<pair>/test.<src>, test.<tgt>      1,000 sentences / bucket  (10k total)
 │   ├── MEDIUM/<pair>/test.<src>, test.<tgt>   2,000 sentences / bucket  (20k total)
 │   └── HIGH/<pair>/test.<src>, test.<tgt>     4,000 sentences / bucket  (40k total)
 │
 ├── results/
-│   ├── LOW|MEDIUM|HIGH/<pair>/results_<src3>_<tgt3>_zeroshot/
-│   │   ├── predictions/zeroshot/<model>/<model>_B1..B10.tsv   (id, bucket, role, src, ref, hyp, src_len)
-│   │   ├── zeroshot_<model>.json, zeroshot_scores.tsv, zeroshot_long.tsv
-│   │   └── plots/zeroshot_{bleu,chrfpp,ter}.png
-│   ├── GRAD_RESULTS/<TIER>_<pair>_{grad_scores,ablation,stats,pms}.txt
-│   ├── SUMMARY/all_pairs_zeroshot_{wide,long}.tsv
-│   └── metrices_results/<TIER>/<pair>_metrics.json + all_pairs_metrics_{wide,long}.tsv, summary.txt
+│   └── LOW|MEDIUM|HIGH/<pair>/results_<src3>_<tgt3>_zeroshot/
+│       └── predictions/zeroshot/<model>/<model>_B1..B10.tsv   (id, bucket, role, src, ref, hyp, src_len)
 │
 ├── scripts/
-│   ├── calculate_grad_v3.py     GRAD-v3 score + ranking
-│   ├── grad_ablation.py         8-variant ablation + bootstrap significance
-│   ├── grad_stats.py            BLEU/chrF correlation + significance tests
-│   ├── compute_pms.py           Profile Monotonicity Score
-│   ├── compute_aggregate_metrics.py   corpus-level BLEU/chrF/chrF++/TER/METEOR/COMET/BERTScore/BLEURT
-│   ├── run_all_grad.py          batch runner for the four GRAD scripts, all tiers × pairs
-│   ├── plot_pms.py, generate_summary.py
+│   ├── calculate_grad_v3.py         GRAD-v3 score + ranking
+│   ├── compute_pms.py               Profile Monotonicity Score
+│   ├── compute_bleu_only.py         corpus-level BLEU
+│   ├── compute_chrf_only.py         corpus-level chrF
+│   ├── compute_chrf2_only.py        corpus-level chrF++
+│   ├── compute_ter_only.py          corpus-level TER
+│   ├── compute_meteor_only.py       corpus-level METEOR
+│   ├── compute_comet_only.py        corpus-level COMET
+│   ├── compute_bertscore_only.py    corpus-level BERTScore
+│   ├── compute_bleurt_only.py       corpus-level BLEURT
+│   └── metric_common.py             shared I/O helpers for the compute_*_only scripts
 │
 ├── pairs_config.yaml            per-pair, per-tier language/model configuration
 ├── run_batch.py                 zero-shot batch runner (resume-safe, OOM-safe)
 ├── preprocess_all.py            WMT parquet → bucketed LOW/MEDIUM/HIGH test-set builder
 └── resume_dgx.sh                SLURM job to fill in incomplete runs on a DGX A100
 ```
+
+Only the raw prediction TSVs (`<model>_B1..B10.tsv`) are kept under `results/` —
+per-run scores, JSON dumps, plots, and aggregated/ablation/report outputs are
+not checked in. They are cheap to regenerate from the predictions with the
+scripts in §7 and are intentionally left out to keep the repo lean.
 
 Bucket size targets (LOW=1000, MEDIUM=2000, HIGH=4000 per bucket) follow a
 strict feasibility policy: a pair is only built at a tier if *every* one of its
@@ -144,8 +140,9 @@ partial run.
 ## 6. Setup
 
 ```bash
-pip install torch transformers sacrebleu pandas numpy pyarrow matplotlib pyyaml tqdm
-# optional, for the extra reference metrics in compute_aggregate_metrics.py:
+pip install torch transformers sacrebleu pandas numpy pyarrow pyyaml tqdm
+# optional, for the extra reference metrics (compute_meteor_only.py, compute_comet_only.py,
+# compute_bertscore_only.py, compute_bleurt_only.py):
 pip install nltk unbabel-comet bert-score bleurt
 ```
 
@@ -162,12 +159,30 @@ python run_batch.py                              # everything
 python run_batch.py --pairs en-hi hi-en           # scope to specific pairs
 python run_batch.py --tiers LOW MEDIUM            # scope to specific tiers
 
-# 3. Score with GRAD-v3 + ablation + stats + PMS, for every completed pair/tier
-python scripts/run_all_grad.py
+# 3. Score with GRAD-v3, per pair (reads predictions/zeroshot/<model>/*.tsv under --root)
+python scripts/calculate_grad_v3.py --root results/LOW/en-hi/results_eng_hin_zeroshot --lang-pair en-hi
+python scripts/compute_pms.py       --root results/LOW/en-hi/results_eng_hin_zeroshot --lang-pair en-hi
 
-# 4. Corpus-level reference metrics (BLEU/chrF/chrF++/TER/METEOR/COMET/BERTScore/BLEURT)
-python scripts/compute_aggregate_metrics.py
+# 4. Corpus-level reference metrics, run individually (default: all tiers/pairs/models)
+python scripts/compute_bleu_only.py
+python scripts/compute_chrf_only.py
+python scripts/compute_chrf2_only.py
+python scripts/compute_ter_only.py
+python scripts/compute_meteor_only.py
+python scripts/compute_comet_only.py
+python scripts/compute_bertscore_only.py
+python scripts/compute_bleurt_only.py
+# each accepts --tiers / --pairs / --models / --workers to scope the run, e.g.:
+python scripts/compute_bleu_only.py --tiers LOW --pairs en-hi hi-en
 ```
+
+`calculate_grad_v3.py` and `compute_pms.py` take a `--root` pointing at a
+`results_*_zeroshot/` directory (or explicit `--model-dirs`) and write a
+`<lang-pair>_<split>_grad_scores.txt` / PMS report into `--out-dir`
+(`./grad_results` by default). The `compute_*_only.py` scripts read directly
+from `results/<TIER>/<pair>/results_*_zeroshot/predictions/zeroshot/<model>/*.tsv`
+and write their own `<metric>_scores.txt` / `.tsv` output — pass `--help` to
+any of them for the full flag list.
 
 `run_batch.py` is resume-safe by default: every individual `<model>_B1..B10.tsv`
 is checked before re-running inference, so a killed/OOM'd/interrupted job picks
