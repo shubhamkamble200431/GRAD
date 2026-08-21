@@ -1,0 +1,1001 @@
+id	bucket	role	src	ref	hyp	src_len
+0	B1	test/OOD	Embed preedit text in application window	अनुप्रयोग विंडो में पूर्वसंपादित पाठ अंतःस्थापित करें	अनुप्रयोग विंडो में पूर्व संपादित पाठ शामिल करें	6
+1	B1	test/OOD	Etmadpur	एतमादपुर	इंदिरा गांधी	1
+2	B1	test/OOD	The favourable condition that comes the natural way.	लाभप्रदता की वह स्थिति जो स्वाभाविक रूप से प्राप्त होती हो।	अनुकूल स्थिति जो प्राकृतिक तरीके से आती है।	8
+3	B1	test/OOD	self-possessed	परहेज़गार	आत्मनिर्भरता	1
+4	B1	test/OOD	Especially an investment which yields no profit / Idle investment	विशेष रूप से ऐसा निवेश, जिससे कोई लाभ न हो	विशेष रूप से एक निवेश जो कोई लाभ नहीं लाता / आईडीएल निवेश	10
+5	B1	test/OOD	Segment	खंड	सेगमेंट	1
+6	B1	test/OOD	it came from forms like this,	यह उन प्रलेखित रूपों से आई हैं	इस तरह के तरीकों से आते हैं,	6
+7	B1	test/OOD	To continue please press [ENTER]	जारी रखने के लिए कृपया [ENTER] कुंजी दबाएँ	जारी रखने के लिए कृपया प्रिंट करें [Enter]	5
+8	B1	test/OOD	handlock	हथकड़ी	हस्तमैथुन	1
+9	B1	test/OOD	harm	घाव	नुकसान	1
+10	B1	test/OOD	Kickban *! user @ *. host	किकबैन *! user @*. host	Kickban *! उपयोगकर्ता @ *. होस्ट	6
+11	B1	test/OOD	Odissi is a classical dance form that originated in Orissa.	ओडिसी एक शास्त्रीय नृत्य शैली है जो उड़ीसा में उत्पन्न हुई।	ओडिसी एक क्लासिक नृत्य रूप है जो ओरिसा में उत्पन्न हुआ है।	10
+12	B1	test/OOD	Obama’s channel on YouTube	यूट्यूब पर ओबामा का चैनल	यूट्यूब पर ओबामा का चैनल	4
+13	B1	test/OOD	It is a rare instrument which is found in Sikkim.	यह दुर्लभ वाद्य यंत्र सिक्किम में पाया जाता है।	यह एक दुर्लभ उपकरण है जो सिकिम में पाया जाता है।	10
+14	B1	test/OOD	Somebody whoch is suffering from paralysis of facial muscles.	चेहरे की मांसपेशियों के पक्षाघात से पीड़ित कोई व्यक्ति.	किसी को जोच चेहरे के मांसपेशियों की विघटन से पीड़ित है।	9
+15	B1	test/OOD	In person by paying cash [remember to take your receipt]	व्यक्तिगत रूप से नकद भुगतान द्वारा (इसकी रसीद लेना याद रखें)	व्यक्तिगत रूप से पैसे का भुगतान करके [आपका रिसेप्शन लेने के लिए याद रखें]	10
+16	B1	test/OOD	Something owed to another.	किसी दूसरे से ली गई उधारी।	एक दूसरे को कुछ देना है।	4
+17	B1	test/OOD	I know what a drag it was.	मैं जानता हूं कि मुझे कितनी कठिनाई पड़ती थी।	मुझे पता है कि यह किस तरह का ट्रैक था।	7
+18	B1	test/OOD	Well, b is x to the m, right?	b है Xकी पावर m सही है.?	ठीक है, B x के लिए M है, है ना?	8
+19	B1	test/OOD	two-way	दोतर्फ़ा	2 रास्ते	1
+20	B1	test/OOD	armed services	लश्कर	सशस्त्र सेवाएं	2
+21	B1	test/OOD	the same denominator and that denominator has to be the	और वह हर होगा लघुतम संपरवर्तक	एक ही नामक और एक ही नामक होना चाहिए।	10
+22	B1	test/OOD	power minus nothing there.	कुछ भी नहीं वहाँ शून्य से शक्ति।	वहां शक्ति कम नहीं है।	4
+23	B1	test/OOD	spoken communication	बानी	भाषण संचार	2
+24	B1	test/OOD	This view was based on both literary and archaeological evidence.	यह दृष्टिकोण साहित्यिक और पुरातात्विक दोनों साक्ष्य पर आधारित था।	यह दृष्टिकोण दोनों साहित्यिक और पुरातत्विक सबूतों पर आधारित था।	10
+25	B1	test/OOD	as governors, president - as in many countries -	राज्यपाल, राष्ट्रपति-के रूप में हैं और-	राज्यपाल के रूप में, राष्ट्रपति के रूप में - कई देशों की तरह -	9
+26	B1	test/OOD	tear	अस्र	आँसू	1
+27	B1	test/OOD	KWord WordPerfect Export Filter	केवर्ड वर्डपरफेक्ट निर्यात फ़िल्टरName	KWord WordPerfect निर्यात फ़िल्टर	4
+28	B1	test/OOD	The night was steeped in silence.	फायर एरिया बाहर रात की चुप्पी फैली है।	रात चुप हो गई थी।	6
+29	B1	test/OOD	Print the selected task	चयनित कार्य को छापें	चुने हुए कार्य को प्रिंट करें	4
+30	B1	test/OOD	This release issued at 1840 hrs.	यह विज्ञप्ति 1840 बजे जारी की गई।	यह रिलीज 1840 में जारी की गई थी।	6
+31	B1	test/OOD	Paper Binding: Rs. 345	पेपर बाइंडिंगः मूल्य 345 रुपए	पेपर बंधन: Rs. 345	4
+32	B1	test/OOD	prepare	उतारू होना	तैयारी	1
+33	B1	test/OOD	Set rating to rejected	रेटिंग को अस्वीकृत में सेट करें	रेटिंग से इनकार	4
+34	B1	test/OOD	Calculate expressions	एक्सप्रेशन्स गणना करेंName	अभिव्यक्ति की गणना	2
+35	B1	test/OOD	Flip card	कार्ड पलटें	Flip कार्ड	2
+36	B1	test/OOD	People find it safe to invest in postal certificates.	डाक प्रमाणपत्र में पैसों का निवेश करना लोगों को सुरक्षित लगता है।	लोगों को पोस्टल प्रमाण पत्र में निवेश करने के लिए सुरक्षित लगता है।	9
+37	B1	test/OOD	Pacific / Enderbury	प्रशांत/एंडरबरी	एंडरबरी / Enderbury	3
+38	B1	test/OOD	It is a guidance and a mercy to believers.	और निस्संदह यह तो ईमानवालों के लिए मार्गदर्शन और दयालुता है	यह ईमान वालों के लिए मार्गदर्शन और दयालुता है।	9
+39	B1	test/OOD	No remainder.	शेष नही	कोई शेष नहीं।	2
+40	B1	test/OOD	Take the collection three times weekly or on alternative days.	इसे सप्ताह में तीन बार या एक दिन छोड़कर प्राप्त करें।	सप्ताह में तीन बार या अन्य दिनों में संग्रह लें।	10
+41	B1	test/OOD	B. Schemes applicable to Individuals &amp; Corporates	B. व्यक्तियों और कंपनियों के लिए लागू योजनाए	B. व्यक्तियों और कंपनियों के लिए लागू योजनाएं	7
+42	B1	test/OOD	Most of them are of an ephemeral character.	इनमें से अधिकतर थोड़े दिन ही बहती हैं।	उनमें से अधिकांश एक एफिमरल चरित्र के हैं।	8
+43	B1	test/OOD	And the sun and the moon are brought together,	और सूरज और चाँद इकट्ठा कर दिए जाएँगे	और सूर्य और चंद्रमा एक साथ आते हैं,	9
+44	B1	test/OOD	This is starting to give me chills.	यह मुझे ठंड लग रही देने के लिए शुरू हो रहा है।	यह मुझे ठंड देना शुरू कर रहा है।	7
+45	B1	test/OOD	Record keeper	अभिलेखपाल	रिकॉर्ड गार्ड	2
+46	B1	test/OOD	brainstorm	ज्ञानचक्षु	Brainstorm	1
+47	B1	test/OOD	Tamil literature	तमिल साहित्य का इतिहास	टैमिली साहित्य	2
+48	B1	test/OOD	Ability to create or produce cash through business process.	व्यावसायिक प्रक्रिया द्वारा नकदी के सृजन की योग्यता।	व्यावसायिक प्रक्रिया के माध्यम से नकद बनाने या उत्पादन करने की क्षमता।	9
+49	B1	test/OOD	widow	विधवा	विधवा	1
+50	B1	test/OOD	So fear God and listen to me.	अतः तुम अल्लाह का डर रखो और मेरी आज्ञा मानो	परमेश्वर से डरो और मेरी बात सुनो।	7
+51	B1	test/OOD	Lagenaria siceraria	लौकी	Lagenaria siceraria के बारे में	2
+52	B1	test/OOD	This is the locust.	यह टिड्डी लोकस्ट है।	यह लॉकस्ट है।	4
+53	B1	test/OOD	fir tree	श्रीवासक	आग के पेड़	2
+54	B1	test/OOD	total	योगफल	कुल	1
+55	B1	test/OOD	and second of all,	और दूसरा,	दूसरी बात तो यह है,	4
+56	B1	test/OOD	brazenness	ढीठता	ब्राह्मण	1
+57	B1	test/OOD	teak	सागौन	चाकू	1
+58	B1	test/OOD	Trashiyangste	वाशिंगटनworld. kgm	ट्रांसफर	1
+59	B1	test/OOD	% 1 square zeptometers	raviratlami @aol. inEMAIL OF TRANSLATORS	% 1 वर्ग ज़ेप्टोमीटर	4
+60	B1	test/OOD	Do you really want to carry on with automatic splitting?	क्या आप वाकई किसी स्वचालित विभाजन को ले जाना चाहते हैं?	क्या आप वास्तव में स्वचालित विभाजन के साथ आगे बढ़ना चाहते हैं?	10
+61	B1	test/OOD	Anonymized responses?	बेनाम प्रतिक्रियाओं?	अनाम जवाब?	2
+62	B1	test/OOD	I congratulated the other travellers.	मैंने अन्य यात्रियों को बधाई दी।	मैंने अन्य यात्रियों को बधाई दी।	5
+63	B1	test/OOD	James Faulkner	जेम्स फॉकनर	जेम्स फॉल्कनर	2
+64	B1	test/OOD	diarrhea	विरेचन रोग	डायरी	1
+65	B1	test/OOD	Have an unfavourable opinion.	प्रतिकूल राय व्यक्त करना।	एक अप्रिय राय रखें।	4
+66	B1	test/OOD	you co - opt almost everybody,	आप हर चीज़ में भागिदार हैं,	आप कॉ - लगभग हर किसी को चुनते हैं,	6
+67	B1	test/OOD	close	क़रीबी	बंद	1
+68	B1	test/OOD	Incredible India Bed &amp; Breakfast Guidelines	इनक्रेडिबल इंडिया बेड &amp; ब्रेकफास्ट गाइडलाइन्स	अविश्वसनीय भारत बिस्तर &amp; नाश्ता दिशानिर्देश	6
+69	B1	test/OOD	Nay, but we are deprived!	बल्कि हम वंचित होकर रह गए! "	हाँ, लेकिन हम छूट रहे हैं!	5
+70	B1	test/OOD	By RBI on FEMA	फेमा पर आरबीआई द्वारा	RBI पर FEMA	4
+71	B1	test/OOD	Tool Box	औजार बक्सा	टूल बॉक्स	2
+72	B1	test/OOD	And mind you!	हमें क्या पड़ी है?	और ध्यान रखें!	3
+73	B1	test/OOD	Emperor of India	भारत के सम्राट	भारत के सम्राट	3
+74	B1	test/OOD	contracted	सिमटा	अनुबंधित	1
+75	B1	test/OOD	wetnurse	धाई	नर्सिंग	1
+76	B1	test/OOD	Now he could see her he found her quite pretty.	रोशनी में उसे उसका चेहरा सुन्दर लगा।	अब वह उसे देख सकता था वह उसे काफी सुंदर पाया।	10
+77	B1	test/OOD	The favicon associated to the view, if any	दृश्य में जुड़ा फेविकॉन, यदि कोई है	इस दृष्टिकोण से जुड़े फ़ाइकॉन, यदि कोई	8
+78	B1	test/OOD	Bharat Aluminium Company	बालको	Bharat एल्यूमीनियम कंपनी	3
+79	B1	test/OOD	Qbert	क्यूबर्ट	क्यूबर्ट	1
+80	B1	test/OOD	Financing and supporting Producer Organisations	उत्पादक संगठनों का वित्तपोषण तथा सहायता	उत्पादक संगठनों का वित्तपोषण और समर्थन	5
+81	B1	test/OOD	Get the maximum global ITES investments to Tamil Nadu	तमिलनाडु में अधिकतम वैश्विक आइटीईएस निवेश लेना।	Tamil Nadu में अधिकतम वैश्विक ITES निवेश प्राप्त करें	9
+82	B1	test/OOD	arcmin	आर्कमिन	आर्किटेक्ट	1
+83	B1	test/OOD	Caution low UPS,% s remaining	सावधान कम यूपीएस,% s शेष	सावधानी कम UPS,% s शेष	5
+84	B1	test/OOD	Is it a mountain that possesses feet.	क्या यह दो पैरों वाला कोई पर्वत हैं?	क्या यह एक पहाड़ है जिसके पैर हैं?	7
+85	B1	test/OOD	A ratio between two quantity or amount or measure.	दो मात्राओं, राशियों, या मापों के मध्य अनुपात	दो मात्रा या मात्रा या मात्रा के बीच एक अनुपात।	9
+86	B1	test/OOD	Mangifera indica	पिकबन्धुर	मांसपेशियों का संकेत	2
+87	B1	test/OOD	Join subpaths	उपपथ में शामिल हों	Subway में शामिल हों	2
+88	B1	test/OOD	Local SDL window	स्थानीय SDL विंडो	SDL खिड़की	3
+89	B1	test/OOD	Behold, We shall cast upon you a Weighty Word.	हम अनक़रीब तुम पर एक भारी हुक्म नाज़िल करेंगे इसमें शक़ नहीं कि रात को उठना	(ऐ रसूल) देखो हम तुम्हारे ऊपर एक भारी वचन डाल देंगे	9
+90	B1	test/OOD	* NIX ("\")	* निक्स ("\")	* NIX (\) के लिए	3
+91	B1	test/OOD	The child lived for one full hour.	बच्चा, एक घंटे तक जीवित रहा।	बच्चे एक घंटे तक जीवित रहते थे।	7
+92	B1	test/OOD	And olive - trees and palm - trees	और ज़ैतून और खजूरें	और जैतून - पेड़ और पेड़ - पेड़	8
+93	B1	test/OOD	Suggestions, bug reports	सुझाव, बग रपट	सबूत, बग रिपोर्ट	3
+94	B1	test/OOD	Due date:	समाप्ति तिथि (u):	दो तारीखें :	2
+95	B1	test/OOD	deformity	अविशुद्धि	विकृति	1
+96	B1	test/OOD	NetworkManager permissions	नेटवर्कप्रबंधक अनुमति	नेटवर्क प्रबंधक अनुमति	2
+97	B1	test/OOD	He acts as a general agent of the actress.	वह अभिनेत्री के सामान्य अभिकर्ता के रूप में काम करता है।	वह अभिनेत्री के जनरल एजेंट के रूप में कार्य करता है।	9
+98	B1	test/OOD	pomelo tree	बहुबीज	Pomelo पेड़	2
+99	B1	test/OOD	Saved at {time} {time}	पर संचयित	समय पर बचाए गए	4
+100	B1	test/OOD	was something really unique:	बहुत ही अनोखा थाः	वास्तव में कुछ अद्वितीय था:	4
+101	B1	test/OOD	Kyoto (Prefecture)	à¤¶à¤¿à¤à¥à¤à¤à¤¾ (à¤ªà¥à¤°à¥à¤«à¥à¤à¥à¤à¤°) japan. kgm	क्योटो (Prefecture)	2
+102	B1	test/OOD	Saves water up to 70% compare to flood irrigation.	बाढ़ सिंचाई की तुलना में 70 प्रतिशत तक पानी की बचत।	यह 70% तक पानी की बचत करता है, सूखे के साथ तुलना करता है।	9
+103	B1	test/OOD	unwillingness	अनाकांक्षा	अनजाने में	1
+104	B1	test/OOD	Purify your inner self,	और अपने कपड़े पाक रखो	अपने आंतरिक स्वयं को शुद्ध करें,	4
+105	B1	test/OOD	fancy woman	कोठेवाली	फैंसी महिला	2
+106	B1	test/OOD	crooked	टेढ़ा मेढ़ा	क्रोएशिया	1
+107	B1	test/OOD	Polar ice cap	ध्रुवीय बर्फ टोपी	Polar आइसक्रीम	3
+108	B1	test/OOD	(b) may be withdrawn at any time by the President.	(ख) राष्ट्रपति द्वारा किसी भी समय वापस लिया जा सकेगा।	(b) राष्ट्रपति द्वारा किसी भी समय निकाल दिया जा सकता है।	10
+109	B1	test/OOD	Search base:	खोज आधारः (b)	खोज आधार :	2
+110	B1	test/OOD	Sialadenoncus	लालाग्रन्थ्यर्बुद, लारग्रन्थियों की गिल्टी	सिलेंडर	1
+111	B1	test/OOD	Hephaestus	हैफ़ीस्टस	Hephaestus के लिए	1
+112	B1	test/OOD	everywhere	चारों दिशाओं में	हर जगह	1
+113	B1	test/OOD	We have shown that, and visually, it shows that	हमें पता चला है कि, और नेत्रहीन, यह पता चलता है कि	हमने यह दिखाया है कि, और दृश्य रूप से, यह दिखाता है कि	9
+114	B1	test/OOD	But on an average the area is arid.	पर औसतन रूप से यह क्षेत्र शुष्क है।	लेकिन औसतन, क्षेत्र सूखा है।	8
+115	B1	test/OOD	trounce	डाँटना-डपटना	ट्रांसफर	1
+116	B1	test/OOD	Project Import Assistant	प्रोजेक्ट इंपोर्ट सहायक	परियोजना आयात सहायक	3
+117	B1	test/OOD	& Projection	प्रोजेक्शन (P)	और प्रोजेक्ट	2
+118	B1	test/OOD	Stay with them until the effects have worn off.	उस व्यक्ति के साथ उस समय तक रहिए जब तक सॉल्वैंट्स का असर खत्म न हो जाए	तब तक उनके साथ रहें जब तक कि प्रभाव खत्म न हो जाए।	9
+119	B1	test/OOD	Same-sex marriage	समलैंगिक विवाह	समलैंगिक विवाह	2
+120	B1	test/OOD	Get extensions from	एक्सटेंशन प्राप्त करें यहाँ से	एक्सटेंशन प्राप्त करें	3
+121	B1	test/OOD	torpid	अप्रतिभ	टॉरपिंग	1
+122	B1	test/OOD	Paragraph Format	अनुच्छेद शैली	पैराग्राफ प्रारूप	2
+123	B1	test/OOD	From 1848 to 1869 the islands were left to themselves.	सन् 1848 से 1869 तक ये द्वीप स्वतंत्र छोडऋ दिए गए.	1848 से 1869 तक, द्वीपों को स्वयं छोड़ दिया गया था।	10
+124	B1	test/OOD	Then let us decide that we change the rules.	उस हालत में हम निर्णय कर सकते है कि उन्हें बदला जाए।	फिर हम निर्णय लेते हैं कि हम नियमों को बदल देंगे।	9
+125	B1	test/OOD	Start a New Game	नया खेल प्रारंभ करता है	एक नया खेल शुरू करें	4
+126	B1	test/OOD	An Upper upper extremity in human anatomy	मानव शरीर रचना विज्ञान में सबसे ऊपरी सिरा	मानव एनाटॉमी में ऊपरी ऊपरी अंत	7
+127	B1	test/OOD	locally connected	सॉकेट कनेक्टेड नहीं है	स्थानीय रूप से कनेक्ट	2
+128	B1	test/OOD	2001 Indian Wells Masters	२००१ इंडियन वेल्स मास्टर्स	2001 भारतीय वेल्स मास्टर	4
+129	B1	test/OOD	Certificate import details:	प्रमाणपत्र आयात विवरणः	प्रमाण पत्र आयात विवरण:	3
+130	B1	test/OOD	business	कारबार	व्यापार	1
+131	B1	test/OOD	Kazakhstan	कजाक	कजाकिस्तान	1
+132	B1	test/OOD	Error while creating link to% B.% B	में लिंक बनाने में त्रुटि.	% B.% B के लिए लिंक बनाते समय त्रुटि	7
+133	B1	test/OOD	May I ask some questions?	क्या में थोड़े सवाल पूछ सकता हूं?	क्या मैं कुछ सवाल पूछ सकता हूं?	5
+134	B1	test/OOD	quart, quarts, qt	क्वार्ट, क्वार्ट्स, qt	क्वार्टर, क्वार्टर, क्वार्टर	3
+135	B1	test/OOD	blank space	खाली स्थान	सफेद स्थान	2
+136	B1	test/OOD	inefficiency	अशक्तता	अक्षमता	1
+137	B1	test/OOD	They saw Sona, wandering about.	उन्होंने सोना को जंगल में घूमते देखा।	वे सोना को देखते हुए घूमते थे।	5
+138	B1	test/OOD	“No, no, no! Should be a frog! ” “न	न न! उसे मेंढक होना चाहिए! ”	“नहीं, नहीं, नहीं, यह एक कबूतर होना चाहिए!	9
+139	B1	test/OOD	Three types of literatures are available in Hindi.	हिंदी में तीन प्रकार का साहित्य मिलता है।	भारतीय भाषा में तीन प्रकार के साहित्य उपलब्ध हैं।	8
+140	B1	test/OOD	Subtitles codecs	उपशीर्षक कोडेक्स	Subtitles कोडेक	2
+141	B1	test/OOD	anteriad	अग्रदिशी	पूर्वज	1
+142	B1	test/OOD	witness stand	कटहरा	गवाह खड़े	2
+143	B1	test/OOD	honour: Padmabhushan Award	श्रेणीःपद्म भूषण	पदों की सूची: Padmabhushan Award	3
+144	B1	test/OOD	Rashtriya Sanskrit Sansthan	राष्ट्रीय संस्कृत संस्थान नई दिल्ली	सैंस्क्रिट सैंस्टन	3
+145	B1	test/OOD	Inability to unite	संयुक्त करने की असमर्थता.	एकजुट होने की असमर्थता	3
+146	B1	test/OOD	http://pranabmukherjee.nic.in/pr230716_01.html	http://pranabmukherjee.nic.in/prh230716_01.html	http://pranabmukherjee.nic.in/pr230716_01.html	1
+147	B1	test/OOD	The voice of the duck is very full.	बतख की आवाज बहुत भारी होती है.	राजकुमारी की आवाज़ बहुत भरी हुई है।	8
+148	B1	test/OOD	The newspaper, The Hindustan Times, reported: '	द हिन्दुस्तान टाइम्स 'समाचारपत्र में छपा था:	अखबार, हिंदुस्तान टाइम्स ने बताया: '	7
+149	B1	test/OOD	Later due to lack of water, returned back to Agra.	बाद में पानी की कमी के चलते वापस आगरा लौटे।	बाद में, पानी की कमी के कारण, वह एग्रा लौट आया।	10
+150	B1	test/OOD	of Jya	जनवरी काIndian National month 4-ShortNamePossessive	जिया से	2
+151	B1	test/OOD	Readout device	पठनोत्तर युक्ति	Readout उपकरण	2
+152	B1	test/OOD	diminish	घटा	कम करें	1
+153	B1	test/OOD	Failed to create RootDevice for% s. Reason:% s% s	के लिए रूट उपकरण बनाने में असफल रहा. कारणः% s	% s के लिए RootDevice बनाने में विफल रहा कारण: % s% s	9
+154	B1	test/OOD	Thumbnail view	थंबनेल दृश्य	Thumbnail दृश्य	2
+155	B1	test/OOD	Use SpamAssassin daemon and client	स्पैमएस्सेसिन डेमन और ग्राहक का प्रयोग करें	SpamAssassin Daemon और क्लाइंट का उपयोग करें	5
+156	B1	test/OOD	Depreciation Reserve Fund	मूल्यह्रास आरक्षित निधि	Depreciation रिजर्व फंड	3
+157	B1	test/OOD	Does the shop know where and how they were made?	क्या दुकानदार को मालूम है कि यह सामान कहां और कैसे बना है?	क्या दुकान जानती है कि वे कहां और कैसे बनाए गए हैं?	10
+158	B1	test/OOD	The inherent character of the transaction.	सौदे की सहज प्रकृति या वह किस रूप में किया गया है।	लेनदेन का अंतर्निहित चरित्र।	6
+159	B1	test/OOD	fitting	गुजर-बसर	फिट	1
+160	B1	test/OOD	America / RankinInlet	अमेरिका/रेनकीनइनलेट	अमेरिका / रैंकिंग	3
+161	B1	test/OOD	“Your hard work has not gone unnoticed. ” - Anonymous	“आपकी कड़ी मेहनत बेकार नहीं जाती है. ”-अज्ञात	"आपका कड़ी मेहनत अनदेखा नहीं हो गई है. " - Anonymous	10
+162	B1	test/OOD	White Blue	श्वेत नीला	सफेद नीला	2
+163	B1	test/OOD	Those who disbelieve are steeped in arrogance and defiance.	मगर ये कुफ्फ़ार (ख्वाहमख्वाह) तकब्बुर और अदावत में (पड़े अंधे हो रहें हैं)	जो लोग अविश्वास करते हैं वे अहंकार और अविश्वास में झुक जाते हैं।	9
+164	B1	test/OOD	England	इङ्गलिस्तान	इंग्लैंड	1
+165	B1	test/OOD	- P45 tax form P45	टॅक्स पर्ची पर	- P45 टैक्स फॉर्म P45	5
+166	B1	test/OOD	Thousands of foreigners visit Japan every year.	हज़ारों विदेशी हर साल जापान जाते हैं।	हर साल हजारों विदेशी जापान का दौरा करते हैं।	7
+167	B1	test/OOD	Support chapter markers in movies.	फिल्मों में अध्याय मार्करों का समर्थन.	फिल्मों में अध्याय मार्कर का समर्थन करें।	5
+168	B1	test/OOD	And what you do not see	और जो तुम्हें नहीं सुझाई देती कि बेशक ये (क़ुरान)	और जो तुम नहीं देखते	6
+169	B1	test/OOD	Bottom right corner	निचला दाहिना कोना	नीचे दाहिने कोने	3
+170	B1	test/OOD	Former name of the city of Mumbai in Maharashtra.	मुंबई का पूर्व नाम।	Maharashtra में Mumbai शहर का पुराना नाम।	9
+171	B1	test/OOD	afterward	उपरांत	बाद में	1
+172	B1	test/OOD	confiscate	अपवर्तित	कब्जा	1
+173	B1	test/OOD	The alchemist dismounted slowly, and the boy did the same.	कीमियागर धीरे-से घोड़े पर से उतर गया। <s> लड़के ने भी वैसा ही किया।	अल्केमिस्ट धीरे-धीरे विचलित हो गया, और लड़के ने भी ऐसा ही किया।	10
+174	B1	test/OOD	sender	भेजने वाला	भेजने वाले	1
+175	B1	test/OOD	Assistant Chargeman	सहायक चार्जमैन	सहायक कर्नल	2
+176	B1	test/OOD	Spring	कमानी	वसंत	1
+177	B1	test/OOD	Mnemonics can help different people remember different things.	स्मृति-सहायकविज्ञान अलग-अलग व्यक्तियों को अलग-अलग चीज याद रखने में सहायता कर सकता है.	Mnemonics अलग-अलग लोगों को अलग-अलग चीजों को याद करने में मदद कर सकते हैं।	8
+178	B1	test/OOD	317 BC	३१७ ईसा पूर्व	317 ईसा पूर्व	2
+179	B1	test/OOD	By the sky which returns [rain]	साक्षी है आवर्तन (उलट-फेर) वाला आकाश,	आकाश की ओर लौटता है	6
+180	B1	test/OOD	become interested	हितबद्ध होना	रुचि रखें	2
+181	B1	test/OOD	pearl	मोती	पेरल	1
+182	B1	test/OOD	Divisor	भाजक	विभाजन	1
+183	B1	test/OOD	If possible this might be done.	संभव हो तो ऐसा किया जा सकता है।	यदि संभव हो तो ऐसा किया जा सकता है।	6
+184	B1	test/OOD	Actions	स्थान	कार्रवाई	1
+185	B1	test/OOD	provisioning	प्रावधानीकरण	सुनिश्चित	1
+186	B1	test/OOD	continue	चलना	जारी रखें	1
+187	B1	test/OOD	hall	अवसथ	हॉल	1
+188	B1	test/OOD	Tools used in agricultural operations.	औजार/यन्त्र जो कृषि के कार्यों में प्रयोग में लाए जाते हों।	कृषि कार्यों में उपयोग किए जाने वाले उपकरण	5
+189	B1	test/OOD	complexness	पेचीदापन	जटिलता	1
+190	B1	test/OOD	http: / / dict. leo. org /? search =\\\\ {@}	http:// dict. leo. org/? search = \\\\ {@} Name	HTTP: / dict. leo. org /? खोज = \ \ \ \	10
+191	B1	test/OOD	_ Build Module	बिल्ड मोड्यूल	मॉड्यूल बनाएं	3
+192	B1	test/OOD	machine tools	मशीन औज़ार	मशीन उपकरण	2
+193	B1	test/OOD	Then We destroyed [all] the rest,	फिर शेष दूसरे लोगों को हमने विनष्ट कर दिया।	फिर हमने बाकी सबको नष्ट कर दिया।	6
+194	B1	test/OOD	% s -% s	% s-% s	% s - % s	4
+195	B1	test/OOD	deadening	उचाटू	डायनासोर	1
+196	B1	test/OOD	Big blue	बिग ब्ल्यू	बड़ा नीला	2
+197	B1	test/OOD	Debenture which is for a limited period.	ऋण पत्र जो एक सीमित अवधि के लिए हो।	ऋण जो एक सीमित अवधि के लिए है।	7
+198	B1	test/OOD	taught by One who is Stern in power.	इनको निहायत ताक़तवर (फ़रिश्ते जिबरील) ने तालीम दी है	जिसे सिखाया गया है वह जो शक्ति में है।	8
+199	B1	test/OOD	Select Dates Period	प्रिंट	तारीखों का चयन करें	3
+200	B1	test/OOD	rule	लूलर	नियम	1
+201	B1	test/OOD	He vehemently criticized the caste system of the Hindus.	उन्होंने हिन्दुओं के जाति-भेद की तीव्र निन्दा की।	उन्होंने हिंसक रूप से हिंदुओं के कैस्ट सिस्टम की आलोचना की।	9
+202	B1	test/OOD	Put your trust in the Mighty One, the Merciful,	और तुम उस (ख़ुदा) पर जो सबसे (ग़ालिब और) मेहरबान है	अपने दयालु पर भरोसा रखो, दयालु पर भरोसा रखो।	9
+203	B1	test/OOD	Crescentia cujete	सफेद कोंहड़ा	Crescentia क्यूटे	2
+204	B1	test/OOD	The frame name of the resource	संसाधन के फ्रेम का नाम	संसाधन का फ्रेम नाम	6
+205	B1	test/OOD	She had to fight with them all alone.	उन्नीअर्चा को उनसे अकेले लड़ाई लड़नी पड़ी।	उन्हें उन सभी के साथ अकेले लड़ना पड़ा।	8
+206	B1	test/OOD	Oxyuricide refers to a a substance to destroys pinworms	सूत्रकृमिनाशक वैसे पदार्थ को संदर्भित करता है जो पिनवॉर्मस को बरबाद करता है.	Oxyuricide एक पदार्थ को संदर्भित करता है जो पिनवॉर्म को नष्ट करता है	9
+207	B1	test/OOD	And the moon will be eclipsed,	और चाँद गहन में लग जाएगा	और चंद्रमा चमक जाएगा,	6
+208	B1	test/OOD	barroom	शराबघर	बैरम	1
+209	B1	test/OOD	⁶	⁶	6	1
+210	B1	test/OOD	digging through the rubble of one of our cities.	हमारे एक शहर के खंडहर में खुदाई कर रहे हैं।	हम अपने शहरों में से एक के कचरे से गुजर रहे हैं।	9
+211	B1	test/OOD	results page.	परिणाम पृष्ठ पर दिखाता है.	परिणाम पृष्ठ	2
+212	B1	test/OOD	Washington Wizards	वाशिंगटन विज़र्डस	वाशिंगटन जादूगर	2
+213	B1	test/OOD	Bloody Sunday	खूनी रविवार	रक्त रविवार	2
+214	B1	test/OOD	exult	फूला न समाना	एक्सटेंशन	1
+215	B1	test/OOD	departmental accounts	विभागीय लेखे	विभाग के खातों	2
+216	B1	test/OOD	Financial Sector institutional restructuring is a priority area.	वित्तीय क्षेत्र की संस्थागत पुनर्संरचना एक प्राथमिकता वाला क्षेत्र है।	वित्तीय क्षेत्र में संस्थागत पुनर्निर्माण एक प्राथमिकता क्षेत्र है।	8
+217	B1	test/OOD	Tarsal	गुल्फ	टैटू	1
+218	B1	test/OOD	Rather they are in doubt, playing.	लेकिन ये लोग तो शक़ में पड़े खेल रहे हैं	इसके बजाय, वे संदेह में हैं, खेलते हैं।	6
+219	B1	test/OOD	ONGC with 23% equity has joined as a strategic partner.	ओएनजीसी 23% इक्विटी के साथ एक रणनीतिक साझेदार के रूप में शामिल हो गया है।	23% शेयर के साथ ONGC एक रणनीतिक भागीदार के रूप में शामिल हो गया है।	10
+220	B1	test/OOD	Anant Pai	अनंत पई	एंटी पाई	2
+221	B1	test/OOD	Substantia Cinerea	धूसर द्रव्य, भूरा द्रव्य	सिंथेटिक Cinerea	2
+222	B1	test/OOD	The height of the effects video window, in pixels.	प्रभाव वीडियो विंडो के ऊंचाई, पिक्सल में.	वीडियो विंडो के प्रभावों की ऊंचाई, पिक्सेल में।	9
+223	B1	test/OOD	mineral water	मिनिरल वाटर	मिनरल पानी	2
+224	B1	test/OOD	Show HST Image (2002)	एचएसटी छवि दिखाएँ (2002) Image/info menu item (should be translated)	HST छवि प्रदर्शित करें (2002)	4
+225	B1	test/OOD	capital of Iceland	रेक्जविक	आइसलैंड की राजधानी	3
+226	B1	test/OOD	lurch	अलुटना	लर्चिंग	1
+227	B1	test/OOD	Assistant Linen Keeper	सहायक वस्त्र रक्षक	सहायक लाइनर	3
+228	B1	test/OOD	Tile border:	टाइल किनाराः	सीमा के लिए:	2
+229	B1	test/OOD	conservative liberal feud	संरक्षी उदार-युद्ध	रूढ़िवादी फ्यूड	3
+230	B1	test/OOD	Keep pesticides separate during transportation.	परिवहन के दौरान कीटनाशकों को अलग-अलग रखें।	परिवहन के दौरान दवाओं को अलग रखें।	5
+231	B1	test/OOD	Sinistral	वामस्थ, वामावर्त, वामपार्श्ववर्ती, बायाँ, बायीं ओर का	सिंथेटिक	1
+232	B1	test/OOD	Sravasti (T)	श्रावस्ती (टी)	स्विट्जरलैंड (T)	2
+233	B1	test/OOD	dubitable	संदेहपूर्ण	संदिग्ध	1
+234	B1	test/OOD	This mobile app will available on Google Playstore from today.	यह मोबाइल एप आज से गूगल प्‍लेस्‍टोर पर उपलब्‍ध होगा।	यह मोबाइल ऐप आज से Google Playstore पर उपलब्ध होगा।	10
+235	B1	test/OOD	And the sorcerers prostrated themselves	और जादूगर सहसा सजदे में गिर पड़े	और जादूगरों ने खुद को प्रशंसा की	5
+236	B1	test/OOD	North American	उत्तरी-अमरीका वासी	उत्तर अमेरिकी	2
+237	B1	test/OOD	or are you a $99 product?	या आप एक $99 उत्पाद कर रहे हैं?	या आप एक $ 99 उत्पाद हैं?	6
+238	B1	test/OOD	domination	वर्चस्व; प्रभुत्व, शासन, आधिपत्य	नियंत्रण	1
+239	B1	test/OOD	Interaction:	समाप्तःक्रिया	बातचीत :	1
+240	B1	test/OOD	King Khalid International Airport	किंग खालिद हवाई अड्डा	King Khalid अंतर्राष्ट्रीय हवाई अड्डे	4
+241	B1	test/OOD	dilli haat	दिल्ली हाट	डायबिटीज से नफरत	2
+242	B1	test/OOD	Verily the torment of thine Lord is sure to befalls	कि तेरे रब की यातना अवश्य घटित होकर रहेगी;	निश्चय ही तुम्हारे प्रभु की यातना निश्चित रूप से गिर जाएगी।	10
+243	B1	test/OOD	sublimate	परिष्कार करना	Sublimate में	1
+244	B1	test/OOD	Mentha Oil	मेंथा ऑयल	मेन्टा तेल	2
+245	B1	test/OOD	Vanilla GSS - API supports security contexts between two entities.	वेनिला जीएसएस-एपीआई दो संस्थाओं के बीच के सुरक्षा प्रकरण का समर्थन करता है।	Vanilla GSS - एपीआई दो इकाइयों के बीच सुरक्षा संदर्भों का समर्थन करता है।	10
+246	B1	test/OOD	So the direction is in the direction of the runway.	to.... disha hai runway ki disha	इसलिए मार्ग मार्ग की दिशा में है।	10
+247	B1	test/OOD	The Administrative Tribunal Act, 1985	प्रशासनिक अधिकरण अधिनियम, 1985	प्रशासनिक न्यायालय कानून, 1985	5
+248	B1	test/OOD	compact	संक्षिप्त	कॉम्पैक्ट	1
+249	B1	test/OOD	ASEAN + 3 Meetings	आसियान + 3 बैठकें	ASEAN + 3 बैठकें	4
+250	B1	test/OOD	Climate Change;	जलवायु परिवर्तन;	जलवायु परिवर्तन;	2
+251	B1	test/OOD	Checks incoming mail messages to be Junk	आगत डाक संदेश में से कचरा डाक को जांचें	आने वाले मेल संदेशों की जांच करें जंक होने के लिए	7
+252	B1	test/OOD	We think they are taken from the book Srudhava.	हमारा विचार है कि ये नाम ‘श्रृद्धवा’ नामक पुस्तक से लिए गए होंगे।	हमें लगता है कि उन्हें श्रीदेवी की पुस्तक से लिया गया है।	9
+253	B1	test/OOD	Climate is on danger side insistence of vigilance	जलवायु जोखिम पर सतर्कता का आग्रह	जलवायु खतरे में है, सावधानी बरतने के लिए	8
+254	B1	test/OOD	Tell him the truth?	क्या सच कह दूं?	उसे सच्चाई बताओ?	4
+255	B1	test/OOD	Tornado	आंधी	Tornado के बारे में	1
+256	B1	test/OOD	in 2009 in Lebanon, 2009	में लेबानान में,	2009 में भारत में, 2009 में	5
+257	B1	test/OOD	we raised fund in behalf of flood - effected people.	हमने बाढ़ पीड़ितों की ओर से धन एकत्र किया।	हमने बाढ़ के नाम पर धन उठाया - प्रभावित लोगों।	10
+258	B1	test/OOD	grebe	पानतिरी	ग्रेब	1
+259	B1	test/OOD	Ambika	अंबिका	महत्वाकांक्षी	1
+260	B1	test/OOD	griddle	तावा	ग्रिड	1
+261	B1	test/OOD	Show all	सभी को दिखाएँ	सब दिखाएं	2
+262	B1	test/OOD	treasure house	कोष	खजाना घर	2
+263	B1	test/OOD	Activate tab 3	टैब 3 को सक्रिय करें	टैब 3 को सक्रिय करें	3
+264	B1	test/OOD	traditional khadi industry	पारम्परिक खादी उद्योग	पारंपरिक क़ादी उद्योग	3
+265	B1	test/OOD	Add a Search Engine	खोज इंजिन	एक खोज इंजन जोड़ें	4
+266	B1	test/OOD	Vinod Sena Collection	विनोद सेना संग्रह	Vinod Sena संग्रह	3
+267	B1	test/OOD	common	सर्वसामान्य	सामान्य	1
+268	B1	test/OOD	unnumberable	असङ्ख्यक	अनगिनत	1
+269	B1	test/OOD	moonbeam	सोमकर	चंद्रमा	1
+270	B1	test/OOD	bootlicking	खुशामदी	बूटलिकिंग	1
+271	B1	test/OOD	Block:	ब्लॉकः	ब्लॉक :	1
+272	B1	test/OOD	Couldn 't identify disc.	डिस्क की पहचान असफल....	डिस्क की पहचान नहीं की जा सकती।	4
+273	B1	test/OOD	The Kakori train robbery	काकोड़ी कांड	काकोरी ट्रेन चोरी	4
+274	B1	test/OOD	panchayat	ग्राम पंचायत	Panchayat में	1
+275	B1	test/OOD	worshipped(a)	उपासित	प्रशंसापत्र (ए)	1
+276	B1	test/OOD	Please enter a unique identifier.	कृपया कोई बेजोड़ पहचान भरें	कृपया एक अद्वितीय पहचानकर्ता दर्ज करें।	5
+277	B1	test/OOD	getting	उपार्जन	प्राप्त करें	1
+278	B1	test/OOD	Salsette Island	साल्सेट द्वीप	सैलरी द्वीप	2
+279	B1	test/OOD	basically, from 0 up to n - 1.	असल में, n-1 तक 0 से।	मूल रूप से, 0 से n - 1 तक।	8
+280	B1	test/OOD	Tamaasha is a traditional folk theatre form of Maharashtra.	इसके पूर्ववर्ती रूप गोंधल, जागरण व कीर्तन रहे होंगे ।	Tamaasha Maharashtra का एक पारंपरिक लोक थिएटर है।	9
+281	B1	test/OOD	Alif - Lam - Mim - Sad.	अलिफ़॰ लाम॰ मीम॰ साद॰	अलीफ - लाम - मिम - दुःख।	7
+282	B1	test/OOD	Have We not made the earth a receptacle	क्या ऐसा नहीं है कि हमने धरती को समेट रखनेवाली बनाया,	क्या हमने पृथ्वी को एक उपहार नहीं बनाया?	8
+283	B1	test/OOD	blow out of the water	उछकना	पानी से बाहर निकलना	5
+284	B1	test/OOD	and in my researcher mode.	और अपने खोजकर्ता के अवतार में होती हूँ	और मेरे अनुसंधान मोड में।	5
+285	B1	test/OOD	Venture Capital	इस प्रकार, भारत का वित्ती य तंत्र बहुत मजबूत है जो देश मे व्यापारी इकाइयों की स्था पना करने के लिए एक सुदृढ़ आधार प्रदान करने में सक्षम है।	वेंटिलेशन पूंजी	2
+286	B1	test/OOD	Belong to nature of osmosis.	परासरणी प्रकृति से संबंधित	यह ओस्मोसिस की प्रकृति से संबंधित है।	5
+287	B1	test/OOD	unbounded	अमर्याद	असीमित	1
+288	B1	test/OOD	Gwangju	ग्वांगजूsouthkorea. kgm	Gwangju में	1
+289	B1	test/OOD	A layout which specifies administration related structure.	प्रशासनिक स्वरूप को निर्दिष्ट करने वाला विन्यास.	एक लेआउट जो प्रशासन से संबंधित संरचना निर्दिष्ट करता है।	7
+290	B1	test/OOD	Thank you again.	फिर से धन्यवाद।	फिर से धन्यवाद।	3
+291	B1	test/OOD	(c) 2001 Red Hat, Inc.	(c) 2001 रेड हैट, इंक.	(c) 2001 Red Hat, Inc.	5
+292	B1	test/OOD	8) sandhi - The greatest speciality of sanskrit is sandhi.	८) सन्धि-संस्कृत भाषा की सबसे महत्वपूर्ण विशेषता है सन्धि।	8) सैंडी - सनस्क्रीट की सबसे बड़ी विशेषता सैंडी है।	10
+293	B1	test/OOD	I went and got golf balls from golf courses.	मैं गोल्फ़-कोर्स से गोल्फ़-बॉल ले आता था।	मैं गया और गोल्फ के मैदानों से गोल्फ गेंदें मिलीं।	9
+294	B1	test/OOD	And the people of Abraham, and the people of Lot.	और इबराहीम की क़ौम और लूत की क़ौम	और इब्राहीम के लोगों और लूत के लोगों को।	10
+295	B1	test/OOD	We must rescue the environment from pollution.	हमें पर्यावरण को प्रदूषण से बचाना चाहिए।	हमें पर्यावरण को प्रदूषण से बचाना होगा।	7
+296	B1	test/OOD	Let them see you are human.	उन्हें जानने दीजिए कि आप भी इनसान हैं।	उन्हें देखना है कि आप मनुष्य हैं।	6
+297	B1	test/OOD	flower petal	पुष्पदल	फूल पेटल	2
+298	B1	test/OOD	I see no one.	मुझे तो कोई दिखाई नहीं देता।	मैं किसी को नहीं देखता।	4
+299	B1	test/OOD	bird	अन्तरिक्षसत्	पक्षी	1
+300	B1	test/OOD	We just have an empty data structure.	हम सिर्फ एक खाली डेटा संरचना है।	हमारे पास सिर्फ एक खाली डेटा संरचना है।	7
+301	B1	test/OOD	The plumage is sparse at the breast bone.	छाती की हड्डी पर पंख बहुत कम होते हैं.	प्लूमेज स्तन की हड्डी पर फैलता है।	8
+302	B1	test/OOD	mulberry fig	पुष्पशून्य	मलबेरी फिग	2
+303	B1	test/OOD	Congestion	रक्ताधिक्य	संकुचन	1
+304	B1	test/OOD	Contains Substring	सबस्ट्रिंग रखता है	Substring के बारे में	2
+305	B1	test/OOD	antixenosis	एंटिजेनोसिस	एंटीकेनोसिस	1
+306	B1	test/OOD	Java	जावाLanguage	जावा	1
+307	B1	test/OOD	prices control	मूल्य नियंत्रण	कीमत नियंत्रण	2
+308	B1	test/OOD	set	दल	सेट	1
+309	B1	test/OOD	Term and Conditions of OIDB Loan	ते. उ. वि. बोर्ड ऋण की निबंधन एवं शर्तें	OIDB ऋण की अवधि और शर्तें	6
+310	B1	test/OOD	How many members voted for the resolution.	संकल्पन के लिए कितने सदस्यों् ने मतदान किया है?	इस प्रस्ताव के लिए कितने सदस्यों ने वोट दिया।	7
+311	B1	test/OOD	Listing recent posts.	श्रेणियाँ	हाल के पदों की सूची।	3
+312	B1	test/OOD	Encourage business with non - english speaking countries;	गैर अंग्रेजी भाषी देशों के साथ व्यापार को बढावा देना।	गैर-अंग्रेजी बोलने वाले देशों के साथ व्यापार को प्रोत्साहित करें;	8
+313	B1	test/OOD	acrobats	कलाबाज़	Acrobat के बारे में	1
+314	B1	test/OOD	Olfactory Anaesthesia	अघ्राणता, घ्राणसंज्ञाहरण, घ्राणसंवेदनाहरण	Olfactory एनास्टेसिया	2
+315	B1	test/OOD	Calving interval – 15 month	प्रजनन की अवधि में अंतराल-15 महीने	कैलिफोर्निया - 15 महीने	5
+316	B1	test/OOD	A state or condition.	नियमित अवस्था या दशा	एक स्थिति या स्थिति।	4
+317	B1	test/OOD	Warning on Global Climate Change	जलवायु जोखिम पर सतर्कता का आग्रह	वैश्विक जलवायु परिवर्तन के बारे में चेतावनी	5
+318	B1	test/OOD	shy	लजालू	शिया	1
+319	B1	test/OOD	realistic	यथार्थवादी	यथार्थवादी	1
+320	B1	test/OOD	The objectives underlying such policies are to:	ऐसी नीतियों के उद्देश्य हैं:-	इस तरह की नीतियों के आधार पर उद्देश्य हैं:	7
+321	B1	test/OOD	bike	फटफटी	साइकिल	1
+322	B1	test/OOD	A contradictory statement, or symtom of disease.	एक विरोधाभासी बयान, या रोग का संकेत.	एक विरोधाभासी बयान, या बीमारी के लक्षण।	7
+323	B1	test/OOD	Mucopus	श्लेष्मपूय, पीब के साथ श्लेष्मा	म्यूकोपस	1
+324	B1	test/OOD	finance	वित्त व्यवस्था	वित्त	1
+325	B1	test/OOD	check	प्रमाणीकरण	चेक	1
+326	B1	test/OOD	start out	लॉन्च करना	शुरू करें	2
+327	B1	test/OOD	Ossicle	अस्थिका	ओसामा	1
+328	B1	test/OOD	Chandu Menon broke away from these standards and conventions.	चन्दु मेनन ने इन स्तरो और परम्पराओं से 82/चन्दु मेनन अपने आप को अलग किया।	Chandu Menon इन मानकों और सम्मेलनों से दूर है।	9
+329	B1	test/OOD	You can 't add an archive to itself.	आप एक अभिलेख को उसी अभिलेख में नहीं जोड़ सकते.	आप अपने आप में एक संग्रह नहीं जोड़ सकते हैं।	8
+330	B1	test/OOD	Length Threshold	लंबाई थ्रेसहोल्ड	लंबी सीमा	2
+331	B1	test/OOD	sprout	अँखुआँ	स्प्रिट	1
+332	B1	test/OOD	kashyap	कश्यप	काशीप	1
+333	B1	test/OOD	“Of course! ”	बेशक!	‘बेशक !’	3
+334	B1	test/OOD	Town Official Language Implementation Committees	विभागीय राजभाषा कार्यान्वयन समितियां	शहर के आधिकारिक भाषा कार्यान्वयन समिति	5
+335	B1	test/OOD	Africa / El _ Aaiun	अफ्रीका/अल _ आएउन	अफ्रीका / एल _ Aaiun	5
+336	B1	test/OOD	Loin	कटि, कमर, पीठ का निचला भाग या हिस्सा	दूर	1
+337	B1	test/OOD	Exempting non - executive directors from certain liabilities;	गैर-कार्यपालक निदेशकों को कुछ विशिष्ट दायित्वों से छूट;	नि: शुल्क नि: शुल्क नि: शुल्क नि: शुल्क नि: शुल्क नि: शुल्क	8
+338	B1	test/OOD	ad 1632	1632 ईसवी	1632 में	2
+339	B1	test/OOD	Page Timeout	पृष्ठ टाइम-आउट	पृष्ठ टाइम	2
+340	B1	test/OOD	Sacral Vertebras	त्रिक-कशेरुकायें	सेंट्रल वर्टेब्रास	2
+341	B1	test/OOD	Timer Settings	टाइमर विन्यास	टाइमर सेटिंग्स	2
+342	B1	test/OOD	Set permissions of '% s'	अनुमतियाँ सेट करें '% s' की	'% s' की अनुमति सेट करें	5
+343	B1	test/OOD	Cannot expand file:% 1	à¤µà¤¿à¤¨à¥à¤¯à¤¾à¤¸ (S)	फ़ाइल का विस्तार नहीं किया जा सकता:% 1	4
+344	B1	test/OOD	To bent backward..	पिछे की ओर झुकाव	वापस लौटने के लिए...	3
+345	B1	test/OOD	tumult	हो-हल्ला	तूफान	1
+346	B1	test/OOD	& Set Home Location	à¤®à¤¾à¤ªà¤ à¤¬à¤¿à¤¨à¥à¤¦à¥ à¤à¥à¤¡à¤¼à¥à¤ (M)	Home सेट करें	4
+347	B1	test/OOD	Its feet are broken.	इसके पैर टूट गए हैं।	उसके पैर टूटे हुए हैं।	4
+348	B1	test/OOD	Pimpinella anisum	शताक्षी	Pimpinella एनिसम	2
+349	B1	test/OOD	Giving details of the project or requirement.	परियोजना अथवा आवश्यकता का विवरण प्रदान करना.	परियोजना या आवश्यकता के विवरण प्रदान करें।	7
+350	B1	test/OOD	explored	अन्वेषण	खोजें	1
+351	B1	test/OOD	voodoo what I just did.	जो हमने अभी किया.	VODOO जो मैंने अभी किया है।	5
+352	B1	test/OOD	Water caltrop	सिंघाड़ा	पानी का कैलोरी	2
+353	B1	test/OOD	residential	घरबारयुक्त	निवास	1
+354	B1	test/OOD	Gluteal	नितंब	ग्लूटेन	1
+355	B1	test/OOD	agreement to sell	विक्रय करने का करार	बेचने के लिए समझौता	3
+356	B1	test/OOD	I want to get to know you better.	मैं तुम्हे और अच्छी तरह से जानना चाहता हूं।	मैं आपको बेहतर ढंग से जानना चाहता हूं।	8
+357	B1	test/OOD	cowrie	कौड़ी	कोहली	1
+358	B1	test/OOD	The answer is simple.	साधारण संवाद गद्यमय हैं।	जवाब सरल है।	4
+359	B1	test/OOD	remorseless	कठोर	अविनाशी	1
+360	B1	test/OOD	iniquity	अज्ञान	अन्याय	1
+361	B1	test/OOD	like saraswati Harv, sorya and ganesh etc.	जैसे सरस्वती भरव सौर्य और गणोश कुंड आदि।	जैसा कि Saraswati Harv, sorya और ganesh आदि है।	7
+362	B1	test/OOD	Laptop battery	लैपटॉप बैटरी	लैपटॉप बैटरी	2
+363	B1	test/OOD	pitiless	निर्दयी	बेचैनी	1
+364	B1	test/OOD	Volcán Tacaná	टकाना	ज्वालामुखी Tacaná	2
+365	B1	test/OOD	The result has been disastrous.	इस सबका नतीजा खतरनाक हुआ है।	परिणाम भयानक था।	5
+366	B1	test/OOD	Mirror	प्रतिबिंब	दर्पण	1
+367	B1	test/OOD	Twice she was involved in surgeries	दो बार वो ऐसी सर्जरीस में शामिल थी	वह दो बार ऑपरेशन में शामिल थे।	6
+368	B1	test/OOD	People travel long distances to come and see these.	मीलों यात्रा कर लोग इन्हें देखने आते है.	लोग लंबी दूरी पर आते हैं और उन्हें देखते हैं।	9
+369	B1	test/OOD	Regression	प्रतिक्रमण	पुनरुत्थान	1
+370	B1	test/OOD	awning	शामियाना	प्रगति	1
+371	B1	test/OOD	But the righteous will be in gardens with springs.	निस्संदेह डर रखनेवाले बाग़ों और स्रोतों में होंगे,	परन्तु सच्चे लोग बगीचे में रहेंगे, जिनमें तलवारें हैं।	9
+372	B1	test/OOD	Go to calculation activities	गणन क्रियाओं की ओर	गणना गतिविधियों के लिए जाओ	4
+373	B1	test/OOD	This sanctuary is named after "Keechaka".	इस अभयारण्य को कीचक के नाम पर बनाया गया है।	इस मंदिर का नाम ‘किचका’ है।	6
+374	B1	test/OOD	View by name	नाम अनुसार देखें	नाम से देखें	3
+375	B1	test/OOD	District Collector	जिला कलेक्टर	जिला संग्रहक	2
+376	B1	test/OOD	Wooden Defense Pad of wartime	युद्धकालीन सुरक्षा पैड़ बल्ली	लड़ाकू समय के लकड़ी की रक्षा पैड	5
+377	B1	test/OOD	Select types here...	यहाँ प्रकार चुनें...	यहां के प्रकार चुनें...	3
+378	B1	test/OOD	But in this case, I’m interested in feed time	लेकिन इस मामले में, मैं फ़ीड समय में दिलचस्पी रहा हूँ	लेकिन इस मामले में, मैं भोजन के समय में रुचि रखता हूं	9
+379	B1	test/OOD	Then after them, We created other generations.	फिर हमने उनके पश्चात दूसरी नस्लों को उठाया	फिर उनके बाद हमने अन्य पीढ़ियों को पैदा किया।	7
+380	B1	test/OOD	bribe	उत्कोच	ब्रिगेड	1
+381	B1	test/OOD	wee	अल्पमात्र	वाई	1
+382	B1	test/OOD	hover	संकोच करना	हॉवर	1
+383	B1	test/OOD	Small loans are easily realisable.	छोटी ऋण राशि सरलता से उगाही योग्य होती है।	छोटे ऋण आसानी से किए जा सकते हैं।	5
+384	B1	test/OOD	Paysandú	पयसान्दुuruguay. kgm	देशभक्ति	1
+385	B1	test/OOD	abscond	फरार होना	अब्दुल	1
+386	B1	test/OOD	Acuity of vision has been lost.	दृष्टि तीक्ष्णता समाप्त हो गई है।	दृष्टि की आरामदायकता खो गई है।	6
+387	B1	test/OOD	and then I heard about this terrible thing	जब मैंने वो भयानक खबर सुनी	और फिर मैंने इस भयानक बात के बारे में सुना	8
+388	B1	test/OOD	People who have mixed Indian and British ancestry	वैसे लोग जो भारतीय और ब्रिटिश वंश के मिश्रण हैं	भारतीय और ब्रिटिश प्राचीनता को मिश्रित करने वाले लोग	8
+389	B1	test/OOD	revolutionist	क्रान्तिकारी	क्रांतिकारी	1
+390	B1	test/OOD	and the youth is not lost ‎और	ना ज़बानें लड़खड़ाती हैं।	युवाओं को नुकसान नहीं पहुंचाया और	7
+391	B1	test/OOD	Name	नामGame level reached	नाम	1
+392	B1	test/OOD	Move File	फ़ाइल खिसकाएँ	फ़ाइल स्थानांतरित करें	2
+393	B1	test/OOD	when, as a student of the design college	जब, रचना महाविद्यालय कि एक छात्रा के रूप में	जब, डिजाइन कॉलेज के छात्र के रूप में	8
+394	B1	test/OOD	Perfective maintenance	पूर्ण रखरखाव	सही रखरखाव	2
+395	B1	test/OOD	Authoritative answer	प्राधिकारी उत्तर	आधिकारिक जवाब	2
+396	B1	test/OOD	Property Exists	गुण मौजूद है @info	संपत्ति मौजूद है	2
+397	B1	test/OOD	E - mail: info @ britishlivertrust. org. uk	ईमेल-info @britishlivertrust. org. uk	ई - मेल: info @ britishlivertrust. org. uk	8
+398	B1	test/OOD	Disco	डिस्को	डिस्क	1
+399	B1	test/OOD	Connection established.% s	कनेक्शन स्थापित.% s	कनेक्शन स्थापित किया गया.% s	3
+400	B1	test/OOD	Phogat	फोगाट	फौज	1
+401	B1	test/OOD	Speech will not be used.	भाषण प्रयुक्त नहीं होगा.	भाषण का उपयोग नहीं किया जाएगा।	5
+402	B1	test/OOD	Rashtrapati Bhavan : 20.01.2020	राष्ट्रपति भवन : 20.01.2020	Rashtrapati Bhavan : 20.01.2020	4
+403	B1	test/OOD	drunk	मदांध	नशे में	1
+404	B1	test/OOD	PKCS12 File Password	PKCS12 फ़ाइल कूटशब्द	PKCS12 फ़ाइल पासवर्ड	3
+405	B1	test/OOD	Scleromalacia	श्वेतपटलमृदुता, श्वेतपटल की कोमलता	स्क्लेरोमालासी	1
+406	B1	test/OOD	Date of Issue of Tender: 30. 09. 2014	आरएफपी जारी करने का दिनांक: 30.09.2014	प्रस्ताव की तारीख: 30 सितंबर, 2014	8
+407	B1	test/OOD	Words allow them to create an image of the future.	भविष्य की तस्वीर रचने में शब्द उनकी मदद करते हैं।	शब्द उन्हें भविष्य की एक छवि बनाने की अनुमति देते हैं।	10
+408	B1	test/OOD	superstar	क़ाबिल	सुपरस्टार	1
+409	B1	test/OOD	flesh	गिरी	मांस	1
+410	B1	test/OOD	Pitting is also known as pitting corrosion.	दाबगर्तक, दाबनिम्नता	पिटिंग को पिटिंग भ्रष्टाचार के रूप में भी जाना जाता है।	7
+411	B1	test/OOD	Johnson City	जान्सन सिटीCity name (optional, probably does not need a translation)	जॉनसन सिटी	2
+412	B1	test/OOD	fiddling	नगण्य	फिडलिंग	1
+413	B1	test/OOD	Synecdoche	सिनेकडकी	Synecdoche	1
+414	B1	test/OOD	Port Sulphur	पोर्ट सल्फरCity name (optional, probably does not need a translation)	बंदरगाह Sulphur	2
+415	B1	test/OOD	deal with	पेश आ	बातचीत के साथ	2
+416	B1	test/OOD	Aerial density	प्रक्षेत्रीय घनत्व/एरियल घनत्व	हवाई द्रव्यमान	2
+417	B1	test/OOD	river	कूलवती	नदी	1
+418	B1	test/OOD	boundary	बाउंड्री	सीमाएं	1
+419	B1	test/OOD	you essentially replace the priorities of the Afghan government,	आप अफगान सरकार की प्राथमिकताऐ बदल देते हो,	आप मूल रूप से अफगान सरकार की प्राथमिकताओं को बदल रहे हैं,	9
+420	B1	test/OOD	Indeed, the cautious shall live amid gardens and a river,	निश्चय ही डर रखनेवाले बाग़ो और नहरों के बीच होंगे,	निश्चय ही सावधान लोग बगीचे और नदी के बीच रहेंगे।	10
+421	B1	test/OOD	BlinkBox	ब्लिंक-बॉक्स	ब्लैकबॉक्स	1
+422	B1	test/OOD	involved here, if we 're dealing with a mammalian	अगर हम एक स्तनधारी के साथ काम कर रहे हैं यहाँ, शामिल	यहां शामिल हैं, अगर हम एक स्तनधारियों के साथ काम कर रहे हैं	9
+423	B1	test/OOD	codswallop	बकबक	कोड्सवॉलप	1
+424	B1	test/OOD	Last modified:	तिथि परिवर्धित	अंतिम संशोधित:	2
+425	B1	test/OOD	tailor	दर्जी	टैटू	1
+426	B1	test/OOD	Funds kept with banks in countries other than India.	ऐसी जमाराशियां जो भारत से बाहर के बैंकों में रखी गई हों।	धन भारत के अलावा अन्य देशों में बैंकों के साथ रखा जाता है।	9
+427	B1	test/OOD	looseness	भोग विलास	लहसुन	1
+428	B1	test/OOD	This is the certain truth.	निस्संदेह यही विश्वसनीय सत्य है	यही निश्चित सत्य है।	5
+429	B1	test/OOD	Political Advisor to the Viceroy for Indian States.	देशीराज्यों के लिए वाइसरॉय के पोलिटिकल परामर्शदाता।	भारतीय राज्यों के लिए राजनैतिक सलाहकार	8
+430	B1	test/OOD	asparagus	वृषाकपायी	एस्पारागस	1
+431	B1	test/OOD	high-spirited	सुर्खरू	उच्च आत्मा	1
+432	B1	test/OOD	From childhood itself Tagore had special love for nature.	टैगोर को बचपन से ही प्रकृति का सान्निध्य बहुत भाता था।	बचपन से ही टैगोर ने प्रकृति के लिए विशेष प्यार किया था।	9
+433	B1	test/OOD	Brother has gone to town, she said.	भैया शहर है।	भाई गाँव में चले गए, उन्होंने कहा।	7
+434	B1	test/OOD	Your password will expire in 7 days...	आपका कूटशब्द सात दिन में समय समाप्त हो जायेगा...	आपका पासवर्ड 7 दिनों में समाप्त हो जाएगा ...	7
+435	B1	test/OOD	Pacific / Tongatapu	प्रशांत/टोंगाटापू	प्रशांत / Tongatapu	3
+436	B1	test/OOD	cleaning	मार्जन	सफाई	1
+437	B1	test/OOD	Sahdev?	सहदेव...?	साजिश ?	1
+438	B1	test/OOD	Laryngopathy is a disease of the larynx.	स्वरयंत्ररोग गला की एक बीमारी है.	Laryngopathy larynx की एक बीमारी है।	7
+439	B1	test/OOD	- Tim Hansel -	टिम हैंसेंल	टिम हंसेल -	4
+440	B1	test/OOD	I just kind of drew it for you.	यह मैने आपके लिए बनाया है.	मैं सिर्फ तुम्हारे लिए इसे खींचता हूं।	8
+441	B1	test/OOD	Wherein thou seest neither curve nor ruggedness.	कि (ऐ शख्स) न तो उसमें मोड़ देखेगा और न ऊँच-नीच	और वहाँ तुम न तो घर्षण और न ही घर्षण देखते हो।	7
+442	B1	test/OOD	Haplogroup D (mtDNA)	मातृवंश समूह डी	Haplogroup D (एमटीडीएनए)	3
+443	B1	test/OOD	Ranking of ministers.	मंत्रियों की श्रेणियाँ	मंत्रियों की रैंकिंग	3
+444	B1	test/OOD	The former attends the customers who call at the store.	पूर्वोक्त स्टोर में आने वाले ग्राहकों की आवश्यकताओं की पूर्ति करते हैं	पहला उन ग्राहकों का दौरा करता है जो दुकान में कॉल करते हैं।	10
+445	B1	test/OOD	This car isn 't worth repairing.	यह कार मुरम्मत करवाने योग्य नहीं है.	यह कार मरम्मत के लायक नहीं है।	6
+446	B1	test/OOD	revolutionary	क्रांतिकारी	क्रांतिकारी	1
+447	B1	test/OOD	Perfective maintenance will save the money of your organization.	पूर्ण अनरक्षण, तुम्हारे संगठन की मुद्रा का संचयन करेगा।	सही रखरखाव आपके संगठन के पैसे बचाएगा।	9
+448	B1	test/OOD	Remote controls and modes:	रिमोट नियंत्रक तथा मोड्सः	दूरस्थ नियंत्रण और मोड:	4
+449	B1	test/OOD	mess	अंबार	मेकअप	1
+450	B1	test/OOD	Ghazal	ग़ज़लकार	गैजेट	1
+451	B1	test/OOD	A system of secret writing.	गूढ लिपि (संकेताक्षरों) में लिखने की प्रणाली।	एक गुप्त लेखन प्रणाली।	5
+452	B1	test/OOD	CRL cache cleared successfully.	सीआरएल कैश को सफलतापूर्वक साफ किया गया.	CRL कैश सफलतापूर्वक साफ किया गया है।	4
+453	B1	test/OOD	numberless	असंख्यात	अनगिनत	1
+454	B1	test/OOD	"As your late uncle 's friend and attorney,	"अपने देर चाचा के दोस्त और वकील के रूप में,	"आपका अंतिम चाचा के दोस्त और वकील के रूप में,	8
+455	B1	test/OOD	- s sleep value (default 8) - s	सुप्त मान (मूलभूत 8)	- s नींद मूल्य (डिफ़ॉल्ट 8) - s	8
+456	B1	test/OOD	Policy will be distributed after computation of demands.	मांग संगणना के पश्चात् ही निधी वितरण होगा।	मांगों की गणना के बाद नीति वितरित की जाएगी।	8
+457	B1	test/OOD	clucene: / search? query = any:\\\\ {@}	Name	पूछताछ : पूछताछ : पूछताछ : पूछताछ : पूछताछ	7
+458	B1	test/OOD	Log-in to CRA system (www.cra-nsdl.com) using one user Id	एक यूजर आईडी का उपयोग करके सीआरए सिस्टम (www.cra-nsdl.comमें लॉग- इन करना।	एक उपयोगकर्ता आईडी का उपयोग करके सीआरए सिस्टम (www.cra-nsdl.com) में लॉग इन करें	9
+459	B1	test/OOD	Above all, challenge yourself.	सबसे बड़ी बात है कि स्वयं को चुनौती दें.	सबसे पहले, खुद को चुनौती दें।	4
+460	B1	test/OOD	card	कार्ड	कार्ड	1
+461	B1	test/OOD	The inner cells - - pick a suitable color.	भीतरी कोशिकाओं-एक उपयुक्त रंग चुनें।	आंतरिक कोशिकाएं - - एक उपयुक्त रंग चुनें।	9
+462	B1	test/OOD	lance nematode	बल्लमनुमा सूत्रकृमि	लैंडिंग Nematode	2
+463	B1	test/OOD	Consciousness was gone.	चेतना न जाने कहां विलीन हो गई!	जागरूकता चली गई।	3
+464	B1	test/OOD	Central Power Research Institute	केन्द्रीय विद्युत अनुसंधान संस्थान	केंद्रीय बिजली अनुसंधान संस्थान	4
+465	B1	test/OOD	Events	घटनाएँObject name: Object type	घटनाएं	1
+466	B1	test/OOD	Also, there will now be tax deduction at source.	फिर, स्त्रोत पर भी कर वसूल जाएगा.	इसके अलावा, अब स्रोत पर कर छूट होगी।	9
+467	B1	test/OOD	anthropologists	मानव विज्ञानी	एंथ्रोपोलॉजिस्ट	1
+468	B1	test/OOD	File & size is:	फ़ाइल आकार हैः (s)	फ़ाइल और आकार:	4
+469	B1	test/OOD	And it was true	और यह सच था.	और यह सच था	4
+470	B1	test/OOD	Some children are aggressive, some are shy.	कुछ बच्चे आक्रामक प्रवृत्ति के होते हैं और कुछ शर्मीले।	कुछ बच्चे आक्रामक हैं, कुछ शर्मीली हैं।	7
+471	B1	test/OOD	Fund created towards meeting family pension needs.	परिवार पेंशन दायित्वों के निर्वहन के लिए सृजित कोष।	परिवार की सेवानिवृत्ति की जरूरतों को पूरा करने के लिए बनाया गया है।	7
+472	B1	test/OOD	And [by] the promised Day	और उस दिन की जिसका वायदा किया गया है	जिस दिन वादा किया गया है	5
+473	B1	test/OOD	Dimensions	पिक्सेल आयाम (P)	आयाम	1
+474	B1	test/OOD	Sorry, this experiment is not available on your platform.	क्षमा करें, यह प्रयोग आपके प्लेटफ़ॉर्म पर उपलब्ध नहीं है.	क्षमा करें, यह प्रयोग आपके प्लेटफॉर्म पर उपलब्ध नहीं है।	9
+475	B1	test/OOD	is the most ecologically responsible purchase to make.	पर्यावर्ण के हिसाब से सबसे जिम्मेदारी की ख़रीदारी कौनसी होगी?	यह सबसे पर्यावरणीय रूप से जिम्मेदार खरीद है।	8
+476	B1	test/OOD	Import your notes from Tomboy.	टामब्वॉय से अपना नोट्स आयात करें।	Tomboy से अपने नोटों को आयात करें।	5
+477	B1	test/OOD	Photo from internal camera	आंतरिक कैमरे का फ़ोटो	आंतरिक कैमरे से फोटो	4
+478	B1	test/OOD	agility	फुर्ती	Agility के लिए	1
+479	B1	test/OOD	Why is it so?	क्यों?	ऐसा क्यों है?	4
+480	B1	test/OOD	partridge	तैतिर	पैट्रिक	1
+481	B1	test/OOD	Position	à¤¸à¤¹à¥	स्थिति	1
+482	B1	test/OOD	He also did not give up strenuous journeys.	उन्होने अपनी अपाध्य यात्राएं भी नहीं छोड़ी।	उन्होंने भी कठोर यात्राओं को नहीं छोड़ा।	8
+483	B1	test/OOD	List of presidents of America	अमेरिका के राष्ट्रपतियों की सूची	अमेरिका के राष्ट्रपतियों की सूची	5
+484	B1	test/OOD	Zaire River	कोंगो	ज़ायर नदी	2
+485	B1	test/OOD	seventh heaven	अत्यानन्द	सातवें स्वर्ग	2
+486	B1	test/OOD	Can I use any phone handset to save/backup my data?	क्या मैं अपना डेटा सेव करने/बैकअप के लिए किसी भी फोन हैंडसेट का उपयोग कर सकता हूं?	क्या मैं अपने डेटा को सहेजने / बैकअप करने के लिए किसी भी फोन हस्तमैथुन का उपयोग कर सकता हूं?	10
+487	B1	test/OOD	salary	वेतन	मजदूरी	1
+488	B1	test/OOD	xiii	१३	xiii	1
+489	B1	test/OOD	List Show Addresses	दिखायें पता सूची	सूची प्रदर्शित करें	3
+490	B1	test/OOD	cricket	चीरी	क्रिकेट	1
+491	B1	test/OOD	deductive reasoning	तार्किक अनुशीलन	डिड्यूक्टिव तर्क	2
+492	B1	test/OOD	Limit archive to:	अभिलेख को सीमित करेंः (v)	संग्रह को सीमित करें:	3
+493	B1	test/OOD	That’s a mistake.	यह एक गलती है।	यह एक गलती है।	3
+494	B1	test/OOD	http://www.presidentofindia.nic.in/press-release-detail.htm?1803	http://www.presidentofindia.nic.in/press-release-detail-hi.htm?1803	http://www.presidentofindia.nic.in/press-release-detail.htm?1803	1
+495	B1	test/OOD	fall back	पीछे रह जाना	वापस गिरना	2
+496	B1	test/OOD	No special handling of one - line captions	एक-पंक्ति कैप्शन के लिए कोई विशिष्ट हैंडलिंग नहीं	कोई विशेष प्रबंधन नहीं - लाइन कैप्शन	8
+497	B1	test/OOD	arisen	उठ	उभरे	1
+498	B1	test/OOD	‘Peace! ’—a watchword from the all - merciful Lord.	(उनपर) सलाम है, दयामय रब का उच्चारित किया हुआ	‘शांति’ – हर चीज़ से एक चेतावनी – दयालु प्रभु।	9
+499	B1	test/OOD	Complaint Form	शिकायत फॅार्म	शिकायत फॉर्म	2
+500	B1	test/OOD	Export all the selected types to a file.	सभी चयनित क़िस्मों को एक फ़ाइल में निर्यात करें.	सभी चुने हुए प्रकारों को एक फ़ाइल में निर्यात करें।	8
+501	B1	test/OOD	I had just joined the politics then.	उस समय नया-नया राजनीति में आया था।	तब मैं राजनीति में शामिल हो गया था।	7
+502	B1	test/OOD	Rangeela	रंगीला	रेंज	1
+503	B1	test/OOD	Failed to find ASUrl and OABUrl in autodiscover response ASUrl	और OABUrl को किसी स्वतःखोज अनुक्रिया में ढूँढ़ने में विफल	ASUrl और OABUrl को ऑटो डिस्कवरी प्रतिक्रिया में नहीं मिला	10
+504	B1	test/OOD	homogeneous	सजातीय	समलैंगिक	1
+505	B1	test/OOD	But the problem is	लेकिन समस्या है कि	लेकिन समस्या है	4
+506	B1	test/OOD	Prime time	मुख्य काल	पहली बार	2
+507	B1	test/OOD	Sucharita answered briefly with Yes.	>> सुचरिता ने कहाँ, हाँ।	सचिन तेंदुलकर ने संक्षिप्त रूप से हाँ जवाब दिया।	5
+508	B1	test/OOD	Institutions which are in addition to banking.	संस्थाएं जो बैंकिंग के अतिरिक्त हों।	बैंकिंग के साथ-साथ बैंकिंग के साथ-साथ बैंकिंग भी है।	7
+509	B1	test/OOD	jehad	जहाद	जिहाद	1
+510	B1	test/OOD	Persian	फारसी	फारसी	1
+511	B1	test/OOD	types of functions, and a very interesting thing would	फंक्षन का प्रकार, और एक बहुत रोचक चीज़ होगा	कार्यों के प्रकार, और एक बहुत ही दिलचस्प बात होगी	9
+512	B1	test/OOD	Jugular	कण्ठ सम्बन्धी	जंगली	1
+513	B1	test/OOD	garhwal himalayas	गढ़वाल हिमालय	Himalayas के बारे में	2
+514	B1	test/OOD	ad	विज्ञापन	एड	1
+515	B1	test/OOD	unwiseness	बेसमझी	अज्ञानता	1
+516	B1	test/OOD	Info page support	जानकारी पृष्ठ समर्थन	जानकारी पृष्ठ समर्थन	3
+517	B1	test/OOD	No calendars found, event cannot be added.	आपकी होम डिरेक्ट्री में कोई आई-केल फ़ाइलें नहीं है. आयात नहीं किया जा सकता.	कोई कैलेंडर नहीं मिला, घटना नहीं जोड़ा जा सकता है।	7
+518	B1	test/OOD	live in	निवास	में रहें	2
+519	B1	test/OOD	better	उन्नत करना	बेहतर	1
+520	B1	test/OOD	His memorial is sacred to his followers.	उनकी समाधि उनके अनुयाइयों के लिये पवित्र है।	उनकी स्मृति उनके अनुयायियों के लिए पवित्र है।	7
+521	B1	test/OOD	Find in Files	फ़ाइलें जोड़ें	फ़ाइलों में खोजें	3
+522	B1	test/OOD	murkily	विषादमय रूप-से	मोरक्को	1
+523	B1	test/OOD	that obesity is contagious.	कि मोटापा छूत की बीमारी है।	वजन घटाना संक्रामक है।	4
+524	B1	test/OOD	Soiled and Mutilated Banknotes	गंदे और कटे-फटे बैंकनोट	मिट्टी और मिट्टी के नकद	4
+525	B1	test/OOD	What is the status of current revenues?	अभी तक वर्तमान राजस्व की स्थिति क्या है?	वर्तमान आय की स्थिति क्या है?	7
+526	B1	test/OOD	cock-a-hoop	बड़बोला	कॉक-ए-होप	1
+527	B1	test/OOD	was making it very localized.	इसे बिलकुल ही स्थानीय बनाने में.	यह इसे बहुत स्थानीय बनाता है।	5
+528	B1	test/OOD	Let me do another example.	मैं एक और उधारण करता हूँ	मैं एक और उदाहरण करूँगा।	5
+529	B1	test/OOD	Granada	ग्रेनाडाspain _ provinces. kgm	ग्रेनाडा	1
+530	B1	test/OOD	advancement of religion	धर्म को अग्रसर करना	धर्म का प्रगति	3
+531	B1	test/OOD	Relating to being asymmetric or lacking dimensional relationship.	असममित होने से संबंधित अथवा विमीय संबंध की कमी।	असमीटिक होने या आयाम संबंधों की अनुपस्थिति के संबंध में।	8
+532	B1	test/OOD	Cursor Small RW	संकेतक छोटा आरडब्ल्यू	छोटे RW	3
+533	B1	test/OOD	fragility	नाजुकता	कमजोरी	1
+534	B1	test/OOD	Broadband Global Area Network	ब्रॉडबैंड ग्लोबल एरिया नेटवर्क	ब्रॉडबैंड ग्लोबल एरिया नेटवर्क	4
+535	B1	test/OOD	Maithili classic: Love Songs of Vidyapati.	मैथिली से : विद्यापति की पदावली।	Maithili क्लासिक: Vidyapati के प्रेम गीत।	6
+536	B1	test/OOD	Sensitivity	संवेदनशीलता	संवेदनशीलता	1
+537	B1	test/OOD	546 BC	५४६ ईसा पूर्व	546 ईसा पूर्व	2
+538	B1	test/OOD	Memory mapped I / O	स्मृति प्रतिचित्रित निगम-निवेश	मेमोरी मैप I / O	5
+539	B1	test/OOD	brigadier	ब्रिगेडिअर जनरल	ब्रिगेडियन	1
+540	B1	test/OOD	flavor food festival	फ्लेवर फूड-फेस्टीवल	स्वाद भोजन समारोह	3
+541	B1	test/OOD	Ma Hongkui	मा हांग कुइ	हांगकांग	2
+542	B1	test/OOD	A user - friendly IRC client	उपयोक्ता मित्रवत् आईआरसी क्लाएंट	एक उपयोगकर्ता - IRC ग्राहक	6
+543	B1	test/OOD	Phonetic	ध्वन्यात्मक	फ़ोनिक	1
+544	B1	test/OOD	Blur	धुंधला करेंComment	ब्लू	1
+545	B1	test/OOD	Although simple, the ploughman is not foolish.	हलवाहे सरल अवश्य होते हैं पर बेवकूफ नहीं।	हालांकि सरल है, प्लोगमैन मूर्ख नहीं है।	7
+546	B1	test/OOD	Bombay was there, or Delhi was there,	मुम्बई या दिल्ली,	मुंबई वहां था, या दिल्ली वहां था,	7
+547	B1	test/OOD	Sir, I am the daughter of a historian.	अध्यक्ष महोदय, मैं एक इतिहासकार की बेटी हूं।	मैं एक इतिहासकार की बेटी हूँ।	8
+548	B1	test/OOD	Pachyonychia congenita is also known as Jadassohn - Lewandowski Syndrome.	जन्मजात स्थूलनखता को जैड्ससोहन लेवैंडोवस्की सिंड्रोम के रूप में जाना जाता है	Pachyonychia congenita भी Jadassohn - Lewandowski सिंड्रोम के रूप में जाना जाता है।	10
+549	B1	test/OOD	leftism	वाम मार्ग	बाईं ओर	1
+550	B1	test/OOD	His moral earnestness was a liability rather than an asset.	उनकी नैतिक गंभीरता उनके लिए सहायक होने की बजाय एक बोझ थी।	उनकी नैतिक ईमानदारी एक संपत्ति के बजाय एक जिम्मेदारी थी।	10
+551	B1	test/OOD	Play in upper case letters	अपर केस अक्षर में खेलें	ऊपर के मामले में पत्रों में खेलें	5
+552	B1	test/OOD	38MB	38MB	38 एमबी	1
+553	B1	test/OOD	objection	उज्र	विरोध	1
+554	B1	test/OOD	quiver	थरथरी	क्यूवर	1
+555	B1	test/OOD	The programme of action was declared by the organizers.	प्रायजकों द्वारा कार्यक्रम योजना की घोषणा की गई।	कार्यक्रम आयोजकों द्वारा घोषित किया गया है।	9
+556	B1	test/OOD	ICD-10 Chapter I: Certain infectious and parasitic diseases	आइसीडी-१० अध्याय ब	ICD-10 अध्याय I: कुछ संक्रामक और तरल रोग	8
+557	B1	test/OOD	record book	लेखा	रिकॉर्ड किताब	2
+558	B1	test/OOD	adulthood	यौवनावस्था	वयस्कता	1
+559	B1	test/OOD	blub	पिनपिनाना	ब्लूबेरी	1
+560	B1	test/OOD	 Voter I - Card	 मतदाता पहचान पत्र	मतदाता I - कार्ड	5
+561	B1	test/OOD	seal / flippers _ BAR _ bird	सील मछली/तरणक-पाद _ BAR _ पक्षी	सील / फ्लिपर्स _ बार _ पक्षी	7
+562	B1	test/OOD	Sangam (film)	संगम (1964 फ़िल्म)	फ़िल्म (फिल्म)	2
+563	B1	test/OOD	brigade	ब्रिगेड	ब्रिगेड	1
+564	B1	test/OOD	MSME Rehabilitation Scheme	एम. एस. एम. इ. पुनर्वास योजना	MSME पुनर्वास योजना	3
+565	B1	test/OOD	Section - 13, Expenditure-Tax Act, 1987	धारा - 13, व्यय आयकर अधिनियम, 1987	अनुच्छेद 13 - खर्च-कर अधिनियम, 1987	6
+566	B1	test/OOD	They were all reported in the Press.	वे सब अखबारों में छपे थे।	यह सब प्रेस में बताया गया है।	7
+567	B1	test/OOD	five total slices.	पूरे पाँच टुकड़ो से बना होता है.	कुल 5 स्लाइड्स।	3
+568	B1	test/OOD	So it doesn 't matter how you associate the numbers.	तो यह मायने नही रखता की आप संख्यायें कैसे लिखते हो.	इससे कोई फर्क नहीं पड़ता कि आप संख्याओं को कैसे जोड़ते हैं।	10
+569	B1	test/OOD	gradually over daystakes more time.	धीरे-धीरे कुछ दिनों में अर्थात होने में अधिक समय लेती है.	धीरे-धीरे दिन-प्रतिदिन अधिक समय लेते हैं।	5
+570	B1	test/OOD	Things to do after usage of the gas cylinders	गैस सिलिंडर का प्रयोग करने के बाद क्याद करें	गैस सिलेंडर का उपयोग करने के बाद क्या करना है	9
+571	B1	test/OOD	golden	कांचन	गोल्डन	1
+572	B1	test/OOD	Take your successors into confidence.	अपने उत्तराधिकारियों को विश्वास में लें।	अपने उत्तराधिकारियों पर भरोसा रखें।	5
+573	B1	test/OOD	Robert Bly	राबर्ट ब्लै	रॉबर्ट ब्ली	2
+574	B1	test/OOD	Government - owned corporation	सार्वजनिक संस्था	सरकार - स्वामित्व वाली कंपनी	4
+575	B1	test/OOD	nobble	अगवा करना	नोबेल	1
+576	B1	test/OOD	and treating them as an enemy whom you kill	और उसे उस दुश्मन के माफ़िक मानिये जिसे आप मार देंगे	और उन्हें एक दुश्मन के रूप में व्यवहार करें जिसे आप मारते हैं	9
+577	B1	test/OOD	Pain that originate within the ear.	दर्द जो कि कान के भीतर उत्पन्न होता है।	दर्द जो कान के अंदर होता है।	6
+578	B1	test/OOD	watch over	निगरानी रखना	पर नजर रखें	2
+579	B1	test/OOD	Creditor on open Account	चालू खाते वाला लेनदार	खुले खाते में क्रेडिट	4
+580	B1	test/OOD	ISO 8859 - 13 Baltic 8859 - 13	आईएसओ बाल्टिक	आईएसओ 8859 - 13 बाल्टिक 8859 - 13	8
+581	B1	test/OOD	He also does a daily podcast.	वह एक दैनिक पॉडकास्ट भी करता है	इसके अलावा, वह एक दैनिक पॉडकास्ट भी बनाता है।	6
+582	B1	test/OOD	Download Grammar	व्याकरण	डाउनलोड करें Grammar	2
+583	B1	test/OOD	And so she told our team there, she said,	और उसने वहाँ हमारी टीम को बताया,	और इसलिए उसने हमारे टीम को वहां बताया, उसने कहा,	9
+584	B1	test/OOD	Rural employment and income levels suffered.	ग्रामीण रोजगार और आमदनी के स्तर पर बुरा असर पड़ा।	ग्रामीण रोजगार और आय के स्तर को पीड़ित किया गया है।	6
+585	B1	test/OOD	we see something very different.	तो वो अलग तरह से काम करते हैं।	हम कुछ बहुत अलग देखते हैं।	5
+586	B1	test/OOD	for over a year.	समुदायों को प्रेरित करते रहे	एक साल से अधिक के लिए।	4
+587	B1	test/OOD	olfactory organ	नासा	सुगंधित अंग	2
+588	B1	test/OOD	pugnacious	दंगई	पंडित	1
+589	B1	test/OOD	Dedication is needed for social work.	समाज सेवा मे समर्पण की भावना चाहिए।	सामाजिक कार्य के लिए समर्पण की जरूरत है।	6
+590	B1	test/OOD	bull account	तेजड़ियों का जोर	बुल खाता	2
+591	B1	test/OOD	judicial enquiry	अदालती जाँच	अदालत की जांच	2
+592	B1	test/OOD	Glsl Filter Plugin	जीएलएसएल फ़िल्टर प्लगइनName	Glsl फ़िल्टर प्लगइन	3
+593	B1	test/OOD	8. 100	8. 100	8 हजार 100	2
+594	B1	test/OOD	independent	अपरतंत्र	स्वतंत्र	1
+595	B1	test/OOD	Star	तार	स्टार	1
+596	B1	test/OOD	tuition	शिक्षा-शुल्क	ट्यूशन	1
+597	B1	test/OOD	Groups	समूह	समूहों	1
+598	B1	test/OOD	Tadjik	ताज़िकिस्तान	ताइवान	1
+599	B1	test/OOD	Ignored because default search is disabled by policy.	नीति के द्वारा डिफ़ॉल्ट खोज अक्षम कर दिए जाने के कारण उपेक्षित.	अनदेखा किया क्योंकि डिफ़ॉल्ट खोज नीति द्वारा अक्षम है।	8
+600	B1	test/OOD	Code	संहिता & #44;	कोड	1
+601	B1	test/OOD	Start time	प्रारंभ समय	शुरुआती समय	2
+602	B1	test/OOD	glue	ग्रंथन	गूगल	1
+603	B1	test/OOD	Console Message Viewer	कंसोल संदेश प्रदर्शकName	संदेश दृश्य संदेश दृश्य	3
+604	B1	test/OOD	Cassia tora	चकवँढ़	कैसिया टोर	2
+605	B1	test/OOD	Rani Jhansi Marine National Park	रानी झांसी समुद्री राष्ट्रीय उद्यान	Rani Jhansi समुद्री राष्ट्रीय उद्यान	5
+606	B1	test/OOD	Cleared security may be returned to the mortgager.	समाशोधित प्रतिभूति गिरवी रखने वाले को लौटा दी जानी चाहिए।	क्लीयर सुरक्षा ऋणदाता को वापस कर दिया जा सकता है।	8
+607	B1	test/OOD	Optometer	दृष्टिमापी, नेत्रापवर्तनमापी, नेत्रापवर्तनमापकयंत्र	ऑप्टोमीटर	1
+608	B1	test/OOD	Codariocalyx motorius	धवनि	Codariocalyx मोटरियस	2
+609	B1	test/OOD	Ministry of Finance	विमुद्रीकरण पर, वित्त मंत्री श्री अरुण जेटली कहते हैं कि मुश्किल फैसले शुरू में कठिन चरणों से गुजरते हैं क्योंकि ऐतिहासिक फैसलों में अस्थायी दर्द होता है।	वित्त मंत्रालय	3
+610	B1	test/OOD	Hide a Polygon	बहुभुज छुपाएँ	एक पॉलिगोन को छिपाएं	3
+611	B1	test/OOD	- Ralph Waldo Emerson -	राल्फ वाल्डो एमरसन	राल्फ वॉल्डो एमरसन -	5
+612	B1	test/OOD	Print server	मुद्रक परिसेवक	प्रिंट सर्वर	2
+613	B1	test/OOD	pen nib	जीभी	पेन नीब	2
+614	B1	test/OOD	sweet-talk	बहलाना	मीठा बातचीत	1
+615	B1	test/OOD	this pen size is right.	इस कलम का आकार सही है।	इस पेंसिल का आकार सही है।	5
+616	B1	test/OOD	eat	खाना	खाएं	1
+617	B1	test/OOD	expansionary impact	विस्तारक प्रभाव	विस्तार प्रभाव	2
+618	B1	test/OOD	surround	घेरे हुए होना	सर्वेक्षण	1
+619	B1	test/OOD	of the people in the country.	देश के लोगों की भलाई के लिए।	देश के लोगों के लिए।	6
+620	B1	test/OOD	you actually found the early passionate customer segments	आप वास्तव में जल्दी भावुक ग्राहक वर्ग पाया	आपने वास्तव में शुरुआती भावुक ग्राहक सेगमेंट पाए	8
+621	B1	test/OOD	Turkish (MacTurkish)	तुर्की (MacTurkish)	तुर्की भाषा (MacTurkish)	2
+622	B1	test/OOD	banian	यवफल	बनी	1
+623	B1	test/OOD	ruthless	बेरहम	बेहोश	1
+624	B1	test/OOD	Good and bad points of the character.	चारित्रिक गुण और अवगुण (अच्छाईयां और दोष)।	चरित्र के अच्छे और बुरे बिंदु।	7
+625	B1	test/OOD	And then your cousin	और फिर आपका भाई	और उसके बाद भाई-बहन	4
+626	B1	test/OOD	disqualify	अयोग्य घोषित	डिस्काउंट	1
+627	B1	test/OOD	Birthday and anniversary reminder	जन्मदिन और वर्षगांठ	जन्मदिन और वर्षगांठ यादें	4
+628	B1	test/OOD	5. Sadbhawana Park.	5. सद्भावना पार्क	5. सैडबहावाना पार्क	3
+629	B1	test/OOD	So you make these fine and learned speeches.	तो, आप ये सब बढिया और विद्वत्तापूर्ण भाषण दे रहे है।	इसलिए आप इन अच्छे और सीखे भाषणों को बनाते हैं।	8
+630	B1	test/OOD	quarter ended……	को समाप्त तिमाही	चौथी तिमाही खत्म...	2
+631	B1	test/OOD	& Cancel Row Changes	पंक्ति में किए गए परिवर्तनों के रद्द करें (C)	& रद्द रोल परिवर्तन	4
+632	B1	test/OOD	Enable HTML5 Local Storage HTML5	स्थानीय संग्रहण सक्षम करें	HTML5 स्थानीय भंडारण HTML5 सक्षम करें	5
+633	B1	test/OOD	February 31	३१ फ़रवरी	31 फरवरी	2
+634	B1	test/OOD	Column 2	स्तम्भ 2	स्तंभ 2	2
+635	B1	test/OOD	Which would envelope mankind. That would be a grievous affliction.	वह लोगों का ढाँक लेगा। यह है दुखद यातना!	जिससे मनुष्य को दुख पहुँचाएगा, यह दुखद दुख होगा।	10
+636	B1	test/OOD	Touch Optimized UI	स्पर्श अनुकूलित UI	अनुकूलित यूआई	3
+637	B1	test/OOD	Not (so do) the Servants of Allah, sincere and devoted.	अल्लाह के उन बन्दों की बात और है, जिन्हें उसने चुन लिया	अल्लाह के बन्दे ईमानदार और समर्पित नहीं हैं।	10
+638	B1	test/OOD	What is today 's status of Consolidated Stock?	समेकित स्टॉक की आज की स्थिति क्या है।	वर्तमान में कंसोर्टेड स्टॉक की स्थिति क्या है?	8
+639	B1	test/OOD	transplant	ट्रैंसप्लैंट	ट्रांसप्लांट	1
+640	B1	test/OOD	trigon	त्रिभुज	ट्रिगन	1
+641	B1	test/OOD	The licensee will have to sign here.	यहाँ अनुज्ञप्तिधारी का हस्ताक्षर होगा।	लाइसेंस प्राप्तकर्ता को यहां हस्ताक्षर करना होगा।	7
+642	B1	test/OOD	Cookie Details	कुकी विवरण	कुकी विवरण	2
+643	B1	test/OOD	war time price control	युद्धकालीन मूल्य नियंत्रण	युद्ध के समय की कीमत नियंत्रण	4
+644	B1	test/OOD	bus topology	बस	ट्रेन टॉपोलॉजी	2
+645	B1	test/OOD	Simultaneous equations	युगपत समीकरण	Simultaneous समीकरण	2
+646	B1	test/OOD	medico	उपचारक	मेडिकल	1
+647	B1	test/OOD	(b) Multilateral financial institutions, namely, IFC, ADB, CDC etc., or	(ख ) बहुपक्षीय वित्त संस्थायें, यानि, आर्इ एफ सी, ए डी बी, सी डी सी वगैरह, या	(b) बहुपक्षीय वित्तीय संस्थानों, अर्थात, आईएफसी, एडीबी, सीडीसी आदि, या	10
+648	B1	test/OOD	Thomas Nagy	थॉमस नेगी	थॉमस महान	2
+649	B1	test/OOD	Absence of insulin results in inhibition of glycolysis.	इंसुलिन की अनुपस्थिति में ग्लाइकोसिस का संदमन होता है।	इंसुलिन की अनुपस्थिति ग्लाइकोलिस को अवरुद्ध करती है।	8
+650	B1	test/OOD	But you don 't cross it once.	पर इसे केवल एक बार ही पार नहीं करना होता है।	लेकिन आप इसे एक बार पार नहीं करते हैं।	7
+651	B1	test/OOD	Open Task	खुले कार्य	खुले काम	2
+652	B1	test/OOD	So this is equal to 87. 5%.	तो ये बराबर है 87.5% के	तो यह 87.5% के बराबर है।	7
+653	B1	test/OOD	Stephenie Meyer	स्टेफनी मेयर	स्टीफनी मेयर	2
+654	B1	test/OOD	And so Narayanan became a cowherd.	ग्वाला अतः नारायण ग्वाला बन गया।	और नारियानान एक कवच बन गया।	6
+655	B1	test/OOD	Could not launch menu item	मेनू मद लांच नहीं कर पाए	मेनू आइटम नहीं लॉन्च कर सकते हैं	5
+656	B1	test/OOD	Add a new scheme	एक नई योजना जोड़ें	एक नई योजना जोड़ें	4
+657	B1	test/OOD	Cloud	बादल	क्लाउड	1
+658	B1	test/OOD	A 40 acre fort in the state of Kerala, India	भारत के केरल में 40 एकड का किला।	भारत के केरला राज्य में 40 हेक्टेयर की ताकत	10
+659	B1	test/OOD	utter	सुनाना	यूटर्स	1
+660	B1	test/OOD	instrument	मोहरा	उपकरण	1
+661	B1	test/OOD	supporting democratic countries all around the world.	दुनिया भरमे सभी लोकशाही देशो की मदद कर रहा हे	दुनिया भर के लोकतांत्रिक देशों का समर्थन करें।	7
+662	B1	test/OOD	Primary and secondary productivity,	प्राथमिक और मध्यवर्ती उत्पादकता,	प्राथमिक और माध्यमिक उत्पादकता	4
+663	B1	test/OOD	Supine	उत्तान, पीठ के बल लेटने की स्थिति	सुनील	1
+664	B1	test/OOD	Enter the city of contents here.	पाठ घुमाव जो प्रयोग में लेना है उसे यहाँ चुनें	यहां सामग्री के शहर में प्रवेश करें।	6
+665	B1	test/OOD	It held its inaugural conference in Poona in June 1938.	इसका प्रारंभिक सम्मेलन जून 1938 में पूना में हुआ।	यह जून 1938 में पुओना में अपनी उद्घाटन सम्मेलन आयोजित करता है।	10
+666	B1	test/OOD	In 1937, Japan invaded China. 1937	में जापान ने चीन पर आक्रमण किया।	1937 में जापान ने चीन पर हमला किया।	6
+667	B1	test/OOD	Slipping into the room she shut the door quickly.	कमरे में घुसते ही उसने जल्दी से दरवाज़ा बन्द कर दिया।	कमरे में उतरकर वह जल्दी से दरवाजा बंद कर देती थी।	9
+668	B1	test/OOD	Nicobar district	निकोबार जिला	निकोबरा जिला	2
+669	B1	test/OOD	I think there has been some misunderstanding here.	मुझे लगता है कि यहाँ कुछ ग़लतफ़ैमी हुई है।	मुझे लगता है कि यहां कुछ गलतफहमी हुई है।	8
+670	B1	test/OOD	rally	चिढ़ाना	रैली	1
+671	B1	test/OOD	Insert the words at the beginning of the sentence.	शब्दों को वाक्य के आरंभ में जोड़ें।	वाक्यांश की शुरुआत में शब्दों को शामिल करें।	9
+672	B1	test/OOD	He would stifle the fire within himself.	जो आग है उसको अंदर ही रखेगा।	वह अपने भीतर आग लगाता है।	7
+673	B1	test/OOD	And warn thou thy clan, the nearest ones.	और (ऐ रसूल) तुम अपने क़रीबी रिश्तेदारों को (अज़ाबे ख़ुदा से) डराओ	और अपनी क़ौम, निकटतम लोगों को चेतावनी दे।	8
+674	B1	test/OOD	Get the update list when the session starts	सत्र के आरंभ होने पर अद्यतन सूची पाएँ	सत्र शुरू होने पर अद्यतन सूची प्राप्त करें	8
+675	B1	test/OOD	southwest	अपरदक्षिण	दक्षिण पश्चिम	1
+676	B1	test/OOD	That 's it.	यही बात है।	यही वह है।	3
+677	B1	test/OOD	An Assistant dialog to simplify inverting of matrices	Name	मैट्रिक्स के आविष्कार को सरल बनाने के लिए एक सहायक संवाद	8
+678	B1	test/OOD	Stephenie Meyer	स्टैफ़िनी मेईर	स्टीफनी मेयर	2
+679	B1	test/OOD	Queue Length	क़तार लंबाई	लंबाई की जांच	2
+680	B1	test/OOD	long end of the market	दीर्घकाल में ब्याज दर, लाभ आदि में होनेवाले परिवर्तन/शेयर बाजार का दीर्घावधि श्रेष्ठ प्रतिभूति-संबंधी भाग	बाजार का लंबा अंत	5
+681	B1	test/OOD	Vinayak -   From our teachers.	विनायक - हमारे शिक्षकों से।	विनोद - हमारे शिक्षकों से।	5
+682	B1	test/OOD	non commercial	अवाणिज्यिक	गैर वाणिज्यिक	2
+683	B1	test/OOD	The ruler has moved pixelwise using the cursor keys	संकेतक कुंजियों की मदद से मापनी पिक्सल अनुसार खिसका हैName	क्यूसर कुंजी का उपयोग करके पिक्सेल के रूप में स्थानांतरित किया गया है	9
+684	B1	test/OOD	Applications for Loans and their processing	ऋणों के आवेदन और उन पर कार्रवाई करना	ऋण के लिए आवेदन और उनके प्रसंस्करण	6
+685	B1	test/OOD	Odissi Dance	पूर्वी समुद्र तट पर स्थित ओडिशा, ओड़ीसी नृत्‍य का घर है और भारतीय शास्‍त्रीय नृत्‍य के अनेक रूपों में से एक है ।	ओडिसी नृत्य	2
+686	B1	test/OOD	tympanum	कान का परदा	टिमपैन	1
+687	B1	test/OOD	An entrance which has a covering arch.	एक प्रवेश द्वार जिसके मेहराब पर आवरण है।	एक प्रवेश द्वार है जिसमें एक कवर आर्क है।	7
+688	B1	test/OOD	What to Do if You Find a Change	बदलाव नज़र आने पर क्या करें?	क्या करना है अगर आपको कोई बदलाव मिलता है	8
+689	B1	test/OOD	name	प्रख्यात	नाम	1
+690	B1	test/OOD	History of colonialism	उपनिवेशवाद का इतिहास	Colonialism का इतिहास	3
+691	B1	test/OOD	India is a young nation.	भारत एक युवा देश है।	भारत एक युवा देश है।	5
+692	B1	test/OOD	And it 's a big family reunion.	और ये बहुत बडा पारिवारिक सम्मेलन है।	और यह एक बड़ी परिवार की बैठक है।	7
+693	B1	test/OOD	Enter the lower boundary of the plotting area.	प्लाट क्षेत्र का निचला किनारा भरें.	निचले क्षेत्र की सीमा में प्रवेश करें।	8
+694	B1	test/OOD	wealthy person	ग़नी	अमीर आदमी	2
+695	B1	test/OOD	vowel	स्वर अक्षर	वॉवर	1
+696	B1	test/OOD	trespasser	घुसपैठिया	ट्रिगर	1
+697	B1	test/OOD	cat sleep	उँघाई	बिल्ली नींद	2
+698	B1	test/OOD	mediaserver; mediarenderer; share; audio; video; pictures;	मीडिया सर्वर; मीडिया रेंडरर; शेयर; ऑडियो; वीडियो; चित्र;	मीडिया सर्वर; मीडिया सर्वर; साझा; ऑडियो; वीडियो; तस्वीरें;	6
+699	B1	test/OOD	short-change	लूटना	छोटे बदलाव	1
+700	B1	test/OOD	I didn 't know what to say to him.	मुझे समझ में नहीं आ रहा था कि उससे क्या कहूँ।	मुझे नहीं पता था कि उसे क्या कहना है।	9
+701	B1	test/OOD	Then she stood back to look at the picture.	फिर वह दूर हटकर चित्र को देखने लगी।	फिर वह तस्वीर को देखने के लिए वापस खड़ी हो गई।	9
+702	B1	test/OOD	APANG	अपंग	एपेंग	1
+703	B1	test/OOD	Treatment -	चिकीत्सा-	उपचार -	2
+704	B1	test/OOD	'My presence there seemed to add to her shyness.	मेरी उपस्थिति उकसा संकोच और बढ़ा रही थी।	"मेरी उपस्थिति वहां उसकी चमक को जोड़ने लगती थी।	9
+705	B1	test/OOD	f - Block:	à¤à¤«à¤¼-à¤¬à¥à¤²à¥à¤:	ए - ब्लॉक :	3
+706	B1	test/OOD	heat	ऊष्म	गर्मी	1
+707	B1	test/OOD	Section - 27, Right to Information Act, 2005	धारा - 27, सूचना का अधिकार अधिनियम, 2005	अनुच्छेद 27 - सूचना के अधिकार कानून, 2005	8
+708	B1	test/OOD	The condition of unable to pay his debt.	वह स्थिति जिसमें कोई अपने ऋणों का शोधन करने में असमर्थ हो।	वह अपने ऋण का भुगतान करने में असमर्थ है।	8
+709	B1	test/OOD	myna	मदना	मिना	1
+710	B1	test/OOD	He hath raised the height thereof and perfected it.	कि उसी ने उसको बनाया उसकी छत को ख़ूब ऊँचा रखा	उसने उसकी ऊंचाई उठाई और इसे पूर्ण कर दिया।	9
+711	B1	test/OOD	soft market	गिरता/नरम बाजार	नरम बाजार	2
+712	B1	test/OOD	2. 150	2. 150	2. 150	2
+713	B1	test/OOD	Indeed he used to be joyful among his folk,	ये शख़्श तो अपने लड़के बालों में मस्त रहता था	निश्चय ही वह अपने लोगों के बीच खुशी से रहता था।	9
+714	B1	test/OOD	A guidance and good tidings for believers	(ये) उन ईमानदारों के लिए (अज़सरतापा) हिदायत और (जन्नत की) ख़ुशखबरी है	ईमान वालों के लिए मार्गदर्शन और अच्छी खबरें	7
+715	B1	test/OOD	By the winds sent forth in swift succession,	हवाओं की क़सम जो (पहले) धीमी चलती हैं	तेजी से उतरने वाले हवाओं के साथ,	8
+716	B1	test/OOD	no smoking	धूम्रपान निषेध	धूम्रपान नहीं	2
+717	B1	test/OOD	merge	मिलाएं	मिश्रण	1
+718	B1	test/OOD	creep	सटक लेना	क्रीप	1
+719	B1	test/OOD	'Dan' symbolises piousness, while Villagisation 'sociality.	दान पवित्रता का द्योतक है और गामीकरण सामाजिकता का।	'डैन' पवित्रता का प्रतीक है, जबकि Villagisation 'सामाजिकता।	6
+720	B1	test/OOD	The Emerald prospered for some time.	इमेराल्ड कुद समय तक फलती-फूलती रही।	थोड़ी देर के लिए इमरजेंसी बढ़ रही है।	6
+721	B1	test/OOD	sachin tendulkar lends a helping hand	सचिन तेंडुलकर उभयहस्त हैं।	सचिन तेंदुलकर एक सहायक हाथ उधार लेते हैं	6
+722	B1	test/OOD	And most surely you pass by them in the morning,	और ऐ अहले मक्का तुम लोग भी उन पर से (कभी) सुबह को और (कभी) शाम को (आते जाते गुज़रते हो)	और निश्चय ही तुम सुबह में उनके पास जाओगे।	10
+723	B1	test/OOD	fifteen	पंद्रह	पंद्रह	1
+724	B1	test/OOD	Tracheotomy	श्वासप्रणालछेदन	Tracheotomy के बारे में	1
+725	B1	test/OOD	revenue model is licensing. Its a fee for use for	राजस्व मॉडल लाइसेंस है। यह सा शुल्क के लिए उपयोग करने के लिए	आय मॉडल लाइसेंस है. यह उपयोग के लिए एक शुल्क है	10
+726	B1	test/OOD	rude	उजड्ड	गुलाबी	1
+727	B1	test/OOD	We 'll say that' s east.	हम यही पूर्व कहता हूँ।	हम ‘उत्तर’ कहेंगे।	6
+728	B1	test/OOD	pull	आकर्षना	धीरे	1
+729	B1	test/OOD	Nikolas Zimmermann	निकोलस जिमरमैन	निकोलस ज़िमरमैन	2
+730	B1	test/OOD	Chris Ross	क्रिस रॉस	क्रिस रॉस	2
+731	B1	test/OOD	vale	घाटी	वैल	1
+732	B1	test/OOD	content	छकाछक	सामग्री	1
+733	B1	test/OOD	genome	संजीन	जीनोम	1
+734	B1	test/OOD	interbred	वर्ण संकर	इंटरव्यू	1
+735	B1	test/OOD	arrogant	शेख़ीख़ोर	अहंकार	1
+736	B1	test/OOD	get down	अरम्भना	नीचे जाओ	2
+737	B1	test/OOD	chutney	चटनी	चैटनी	1
+738	B1	test/OOD	Hitu 's tone was gruff, accompanied by an impatient look.	हितु की आवाज में तल्वी थी और आंखों में झुंझलाहट।	हिटू का टोन भयानक था, एक अविश्वसनीय नज़र के साथ।	10
+739	B1	test/OOD	musicians	संगीतज्ञ	संगीतकार	1
+740	B1	test/OOD	Theme Not Loaded	थीम लोड किया हुआ नहीं है	लोड नहीं हुआ विषय	3
+741	B1	test/OOD	produced	जन्य	उत्पादित	1
+742	B1	test/OOD	evaluate that parentheses, you literally just get 4, and then	हम पाते हैं 5 और जब आप उस कोष्ठक का मान निकलते आपको 4 मिलता है.	यह मूल्यांकन करने के लिए कि पारदर्शिताओं, आप सचमुच केवल 4 प्राप्त करते हैं, और फिर	10
+743	B1	test/OOD	Department of Subsidiaries and Strategic Investments	सहायक संस्थाएं और निवेश कौशल विभाग	सहायक कंपनियों और रणनीतिक निवेश	6
+744	B1	test/OOD	The nurse was instructed about the proper way of medication.	नर्स को सही ढंग से दवा देने का के अनुदेश दिए गए	नर्स को दवा के सही तरीके के बारे में निर्देश दिया गया था।	10
+745	B1	test/OOD	stunning	सनसनीख़ेज	अद्भुत	1
+746	B1	test/OOD	The People of the Woods disbelieved the messengers.	अल-ऐकावालों ने रसूलों को झुठलाया	अल्लाह के रसूल (सल्लल्लाहु अलैहि व सल्लम) ने क़ुरआन में क़ुरआन की आयतों का उल्लंघन किया है।	8
+747	B1	test/OOD	& Previous	पिछला (& P)	& पिछला	2
+748	B1	test/OOD	Indeed it is a glorious Quran,	नहीं, बल्कि वह तो गौरव क़ुरआन है,	निश्चय ही यह एक महान क़ुरआन है	6
+749	B1	test/OOD	I _ mport...	आयात करें (_ m)...	मैं एमपीओ...	3
+750	B1	test/OOD	And the teachers would write, saying,	और टीचर लिखते थे,	और शिक्षकों ने लिखा होगा, कहते हैं,	6
+751	B1	test/OOD	But the effort was wasted.	लेकिन यह प्रयत्न विफल रहा।	लेकिन प्रयास बर्बाद हो गया।	5
+752	B1	test/OOD	Qualification	अहर्ता	योग्यता	1
+753	B1	test/OOD	Experimentation with alcohol, cigarettes	शराब व सिगरेट का प्रयोग	शराब, सिगरेट के साथ प्रयोग	4
+754	B1	test/OOD	Apply mailbox files	सभी फ़ाइलें	Mailbox फ़ाइलों का उपयोग करें	3
+755	B1	test/OOD	Place where someone is born.	जिस स्थान पर जन्म हुआ हो।	जहां किसी का जन्म होता है।	5
+756	B1	test/OOD	adermin	पाइरीडाक्समिन	एडमैन	1
+757	B1	test/OOD	non - traded shares	निष्क्रिय शेयर	नहीं - व्यापार किए गए शेयर	4
+758	B1	test/OOD	quiescent	निष्क्रिय	शांत	1
+759	B1	test/OOD	in the tens place	दस सथानिये मान पर	दस स्थानों में	4
+760	B1	test/OOD	Women are refusing to marry men without toilets.	लड़कियाँ अब बिना शौचालय वाले आदमियों से शादी करने से इंकार कर रही हैं.	महिलाएं बाथरूम के बिना पुरुषों से शादी करने से इनकार करती हैं।	8
+761	B1	test/OOD	When the sun shall be wound round,	जिस वक्त आफ़ताब की चादर को लपेट लिया जाएगा	जब सूर्य चोट लगती है,	7
+762	B1	test/OOD	proudly	साभिमान	गर्व से	1
+763	B1	test/OOD	How to install and remove software in Ubuntu.	ऊबुन्टु में सौफ़्टवेयर कसे स्थपित करें	Ubuntu में सॉफ्टवेयर कैसे स्थापित करें और हटाएं	8
+764	B1	test/OOD	where we promote the growth of some species	जहाँ हम कुछ प्रजातियों के विकास को बढ़ावा देते हैं	जहां हम कुछ प्रजातियों के विकास को बढ़ावा देते हैं	8
+765	B1	test/OOD	Gurjara - Pratihara	गुर्जर प्रतिहारो	इंदिरा - Pratihara	3
+766	B1	test/OOD	lose	गंवाना	खोना	1
+767	B1	test/OOD	Stop running search	चल रहे खोज को बंद करें (r)	खोज को रोकें	3
+768	B1	test/OOD	1833	१८३३	1833 में	1
+769	B1	test/OOD	This is relocation of the existing facilities at Tondiarpet, Chennai.	यह तोन्डियारपेट, चेन्नई में मौजूदा सुविधाओं का स्थानांतरण है।	यह Tondiarpet, Chennai में मौजूदा सुविधाओं का स्थानांतरण है।	10
+770	B1	test/OOD	proscription	निषेध	मुकदमा	1
+771	B1	test/OOD	to control anemia.	एनीमिया के लिए।	एनीमिया को नियंत्रित करें।	3
+772	B1	test/OOD	Goedel	गोडेल	खुशी	1
+773	B1	test/OOD	low ebb	मंदी-रुख	कम से कम ABB	2
+774	B1	test/OOD	Assessment of persons leaving India.	भारत छोड़ने वाले व्यक्तियों का निर्धारण	भारत से बाहर निकलने वाले लोगों की जांच	5
+775	B1	test/OOD	verandah	बरांदा	वेरिएंट	1
+776	B1	test/OOD	and three sleep on the mud and linoleum floor.	और तीन मिट्टी और लिनोलियम के फ़र्श पर।	और तीन नींद मल और लिनोल के फर्श पर।	9
+777	B1	test/OOD	Eugenia aromaticum	मादन	सुगंधित सुगंधित	2
+778	B1	test/OOD	And by oath of the morning, when it spreads light.	और सुबह की जब रौशन हो जाए	सुबह-सुबह जब वह प्रकाश फैलाता है।	10
+779	B1	test/OOD	Teachers corner	शिक्षक कोना	शिक्षकों के कोने	2
+780	B1	test/OOD	retrograde	पातुक	रिटर्न	1
+781	B1	test/OOD	Scanning the security updates repository...	सुरक्षा अपडेट कोष का निरीक्षण कर रहे हैं...	सुरक्षा अद्यतन रिपोर्टर स्कैन करें ...	5
+782	B1	test/OOD	In phiala	बोतल में, शीशी में	पियाला में	2
+783	B1	test/OOD	talk	उच्चरना	बातचीत	1
+784	B1	test/OOD	Window Mapped	विंडो प्रतिचित्रित	खिड़की का मैप	2
+785	B1	test/OOD	Marble	संगमर्मर	मरम्मत	1
+786	B1	test/OOD	In reality this is impossible.	किन्तु असल में यह बात असम्भव है।	वास्तव में यह असंभव है।	5
+787	B1	test/OOD	ERROR: No such member.	à¤¤à¥à¤°à¥à¤à¤¿: à¤à¤µà¥à¤§ à¤µà¥à¤ à¤à¤®à¤¾à¤à¤¡.	गलती: ऐसा कोई सदस्य नहीं है।	4
+788	B1	test/OOD	CAS	सीएएस	कैस	1
+789	B1	test/OOD	Tonsillitis	गलतुंडिका शोथ	टॉन्सिलिटिस	1
+790	B1	test/OOD	ectogony	एक्टोगोनी	इक्विटी	1
+791	B1	test/OOD	Available Slides	उपलब्ध स्लाइडें	उपलब्ध स्लाइड्स	2
+792	B1	test/OOD	Riders of bicycles or motorcycles.	साइकिल या मोटरसाइकिल सवार।	बाइक या मोटरसाइकिलों की सवारी।	5
+793	B1	test/OOD	http://www.presidentofindia.nic.in/press-release-detail.htm?1678	http://www.presidentofindia.nic.in/press-release-detail-hi.htm?1678	http://www.presidentofindia.nic.in/press-release-detail.htm?1678	1
+794	B1	test/OOD	System Messages - Messages directly sent from the game	à¤¤à¤à¤¤à¥à¤° à¤¸à¤à¤¦à¥à¤¶-à¤¸à¤à¤¦à¥à¤¶ à¤à¥à¤² à¤¸à¥ à¤¸à¥à¤§à¥ à¤¹à¥ à¤à¥à¤à¤¾ à¤à¤¯à¤¾	सिस्टम संदेश - खेल से सीधे भेजे गए संदेश	9
+795	B1	test/OOD	plural form	बहुवचन	बहुआयामी रूप	2
+796	B1	test/OOD	Neurotoxic cause neuroinjury.	तंत्रिकाविषी के कारण तंत्रिकीय क्षति होती है।	न्यूरोटॉक्सी न्यूरोटॉक्सी का कारण बनता है।	3
+797	B1	test/OOD	Extended display identification data	विस्तारित प्रदर्शन पहचान डेटा	विस्तारित डिस्प्ले पहचान डेटा	4
+798	B1	test/OOD	Pahar	पहर	पाउडर	1
+799	B1	test/OOD	Nay! if you had known with a certain knowledge,	कुछ नहीं, अगर तुम विश्वसनीय ज्ञान के रूप में जान लो! (तो तुम धन-दौलत के पुजारी न बनो)-	और यदि तुम जानते हो, तो	9
+800	B1	test/OOD	'One Sixth' also refers to the untouchable population of India.	छठा भाग में भारत की अछूत जनता का भी जिक्र है।	'एक छठे' भी भारत की अप्रचलित आबादी को संदर्भित करता है।	10
+801	B1	test/OOD	the difference in their ages?	तो उनके उम्र में अंतर क्या है.	उनकी उम्र में अंतर क्या है?	5
+802	B1	test/OOD	http://presidentofindia.nic.in/press-release-detail.htm?867	http://presidentofindia.nic.in/press-release-detail-hi.htm?867	http://presidentofindia.nic.in/press-release-detail.htm?867	1
+803	B1	test/OOD	arm	भुजा	हाथ	1
+804	B1	test/OOD	Mouse accessibility requires Mousetweaks to be installed on your system.	माउस पहुँच के लिए माउसट्वीक को आपके तंत्र पर संस्थापित करने की जरूरत है.	माउस सुलभता आपके सिस्टम पर Mousetweaks स्थापित करने की आवश्यकता है।	10
+805	B1	test/OOD	Dutt will be going back day after tomorrow.	6. दत्त परसों वापस जायेंगे।	ड्यूटी कल के बाद दिन-प्रतिदिन वापस जाएगी।	8
+806	B1	test/OOD	ram	दुरमिस	रैम	1
+807	B1	test/OOD	sapless	तुनक	साबित	1
+808	B1	test/OOD	The official legal requests and applications for hearing.	सुनवाई के लिए आधिकारिक कानूनी प्रार्थनाएं और आवेदन।	आधिकारिक कानूनी अनुरोध और सुनवाई के लिए अनुरोध।	8
+809	B1	test/OOD	AOA	AOA	एओए	1
+810	B1	test/OOD	establishment of the forward block	फॉरवर्ड ब्लॉक की स्थापना	आगे के ब्लॉक का निर्माण	5
+811	B1	test/OOD	except for the chosen servants of Allah?	अलबत्ता अल्लाह के बन्दों की बात और है, जिनको उसने चुन लिया है	अल्लाह के चुने हुए बन्दों के सिवा और क्या?	7
+812	B1	test/OOD	Tearoff	टीयरऑफ	Tearoff	1
+813	B1	test/OOD	investing	विनियोग	निवेश	1
+814	B1	test/OOD	Hospital	चिकित्सावाले	अस्पताल	1
+815	B1	test/OOD	Sometimes editors would tell their cartoonists	कभी-कभी संपादक कार्टूनिस्टों को	कभी-कभी संपादक अपने कार्टूनकारों को बताते हैं	6
+816	B1	test/OOD	trophoblast, or the outer membrane, is kind of this huge	trophoblast, या बाहरी झिल्ली की तरह यह बहुत बड़ा है	trophoblast, या बाहरी membrane, इस तरह के विशाल है	10
+817	B1	test/OOD	give-up the ghost	परलोक सिधारना	भूत को उजागर करें	3
+818	B1	test/OOD	C - DAC has initiated various projects such as:	सी-डैक ने कई सारे प्रॉजेक्ट की शुरूआत की है, जैसेः	C - DAC ने विभिन्न परियोजनाओं को शुरू किया है जैसे:	9
+819	B1	test/OOD	No composites are permitted as per law.	कानून के अनुसार किसी को सम्पूर्ण अनुमति नहीं दी गई है।	कोई कॉम्प्लेक्स कानून के अनुसार अनुमति नहीं है।	7
+820	B1	test/OOD	Saving new "% 1" object failed.	नई वस्तु "% 1" सहेजने में असफल.	नए "% 1" वस्तु को बचाने में विफल रहा।	6
+821	B1	test/OOD	4. Rheumatic fever	5. खसरा	4. रीमेटिक बुखार	3
+822	B1	test/OOD	CalDAV Calendar sources CalDAV	पंचांग स्रोत	CalDAV कैलेंडर स्रोतों CalDAV	4
+823	B1	test/OOD	Such loans tenure of which is coming to an end.	ऐसे ऋण जिनकी अवधि पूर्ण हो रही हो।	इस तरह के ऋण का वेतन जिसका अंत हो रहा है।	10
+824	B1	test/OOD	master	हेडमास्टर	मास्टर	1
+825	B1	test/OOD	when I 've felt this is “Mission: Impossible. ”	जब मुझे लगा की यह “मिशन असंभव” है	जब मैंने महसूस किया कि यह "मिशन: असंभव है।	9
+826	B1	test/OOD	prior	महंत	पहले	1
+827	B1	test/OOD	ornamented	सज्जित	सजावटी	1
+828	B1	test/OOD	successively	सिलसिलेवार	लगातार	1
+829	B1	test/OOD	This release issued at 1845 hrs.	यह विज्ञप्ति 1845 बजे जारी की गई.	यह रिलीज 1845 में जारी की गई थी।	6
+830	B1	test/OOD	due west	किबलई	पश्चिम के लिए	2
+831	B1	test/OOD	Pataal Bhairavi	पाताल भैरवी	पैटाल बहेरावी	2
+832	B1	test/OOD	A unit which consists of various segments.	ऐसी इकाई जो विभिन्न खंडों को मिलाकर बनी हो।	एक इकाई जो विभिन्न खंडों से बना है।	7
+833	B1	test/OOD	farrukhabad	र्फ़रुखाबाद	Farrukhabad के बारे में	1
+834	B1	test/OOD	Rescheduling its loans.	इसके ऋणों को पुनःअनुसूचित करना	अपने ऋण को पुनर्स्थापित करें।	3
+835	B1	test/OOD	foreigners	विदेशी	विदेशियों	1
+836	B1	test/OOD	Ferry crossing was very memorable for tourist in bakkhali.	बख्खाली में पर्यटकों के लिए नौका से समुद्री सफर यादगार रहा।	ट्रेन पार बैकखाली में पर्यटकों के लिए बहुत यादगार था।	9
+837	B1	test/OOD	prospicient	दूरंदेश	भविष्यवाणी	1
+838	B1	test/OOD	POP3 error:% s.	% s त्रुटि भेजी जा रही है	POP3 त्रुटि: % s.	3
+839	B1	test/OOD	Please give the details of member 's ration card.	कुटुंब के सदस्यों का राशनकार्ड में विवरण दें।	कृपया सदस्य के संतुलन कार्ड के विवरण प्रदान करें।	9
+840	B1	test/OOD	Assistance on technical issues.	तकनीकी मुद्दों पर सहायता और निम्न सुविधाओं के लिए मार्गदर्शन	तकनीकी मुद्दों पर सहायता	4
+841	B1	test/OOD	incumbent (upon)	(के लिए) लाज़िमी, (के लिए) अनिवार्य, (पर) बाध्य	अधिनियम (अधिनियम)	2
+842	B1	test/OOD	Now, depending on your investors, this might be their strategy.	अब, अपने निवेशकों के आधार पर, यह उनकी रणनीति हो सकती है।	अब, आपके निवेशकों के आधार पर, यह उनकी रणनीति हो सकती है।	10
+843	B1	test/OOD	alimentary canal	पाचकनली	खाद्य चैनल	2
+844	B1	test/OOD	pt	à¤¸à¤à¤à¥à¤¯à¤¾à¤à¤	पीटी	1
+845	B1	test/OOD	For the petitioner and the deprived -	माँगनेवालों और वंचित का एक ज्ञात और निश्चित हक़ होता है,	मुकदमा करने वालों और मुकदमा करने वालों के लिए	7
+846	B1	test/OOD	IF (condition; if _ true; if _ false)	IF (शर्त; यदि _ सही है; यदि _ गलत है)	यदि (यदि सच है, यदि झूठ है)	8
+847	B1	test/OOD	Business intelligence	व्यवसाय ज्ञान, व्यवसाय बुद्धि	व्यावसायिक बुद्धि	2
+848	B1	test/OOD	Here, a "$" is replaced by the search string	यहाँ, "$" खोज स्ट्रिंग के द्वारा प्रतिस्थापित किया जाता है	यहाँ, एक "$" खोज श्रृंखला द्वारा प्रतिस्थापित किया जाता है	9
+849	B1	test/OOD	Bartolomeu Dias	बारटोलोमीयु डियास	Bartolomeu के दिन	2
+850	B1	test/OOD	sea	मगरधर	समुद्र	1
+851	B1	test/OOD	To send a thing by post.	किसी वस्तु को डाक द्वारा भेजा जाना।	पोस्ट के माध्यम से कुछ भेजने के लिए।	6
+852	B1	test/OOD	Issued To Organizational Unit	सांगठनिक इकाई (OU)	संगठनात्मक इकाई के लिए भेजा	4
+853	B1	test/OOD	angle	नमित होना	अंगूठी	1
+854	B1	test/OOD	Acacia nilotica	बबूल	Acacia Nilotica के बारे में जानकारी	2
+855	B1	test/OOD	Write cache	लेखन कैशे	कैश लिखें	2
+856	B1	test/OOD	queen bee	रानी मधुमक्खी	रानी बीयर	2
+857	B1	test/OOD	The next thing we need to look for are cycles.	अगली बात हमें देखने के लिए चक्र कर रहे हैं।	अगली चीज जो हमें खोजने की जरूरत है वह चक्र है।	10
+858	B1	test/OOD	Halifax	हैलीफ़ैक्सCity name (optional, probably does not need a translation)	हेलिकॉप्टर	1
+859	B1	test/OOD	Mauritius	मॉरिशस	Mauritius में	1
+860	B1	test/OOD	liquidation	परिसमापन	निलंबन	1
+861	B1	test/OOD	Agro - Storage centre:	कृषि भंडारण केन्द्र:	कृषि - भंडारण केंद्र:	4
+862	B1	test/OOD	What final decision did you take?	तुमने क्या निर्णयात्मक कदम उठाया?	आपने क्या अंतिम निर्णय लिया?	6
+863	B1	test/OOD	This results in the fibres separating.	इसके फलस्वरूप रेशे अलग हो जाते हैं।	इससे फाइबर अलग हो जाते हैं।	6
+864	B1	test/OOD	java	कॉफ़ी	जावा	1
+865	B1	test/OOD	hospitals	अस्पताल	अस्पतालों	1
+866	B1	test/OOD	epidemic cholera	फ़स्ली	संक्रामक कोलेरा	2
+867	B1	test/OOD	build	तैयार करवाना	निर्माण	1
+868	B1	test/OOD	or what we have done,	या हमने अब तक क्या किया है,	या जो हमने किया है,	5
+869	B1	test/OOD	All followers of these religions were termed as “”Dhimmis“”	इन सभी धर्मों के अनुयायियों को धिम्मी कहा गया।	इन सभी धर्मों के सभी अनुयायियों को "धमनी" के रूप में जाना जाता था।	9
+870	B1	test/OOD	cs	à¤¨à¥à¤¯à¥à¤à¥à¤°à¥à¤¨	जीएसटी	1
+871	B1	test/OOD	Legalism (Chinese philosophy)	न्यायवादियों	वैधता (चीनी दर्शन)	3
+872	B1	test/OOD	for you, but it works.	तुम्हारे लिए, लेकिन यह काम करता है।	आप के लिए, लेकिन यह काम करता है।	5
+873	B1	test/OOD	such as, "For what crime were they murdered?"	कि वह किस गुनाह के बदले मारी गयी	जैसे, "क्यों अपराध के लिए वे मारे गए थे?	8
+874	B1	test/OOD	Closed (% 1)	@info bug status	निलंबित (% 1)	3
+875	B1	test/OOD	account book	लेखा	अकाउंट किताब	2
+876	B1	test/OOD	Whether to beep on error.	क्या त्रुटि पर बीप करें.	या गलती से पीते हैं।	5
+877	B1	test/OOD	Thex ld trade barriers are gradually disappearing.	व्यापार के घिसे-पिटे अवरोध लुप्त हो रहे हैं।	Thex ld व्यापार बाधाएं धीरे-धीरे गायब हो रही हैं।	7
+878	B1	test/OOD	Close current document	वर्तमान प्रलेख बंद करें	वर्तमान दस्तावेज के करीब	3
+879	B1	test/OOD	bait	चटकाना	बाइबल	1
+880	B1	test/OOD	right - pointing arrowhead	दाएँ ओर इंगित एरोहेड	दाईं ओर - ध्रुवीकरण	4
+881	B1	test/OOD	By the Clear Book,	गवाह है स्पष्ट किताब	स्पष्ट किताब के अनुसार,	4
+882	B1	test/OOD	Compression Level (0 = off, 10 = max):	संपीडन स्तर (0 = off, 10 = max):	संपीड़न स्तर (0 = बंद, 10 = मैक्स):	8
+883	B1	test/OOD	An epic by Magh Kumara Sambhavam, 1861.	माघ का महाकाव्य कुमार सम्भवम्, 1861।	Magh Kumara Sambhavam, 1861 का एक ऐप।	7
+884	B1	test/OOD	crystalline lens	लैन्स	क्रिस्टल लेंस	2
+885	B1	test/OOD	Hindi prints	हिन्दी छविया	भारतीय प्रिंट	2
+886	B1	test/OOD	This argument is devoid of any merit.	इस तर्क में कोई दम नहीं है.	इस तर्क को किसी भी हित से छूट दी जाती है।	7
+887	B1	test/OOD	lustrous	झमाझम	चमकदार	1
+888	B1	test/OOD	We are lonely, there is no one for us.	लेकिन हमारा कोई नहीं होता, हम बिल्कुल अकेले होते है।	हम अकेले हैं, हमारे लिए कोई नहीं है।	9
+889	B1	test/OOD	Indeed, your God is One,	कि तुम्हारा पूज्य-प्रभु अकेला है।	निश्चय ही तुम्हारा परमेश्वर एक है	5
+890	B1	test/OOD	And there are lots of physical parameters that change	और बहुत सारे भौतिक मापदंड हैं जो बदलते हैं	और कई शारीरिक पैरामीटर हैं जो बदलते हैं	9
+891	B1	test/OOD	Merge result	In the sense of a blank word list	मिश्रित परिणाम	2
+892	B1	test/OOD	disillusionment	वैराग्य	निराशा	1
+893	B1	test/OOD	ostiary	द्वारिक	ओस्टिया	1
+894	B1	test/OOD	In mathematics, Quotient means the number obtained by division.	गणित में, भागफल का अर्थ होता है भाग करने पर प्राप्त हुई संख्या।	गणित में, Quotient का अर्थ है विभाजन द्वारा प्राप्त संख्या।	9
+895	B1	test/OOD	Peritoneoscope is also known as laparoscope.	पर्युदर्यादर्शी को लैपैरोस्कोप भी कहते हैं।	Peritoneoscope को laparoscope के रूप में भी जाना जाता है।	6
+896	B1	test/OOD	Zheng Bijian	बिज्यान जैंग	Zheng बीजियान	2
+897	B1	test/OOD	< < Files	<<फ़ाइलें	» फ़ाइल	3
+898	B1	test/OOD	being	जीवात्मा	होना	1
+899	B1	test/OOD	connect	लगना	कनेक्शन	1
+900	B1	test/OOD	This item is followed by 'Kutira' horse.	इसके उपरांत कुतिरा घोड़ा प्रस्तुत किया जाता है।	इस आइटम का अनुसरण 'कुटिया' घोड़े द्वारा किया जाता है।	7
+901	B1	test/OOD	Ap	आप	एपी	1
+902	B1	test/OOD	From today you 'll have lots of milk to drink.	आज से तुम्हें छककर दूध पीने को मिलेगा।	आज से आपको पीने के लिए बहुत दूध मिलेगा।	10
+903	B1	test/OOD	founder	पिता	संस्थापक	1
+904	B1	test/OOD	mulishness	मताग्रह	मलहम	1
+905	B1	test/OOD	gum	लस	गूगल	1
+906	B1	test/OOD	dilemma	उधेड़बुन	विरोधाभास	1
+907	B1	test/OOD	Bridges:	पुलः	पुल :	1
+908	B1	test/OOD	(a) be in the prescribed form ;	(क) विहित फार्म में होगा;	(a) निर्धारित रूप में होना;	7
+909	B1	test/OOD	Description: This is the head of Jina.	विवरण: यह जिना का मुखिया है।	विवरण: यह जेना का सिर है।	7
+910	B1	test/OOD	Nothing irregular has been done.	कोई भी अनियमित बात नहीं की गई है।	कुछ भी अनैच्छिक नहीं किया गया है।	5
+911	B1	test/OOD	Receding gums caused by improper brushing or gum disease.	गलत ब्रश करने या मसूड़ों में बीमारी होने के कारण मसूड़ों का पीछे सिकुड़ जाना.	अपर्याप्त ब्रश या रबर की बीमारी के कारण रगड़ने वाले रबरों का कारण बनता है।	9
+912	B1	test/OOD	A mother is responsible for the conduct of her children.	एक माँ अपने बच्चों के बर्ताव के लिए ज़िम्मेदार होती है।	एक मां अपने बच्चों के व्यवहार के लिए जिम्मेदार है।	10
+913	B1	test/OOD	But, whoever it was, he, or she, would always say:	मुझे हमेशा यही जवाब मिलता,	लेकिन, जो भी वह था, वह, या वह, हमेशा कहेंगे:	10
+914	B1	test/OOD	Rivalsar Lake holds religious importance for Sikhs and Buddhists.	रिवालसर झील बौद्ध मत और सिख मतावलंबियों के लिए विशेष रूप से आदरणीय है।	Rivalsar झील सिखों और बौद्धों के लिए धार्मिक महत्व रखता है।	9
+915	B1	test/OOD	Windowing	गवाक्षन	खिड़की	1
+916	B1	test/OOD	Download National Anthem (817 KB, 052 Sec.)	राष्ट्रगान डाउनलोड करें (817,052.)	डाउनलोड National Anthem (817 KB, 052 सेकंड)	7
+917	B1	test/OOD	This is the fair copy of the letter.	यह पत्र की स्वच्छ प्रति है।	यह पत्र का सही प्रति है।	8
+918	B1	test/OOD	running	चलना	दौड़ना	1
+919	B1	test/OOD	tied shops	निबद्ध दुकानें	जुड़े दुकानें	2
+920	B1	test/OOD	large	दिलदरिया	बड़े	1
+921	B1	test/OOD	moonshine	बकवाद	चंद्रमा	1
+922	B1	test/OOD	Drawn amount is not much	आहरित की गई रकम अधिक नहीं है।	कटौती की मात्रा बहुत ज्यादा नहीं है	5
+923	B1	test/OOD	Transparency Officer:	पारदर्शिता अधिकारी:	पारदर्शिता अधिकारी :	2
+924	B1	test/OOD	1453	१४५३	1453	1
+925	B1	test/OOD	Chlamydomonas	क्लैमाइडोमोनस	क्लैमिडमोनस	1
+926	B1	test/OOD	officer	अधिकारी	अधिकारी	1
+927	B1	test/OOD	Close Orphaned	अन्य बंद करें	करीब दफनाया	2
+928	B1	test/OOD	& Chat	गपशप (C)	और चैट	2
+929	B1	test/OOD	Ah	एएच	एह	1
+930	B1	test/OOD	In the Name of Allah, the Merciful, the Most Merciful	अल्लाह के नाम से जो रहमान व रहीम है।	अल्लाह के नाम पर, दयावान, दयावान	10
+931	B1	test/OOD	The story is in first person narrative.	कथा प्रथम पुरूष मे कही गयी है और उपन्यास स्वंय वाचक है।	यह कहानी पहले व्यक्ति की कहानी है।	7
+932	B1	test/OOD	Decimal computer	दशमलव कंप्यूटर	decimal कंप्यूटर	2
+933	B1	test/OOD	Siwa Oasis	सीवा मरूद्यान	ओसामा ओसामा	2
+934	B1	test/OOD	spirits	मधुल	आत्मा	1
+935	B1	test/OOD	It has also been filmed, though not very successfully.	यह अंग्रेजी में भी अनूदित किये जाने योग्य है।	यह भी फिल्माया गया है, हालांकि बहुत सफल नहीं है।	9
+936	B1	test/OOD	Slide rule	विसर्पी गणक	स्लाइड नियम	2
+937	B1	test/OOD	Of these Lahadi is a popular one. '	लाडड़ी लोकप्रिय स्त्री नृत्य है.	इनमें से लाहदी एक लोकप्रिय है।	8
+938	B1	test/OOD	And when you expand the box, the firing location expands.	और जब बक्से को बड़ा करते है, तरंग भेजने की जगह भी बढती है।	और जब आप बॉक्स का विस्तार करते हैं, तो आग स्थान का विस्तार होता है।	10
+939	B1	test/OOD	and He has taught him the Explanation.	उसे बोलना सिखाया;	और उसने उसे स्पष्टीकरण सिखाया।	7
+940	B1	test/OOD	Related to the tissues surrounding a cell.	कोशिका को चारों ओर से घेरे रहने वाले ऊतक से संबंधित	एक कोशिका के आसपास के ऊतकों से संबंधित है।	7
+941	B1	test/OOD	feedback system	प्रति सूचना	Feedback सिस्टम	2
+942	B1	test/OOD	The freeing of a slave!	किसी गरदन का छुड़ाना	एक गुलाम की मुक्ति!	5
+943	B1	test/OOD	first	प्रथम	पहले	1
+944	B1	test/OOD	To Select Widgets From the Palette Window	पेलेटी विन्डो से विज़ेट चुनना।	पैलेट विंडो से Widgets का चयन करने के लिए	7
+945	B1	test/OOD	joining time	कार्यग्रहण समय	समय के साथ जुड़ें	2
+946	B1	test/OOD	A.—Meaning of certain expressions	क.–कतिपय पदों का अर्थ	A. कुछ अभिव्यक्तियों का मिश्रण	4
+947	B1	test/OOD	but, because of America 's cultural and economic power,	बल्कि इसलिए कि मैं अमेरिका की सांस्कृतिक और आर्थिक शक्ति की	लेकिन, अमेरिका की सांस्कृतिक और आर्थिक शक्ति के कारण,	9
+948	B1	test/OOD	S / MIME Signing Certificate:	प्रमाणपत्र सहेजें	S / MIME हस्ताक्षर प्रमाण पत्र:	5
+949	B1	test/OOD	Scripts	स्क्रिप्ट्सGenericName	लेखन	1
+950	B1	test/OOD	PM flags off 100th Kisan Rail	कृषि उत्पादों के मूल्य संवर्धन से संबंधित प्रसंस्करण उद्योग हमारी प्राथमिकता है: प्रधानमंत्री	100 वीं किज़ान रेल से पीएम का झंडा	6
+951	B1	test/OOD	Can parents, teachers and friends- carefully observe children?	क्या माता-पिता, शिक्षक और दोस्त बच्चों का ध्यानपूर्वक निरीक्षण कर सकते हैं?	क्या माता-पिता, शिक्षकों और दोस्तों- बच्चों को सावधानीपूर्वक देख सकते हैं?	8
+952	B1	test/OOD	Collecting and preserving funds.	नकदी निधि (कोष) की एकत्रित किए जाने की प्रक्रिया।	धन का संग्रह और संरक्षण।	4
+953	B1	test/OOD	Who has been recognised officially.	अधिकारिक तौर पर मान्यता प्राप्त।	जिसे आधिकारिक तौर पर मान्यता दी गई है।	5
+954	B1	test/OOD	He was admitted without the usual test.	उसे बिना परीक्षा दिये ही विहार में प्रवेश मिल गया।	उसे सामान्य परीक्षण के बिना स्वीकार किया गया था।	7
+955	B1	test/OOD	And they have increased the security	और उन्होंने सुरक्षा बढा दी है,	उन्होंने सुरक्षा बढ़ाई है।	6
+956	B1	test/OOD	6 times 5 is 30.	6 गुना 5 होता है 30	6 बार 5 30 है।	5
+957	B1	test/OOD	ICQ Reading status	आईसीक्यू पढ़ने की स्थितिComment	ICQ पढ़ने की स्थिति	3
+958	B1	test/OOD	papa	डैडी	पिताजी	1
+959	B1	test/OOD	Blank Lines	छैतिज पैमाना	सफेद लाइन	2
+960	B1	test/OOD	Target _ type:	लक्ष्य क़िस्मः	लक्ष्य के प्रकार:	3
+961	B1	test/OOD	I had the center, the medical center,	मेडिकल सेंटर था,	मेरे पास केंद्र था, चिकित्सा केंद्र,	7
+962	B1	test/OOD	same page	समान पृष्ठ	एक ही पृष्ठ	2
+963	B1	test/OOD	Error in file% 1 on line% 2 col% 3:% 4	फ़ाइल% 1 पंक्ति% 2 स्तम्भ% 3 में त्रुटिः% 4	फ़ाइल में त्रुटि% 1 ऑनलाइन% 2 col% 3:% 4	10
+964	B1	test/OOD	One of the Trematodea	गोलकृमियो मे से एक।	Trematodea के बारे में	4
+965	B1	test/OOD	Device	à¤µà¤°à¥à¤£à¤¨	डिवाइस	1
+966	B1	test/OOD	And warn your nearest relations,	और (ऐ रसूल) तुम अपने क़रीबी रिश्तेदारों को (अज़ाबे ख़ुदा से) डराओ	और अपने निकटतम रिश्तों को चेतावनी दें,	5
+967	B1	test/OOD	Goods will be supplied to the priority buyer first.	सबसे पहले प्राथमिकता प्राप्त क्रेता को माल की आपूर्ति की जायेगी।	वस्तुओं को प्राथमिकता खरीदार को पहले वितरित किया जाएगा।	9
+968	B1	test/OOD	quiver	स्पंद	क्यूवर	1
+969	B1	test/OOD	delight	आनंदप्रद	आनंद	1
+970	B1	test/OOD	List of members of Standing Committee	स्थायी समिति के सदस्यों की सूची	स्थायी समिति के सदस्यों की सूची	6
+971	B1	test/OOD	They all reached Amritsar safely.	वे सब सुरक्षित रूप से अमृतसर पहुंचे।	वे सभी सुरक्षित रूप से Amritsar तक पहुंच गए।	5
+972	B1	test/OOD	Set as Desktop Slideshow	बतौर डेस्कटॉप स्लाइडशो सेट करें	डेस्कटॉप Slideshow के रूप में सेट करें	4
+973	B1	test/OOD	poetry books.	साहित्यिक उल्लेख	कविता की किताबें	2
+974	B1	test/OOD	compromise	अनुबंध	समझौता	1
+975	B1	test/OOD	The environment set in which a mental patient lives.	वातावरण सेट जिसमें एक मानसिक रोगी रहता है.	जिस वातावरण में एक मानसिक रोगी रहता है।	9
+976	B1	test/OOD	Consolidated Abstract	समेकित सार	संक्षेप में Abstract	2
+977	B1	test/OOD	The entire superstructure is of brickwork.	संपूर्ण अधिरचना ईंटों की बनी हैं।	पूरी सुपरस्टार्टर ब्रिकवर्क से बना है।	6
+978	B1	test/OOD	brainy	संजीदा	ब्राइन	1
+979	B1	test/OOD	maelstrom	जलरंड	मैलस्ट्रोम	1
+980	B1	test/OOD	But no; I swear by what you see,	जो तुम्हें दिखाई देती हैं	और जो कुछ तुम देखते हो उससे मैं कसम खाता हूँ।	8
+981	B1	test/OOD	Why does carbon monoxide affect us this way?	कार्बन मोनाक्साइड का प्रभाव ऊपर किस तरह पड़ता है?	कार्बन मोनोऑक्साइड हमें इस तरह क्यों प्रभावित करता है?	8
+982	B1	test/OOD	and where religion can be twisted	और जहाँ धर्म को तोड-मरोड कर परोसा जा सकता है	और जहां धर्म को विचलित किया जा सकता है	6
+983	B1	test/OOD	noteworthy	अनुशीलनीय	ध्यान देने योग्य	1
+984	B1	test/OOD	Editor zoom operations	छैतिज पैमाना	zoom संपादक	3
+985	B1	test/OOD	In addition:	इस के अतिरिक्त ः।	इसके अलावा :	2
+986	B1	test/OOD	believing that a crushing calamity is about to strike them.	समझ रहें हैं कि उन पर मुसीबत पड़ने वाली है कि कमर तोड़ देगी	मानते हैं कि एक विनाशकारी अराजकता उन्हें मारने के लिए तैयार है।	10
+987	B1	test/OOD	State of Katar	क़ॉटार	कतर का राज्य	3
+988	B1	test/OOD	and the morning when it appears,	और प्रातःकाल जबकि वह पूर्णरूपेण प्रकाशित हो जाए।	और सुबह जब यह दिखाई देता है,	6
+989	B1	test/OOD	sulfuric acid	धातुशेखर	sulfuric एसिड	2
+990	B1	test/OOD	atomic number 79	शातकुंभ	परमाणु संख्या 79	3
+991	B1	test/OOD	letch	मधुकर	लैटिन	1
+992	B1	test/OOD	shaft	प्रसिति	शॉट	1
+993	B1	test/OOD	remarkable	चिंतनीय	अद्भुत	1
+994	B1	test/OOD	and the evil - doers will be in hell	और बदकार लोग यक़ीनन जहन्नुम में जज़ा के दिन	और बुराई - अपराधियों नरक में रहेगा	9
+995	B1	test/OOD	Personal:	निजी	व्यक्तिगत :	1
+996	B1	test/OOD	Applications in the {0} category {0}	विभाग के आवेदन	{0} श्रेणी में अनुप्रयोग {0}	6
+997	B1	test/OOD	“But surely … surely they don 't mean … ”“	लेकिन, सचमुच … <s> विश्वास नहीं होता … <s> शायद उनका मतलब … ”	“लेकिन निश्चित रूप से ... निश्चित रूप से इसका मतलब नहीं है ...”	10
+998	B1	test/OOD	millet	दीर्घनाल	लाखों	1
+999	B1	test/OOD	Vocational Education Department	व्यावसायिक शिक्षा विभाग	पेशेवर शिक्षा विभाग	3

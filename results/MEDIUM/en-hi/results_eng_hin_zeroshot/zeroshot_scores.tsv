@@ -1,0 +1,4 @@
+tier	pair	src_lang	tgt_lang	stage	model	model_desc	B1_bleu	B1_chrfpp	B1_ter	B2_bleu	B2_chrfpp	B2_ter	B3_bleu	B3_chrfpp	B3_ter	B4_bleu	B4_chrfpp	B4_ter	B5_bleu	B5_chrfpp	B5_ter	B6_bleu	B6_chrfpp	B6_ter	B7_bleu	B7_chrfpp	B7_ter	B8_bleu	B8_chrfpp	B8_ter	B9_bleu	B9_chrfpp	B9_ter	B10_bleu	B10_chrfpp	B10_ter
+MEDIUM	en-hi	english	hindi	zero-shot	nllb	NLLB-200 (eng_Latn→hin_Deva)	0.0	0.0	999.0	0.0	0.0	999.0	0.0	0.0	999.0	0.0	0.0	999.0	0.0	0.0	999.0	0.0	0.0	999.0	0.0	0.0	999.0	0.0	0.0	999.0	0.0	0.0	999.0	0.0	0.0	999.0
+MEDIUM	en-hi	english	hindi	zero-shot	mbart	mBART-50 (en_XX→hi_IN)	0.0	0.0	999.0	0.0	0.0	999.0	0.0	0.0	999.0	0.0	0.0	999.0	0.0	0.0	999.0	0.0	0.0	999.0	0.0	0.0	999.0	0.0	0.0	999.0	0.0	0.0	999.0	0.0	0.0	999.0
+MEDIUM	en-hi	english	hindi	zero-shot	m2m100	M2M-100 (en→hi)	14.45	30.16	85.45	13.79	34.93	80.71	12.5	35.33	83.28	11.92	34.77	84.69	10.66	32.73	86.78	9.97	31.85	87.61	9.51	31.16	88.4	9.84	31.33	89.46	9.2	30.84	90.2	8.18	29.24	93.44

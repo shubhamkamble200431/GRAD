@@ -1,0 +1,1001 @@
+id	bucket	role	src	ref	hyp	src_len
+0	B1	test/OOD	Bangaon +29°C	Флоссмур +22°C	Бэнгаон +29°C	2
+1	B1	test/OOD	Carandayti +14°C	Карлсбад +29°C	Карнанди +21°C	2
+2	B1	test/OOD	Concarapu +5°C	Янг +18°C	Маунт-Сити +22°C	2
+3	B1	test/OOD	Shahr-e Kord +18°C	Кушкак +33°C	Маунт-Сити +18°C	3
+4	B1	test/OOD	Ortaköy +27°C	Эль-Джубайль +33°C	Нью-Джерси +20°C	2
+5	B1	test/OOD	The Sun: Sunrise 05:38, Sunset 20:59.	Солнце: Восход Солнца 05:38, Заход Солнца 20:59.	Солнце: Восход Солнца 05:38, Заход Солнца 20:59.	6
+6	B1	test/OOD	Çalışkan +26°C	Ясудж +21°C	Уиллерсвилл +26°C	2
+7	B1	test/OOD	Tililan +26°C	Абаде +26°C	Миллерсвилл +26°C	2
+8	B1	test/OOD	The Sun: Sunrise 05:35, Sunset 21:01.	Солнце: Восход Солнца 05:35, Заход Солнца 21:01.	Солнце: Восход Солнца 05:35, Заход Солнца 21:01.	6
+9	B1	test/OOD	Rāmhormoz +32°C	Ербент +32°C	Маунтин +21°C	2
+10	B1	test/OOD	Current time in Zakho:	Текущее время в Хани Ек: 2 1 :	Текущее время в Захо:	4
+11	B1	test/OOD	+25 ... +30 °C	+29 ... +35 °C	+19°C	4
+12	B1	test/OOD	Cliza +9°C	Ким +19°C	Клиза +9°C	2
+13	B1	test/OOD	Tupiza +1°C	Сокорро +25°C	Нью-Джерси +20°C	2
+14	B1	test/OOD	+29 ... +31 °C	+38 ... +42 °C	+19°C	4
+15	B1	test/OOD	Gladstone +11°C	Отфилд +12°C	Гладстоун +11°C	2
+16	B1	test/OOD	Ger-e Kūchak +34°C	Рамади +36°C	Уиллерсвилл +20°C	3
+17	B1	test/OOD	Tatvan +19°C	Аль-Манкаф +37°C	Татван +19°C	2
+18	B1	test/OOD	The Sun: Sunrise 06:08, Sunset 20:58.	Солнце: Восход Солнца 05:40, Заход Солнца 19:48.	Солнце: Восход Солнца 06:08, Заход Солнца 20:58.	6
+19	B1	test/OOD	Lehi +22°C	Ла Куинта +26°C	Элли +22°C	2
+20	B1	test/OOD	Amude +27°C	Мубарак аль-Кабир +36°C	Нью-Джерси +20°C	2
+21	B1	test/OOD	Monteagudo +12°C	Херефорд +27°C	Монтеагудо +12°C	2
+22	B1	test/OOD	+2 ... +6 °C	+29 ... +35 °C	+2 ... +20°C	4
+23	B1	test/OOD	+36 ... +42 °C	+38 ... +43 °C	+19°C	4
+24	B1	test/OOD	Wind: gentle breeze , western, speed 14-22 km/h	Ветер: слабый , северо-западный, скорость 3-4 м/сек	Ветер: слабый , западный, скорость 3-4 м/сек	8
+25	B1	test/OOD	The Sun: Sunrise 06:09, Sunset 20:57.	Солнце: Восход Солнца 05:41, Заход Солнца 19:47.	Солнце: Восход Солнца 06:09, Заход Солнца 20:57.	6
+26	B1	test/OOD	Colquechaca +3°C	Руидозо +16°C	Нью-Джерси +3°C	2
+27	B1	test/OOD	Lālgola +28°C	Франклин Парк +22°C	Лалгола +28°C	2
+28	B1	test/OOD	Estancillas +11°C	Пейдж +25°C	Эстонвилла +11°C	2
+29	B1	test/OOD	+23 ... +29 °C	+31 ... +39 °C	+19°C	4
+30	B1	test/OOD	+11 ... +17 °C	+28 ... +34 °C	+17°C	4
+31	B1	test/OOD	South Jordan +22°C	Дельта +29°C	Южный Джордан +22°C	3
+32	B1	test/OOD	Al-Shamiyah +42°C	Мижар Аль-Кабир +37°C	Аль-Шамия +42°C	2
+33	B1	test/OOD	The Sun: Sunrise 04:52, Sunset 19:00.	Солнце: Восход Солнца 06:27, Заход Солнца 20:35.	Солнце: Восход Солнца 04:52, Заход Солнца 19:00.	6
+34	B1	test/OOD	Sinjār +27°C	Кондулан +31°C	Сингьяр +27°C	2
+35	B1	test/OOD	Pilaya +9°C	Санта-Фе +19°C	Пилая +9°C	2
+36	B1	test/OOD	+28 ... +32 °C	+18 ... +22 °C	+18°C	4
+37	B1	test/OOD	Sutherlin +11°C	Северный Бенд +11°C	Стерлин +11°C	2
+38	B1	test/OOD	Bhātpāra +29°C	Калумет Парк +22°C	Бхатхара +29°C	2
+39	B1	test/OOD	Chaunaca +5°C	Гэллап +18°C	Чаунака +5°C	2
+40	B1	test/OOD	+15 ... +18 °C	+32 ... +33 °C	+15 ... +18 °C	4
+41	B1	test/OOD	Eagle Mountain +22°C	Катедрал +24°C	Маунтин +21°C	3
+42	B1	test/OOD	Hillah +42°C	Балад +34°C	Уилла +42°C	2
+43	B1	test/OOD	Javānrūd +18°C	Имамшехр +22°C	Джаварнуд +18°C	2
+44	B1	test/OOD	Dumjor +29°C	Лайонс +21°C	Нью-Джерси +20°C	2
+45	B1	test/OOD	Gevaş +14°C	Долатабад +31°C	Маунтин +21°C	2
+46	B1	test/OOD	Colluma +3°C	Энтони +26°C	Коллума +3°C	2
+47	B1	test/OOD	Tarabuco +8°C	Апачи +18°C	Маунт-Сити +22°C	2
+48	B1	test/OOD	Katarillos +12°C	Браунфилд +26°C	Нью-Джерси +20°C	2
+49	B1	test/OOD	+9 ... +11 °C	+34 ... +36 °C	+19°C	4
+50	B1	test/OOD	The Sun: Sunrise 06:15, Sunset 19:36.	Солнце: Восход Солнца 06:54, Заход Солнца 17:55.	Солнце: Восход Солнца 06:15, Заход Солнца 19:36.	6
+51	B1	test/OOD	+2 ... +9 °C	+28 ... +35 °C	+17°C	4
+52	B1	test/OOD	-1 ... +1 °C	+25 ... +28 °C	-1 ... +1 °C	4
+53	B1	test/OOD	+29 ... +30 °C	+39 ... +43 °C	+19°C	4
+54	B1	test/OOD	+27 ... +30 °C	+28 ... +29 °C	+17°C	4
+55	B1	test/OOD	+3 ... +8 °C	+29 ... +36 °C	+3 ... +8 °C	4
+56	B1	test/OOD	Pocatello +19°C Chubbuck +20°C	Западный Сан Сити +31°C	Покателло +19°C	4
+57	B1	test/OOD	Hamadān +19°C	Сарагт +31°C	Хамдаун +19°C	2
+58	B1	test/OOD	Maragua +5°C	Луна +13°C	Маргаула +5°C	2
+59	B1	test/OOD	Beldānga +28°C	Мэттесон +21°C	Бэлданга +28°C	2
+60	B1	test/OOD	Khvānsār +19°C	Схах Пасанд +26°C	Хвансар +19°C	2
+61	B1	test/OOD	Bolpur +29°C	Гомер Глен +21°C	Бэлпур +29°C	2
+62	B1	test/OOD	Delījān +26°C	Кушки Кона +24°C	Нью-Джерси +20°C	2
+63	B1	test/OOD	Poopó +1°C	Навахо +16°C	Поопо +1°C	2
+64	B1	test/OOD	Entre Ríos +9°C	Киртленд +21°C	Рио-де-Жанейро +9°C	3
+65	B1	test/OOD	Bluffdale +21°C	Броли +28°C	Блуффдейл +21°C	2
+66	B1	test/OOD	Price +21°C Vernal +20°C	Вэлли Сентер +15°C	Маунт-Сити +20°C	4
+67	B1	test/OOD	Wind: light breeze , eastern, speed 7-11 km/h	Ветер: слабый , восточный, скорость 3-6 м/сек	Ветер: слабый , восточный, скорость 3-4 м/сек	8
+68	B1	test/OOD	Lander +14°C	Темекула +14°C	Ландер +14°C	2
+69	B1	test/OOD	Silopi +27°C	Шираз +27°C	Нью-Джерси +20°C	2
+70	B1	test/OOD	Sanandaj +20°C	Герат +27°C	Сан-Диего +20°C	2
+71	B1	test/OOD	Masjed-E-Soleyman +42°C	Амара +38°C	Массед-Э-Солиман +42°C	2
+72	B1	test/OOD	Mezrea +10°C	Баган +34°C	Нью-Джерси +20°C	2
+73	B1	test/OOD	+28 ... +31 °C	+36 ... +39 °C	+19°C	4
+74	B1	test/OOD	Dehlorān +42°C	Эль-Кут +38°C	Нью-Джерси +20°C	2
+75	B1	test/OOD	Debīpur +28°C	Хеврон +21°C	Нью-Джерси +20°C	2
+76	B1	test/OOD	The Sun: Sunrise 04:57, Sunset 19:32.	Солнце: Восход Солнца 06:12, Заход Солнца 20:06.	Солнце: Восход Солнца 04:57, Заход Солнца 19:32.	6
+77	B1	test/OOD	Spanaway +10°C	Спанауэй +10°C	Нью-Джерси +10°C	2
+78	B1	test/OOD	Bahār +19°C	Эпо +31°C	Бхаэр +19°C	2
+79	B1	test/OOD	Evanston +15°C Hyrum +19°C	Авондейл +31°C	Эванстон +15°C	4
+80	B1	test/OOD	Malayer +22°C	Ахташ-Овлия +30°C	Миллерсвилл +22°C	2
+81	B1	test/OOD	Potolo +5°C	Зуни +18°C	Потоло +5°C	2
+82	B1	test/OOD	+38 ... +43 °C	+39 ... +45 °C	+18°C	4
+83	B1	test/OOD	Nasiriyah +42°C	Дехлоран +34°C	Нью-Джерси +20°C	2
+84	B1	test/OOD	The Sun: Sunrise 06:14, Sunset 19:37.	Солнце: Восход Солнца 06:54, Заход Солнца 17:54.	Солнце: Восход Солнца 06:14, Заход Солнца 19:37.	6
+85	B1	test/OOD	Rockcreek +11°C	Милуоки +13°C	Роккрек +11°C	2
+86	B1	test/OOD	Haora +30°C	Лагранж +21°C	Нью-Джерси +30°C	2
+87	B1	test/OOD	+2 ... +7 °C	+29 ... +37 °C	+2 ... +2 °C	4
+88	B1	test/OOD	The Sun: Sunrise 05:39, Sunset 20:59.	Солнце: Восход Солнца 05:39, Заход Солнца 20:59.	Солнце: Восход Солнца 05:39, Заход Солнца 20:59.	6
+89	B1	test/OOD	Florence +11°C	Кэрри +11°C	Фрэнсис +11°C	2
+90	B1	test/OOD	Karbalaa +39°C	Ахваз +39°C	Карбалаа +39°C	2
+91	B1	test/OOD	Sānkrāil +28°C	Манхэттен +21°C	Нью-Джерси +20°C	2
+92	B1	test/OOD	+44 ... +48 °C	+30 ... +34 °C	+19°C	4
+93	B1	test/OOD	Duruca +28°C	Наджафабад +28°C	Нью-Джерси +20°C	2
+94	B1	test/OOD	Al Musayyib +41°C	Аль-Фухуд +38°C	Аль-Мусаибиб +41°C	3
+95	B1	test/OOD	Muyu Khuchi +10°C	Лаббок +27°C	Маунт-Сити +10°C	3
+96	B1	test/OOD	Delta +20°C	Мерриета +15°C	Нью-Джерси +20°C	2
+97	B1	test/OOD	Kānchrāpāra +29°C	Восточный Чикаго +22°C	Кингхравера +29°C	2
+98	B1	test/OOD	Wind: moderate breeze , southwest, speed 14-25 km/h	Ветер: умеренный , восточный, скорость 6-7 м/сек	Ветер: умеренный , юго-западный, скорость 4-5 м/сек	8
+99	B1	test/OOD	+7 ... +10 °C	+21 ... +26 °C	+19°C	4
+100	B1	test/OOD	+22 ... +28 °C	+29 ... +39 °C	+17°C	4
+101	B1	test/OOD	Qohord-e Bālā +19°C	Бузмейин +29°C	Кухард-э-Балла +19°C	3
+102	B1	test/OOD	Wind: gentle breeze , southwest, speed 14-22 km/h	Ветер: свежий , восточный, скорость 10-11 м/сек	Ветер: слабый , юго-западный, скорость 3-4 м/сек	8
+103	B1	test/OOD	-1 ... +5 °C	+28 ... +35 °C	-1 ... +5 °C	4
+104	B1	test/OOD	Hawally +39°C	Азна +23°C	Уэлли +39°C	2
+105	B1	test/OOD	Al Farwānīyah +42°C	Тикрит +36°C	Аль-Фарвуниyah +42°C	3
+106	B1	test/OOD	Camas +12°C	Сейнт Хеленс +12°C	Нью-Джерси +20°C	2
+107	B1	test/OOD	+16 ... +18 °C	+25 ... +31 °C	+16 ... +18 °C	4
+108	B1	test/OOD	+6 ... +8 °C	+21 ... +26 °C	+17°C	4
+109	B1	test/OOD	Bar Āftāb +31°C	Басра +38°C	Бар-Афтаб +31°C	3
+110	B1	test/OOD	Shādegān +45°C	Аль Касим +37°C	Маунт-Сити +25°C	2
+111	B1	test/OOD	Pātrasāer +28°C	Дариен +21°C	Патриарх +28°C	2
+112	B1	test/OOD	Colchani +4°C	Каталина +23°C	Колхани +4°C	2
+113	B1	test/OOD	Qorveh +18°C Dehlorān +32°C	Беги-Сакар +31°C	Корвех +18°C	4
+114	B1	test/OOD	Current time in Krishnanagar: 1 8 :	Текущее время в Ленсинге:	Текущее время в Кришнанагаре:	7
+115	B1	test/OOD	Craig +15°C	Фоллбрук +15°C	Кэрридж +15°C	2
+116	B1	test/OOD	Khambhāliya +29°C	Неиафу +25°C	Хабхалиа +29°C	2
+117	B1	test/OOD	Cedar Hills +19°C	Индио +29°C	Кингсвилл +19°C	3
+118	B1	test/OOD	Washougal +12°C	Флоренс +12°C	Нью-Джерси +20°C	2
+119	B1	test/OOD	+16 ... +20 °C	+33 ... +35 °C	+17°C	4
+120	B1	test/OOD	Mojotoro +8°C	Южный Хомстед Медоус +27°C	Маунтин +20°C	2
+121	B1	test/OOD	Mojotoro +8°C	Шоу Лоу +16°C	Маунтин +20°C	2
+122	B1	test/OOD	-2 ... -1 °C	+24 ... +32 °C	-2 ... -1 °C	4
+123	B1	test/OOD	Ömerli +23°C	Ар-Рикка +37°C	Омерли +23°C	2
+124	B1	test/OOD	Aligoodarz +28°C	Шуштар +38°C	Эллигуарз +28°C	2
+125	B1	test/OOD	Hizan +18°C	Фалаваржан +28°C	Нью-Джерси +20°C	2
+126	B1	test/OOD	Sotomayor +10°C	Чапарел +27°C	Нью-Джерси +10°C	2
+127	B1	test/OOD	Hazel Dell +12°C	Фелида +12°C	Хазель Дэлл +12°C	3
+128	B1	test/OOD	Shyamnagar +29°C	Ричтон Парк +21°C	Нью-Джерси +20°C	2
+129	B1	test/OOD	Kolkata +30°C	Риверсайд +21°C	Нью-Джерси +30°C	2
+130	B1	test/OOD	West Haven-Sylvan +12°C	Портленд +12°C	Уэст-Хейвен-Силван +12°C	3
+131	B1	test/OOD	Pervari +15°C	Омидийе +38°C	Первари +15°C	2
+132	B1	test/OOD	+30 ... +37 °C	+30 ... +34 °C	+19°C	4
+133	B1	test/OOD	Aberdeen +10°C	Тамуотер +10°C	Абердин +10°C	2
+134	B1	test/OOD	Baykan +22°C	Джонгиех +39°C	Бэйкан +22°C	2
+135	B1	test/OOD	The Sun: Sunrise 06:15, Sunset 20:30.	Солнце: Восход Солнца 05:34, Заход Солнца 19:51.	Солнце: Восход Солнца 06:15, Заход Солнца 20:30.	6
+136	B1	test/OOD	The Sun: Sunrise 04:54, Sunset 19:33.	Солнце: Восход Солнца 06:09, Заход Солнца 20:08.	Солнце: Восход Солнца 04:54, Заход Солнца 19:33.	6
+137	B1	test/OOD	Wind: light breeze , western, speed 7-11 km/h	Ветер: слабый , северо-западный, скорость 2-6 м/сек	Ветер: лёгкий , западный, скорость 2-3 м/сек	8
+138	B1	test/OOD	Jessore +29°C	Уорт +22°C	Нью-Джерси +20°C	2
+139	B1	test/OOD	Omīdīyeh +42°C	Аль-Мисхикхаб +35°C	Омидие +42°C	2
+140	B1	test/OOD	The Sun: Sunrise 04:59, Sunset 18:25.	Солнце: Восход Солнца 05:29, Заход Солнца 20:23.	Солнце: Восход Солнца 04:59, Заход Солнца 18:25.	6
+141	B1	test/OOD	Sucre +8°C	Конча +20°C	Сукре +8°C	2
+142	B1	test/OOD	+1 ... +7 °C	+28 ... +33 °C	+1 ... +1 °C	4
+143	B1	test/OOD	+39 ... +42 °C	Казерун +29°C	+19°C	4
+144	B1	test/OOD	+13 ... +17 °C	+30 ... +34 °C	+17°C	4
+145	B1	test/OOD	Satkhira +29°C	Лемонт +21°C	Сатхира +29°C	2
+146	B1	test/OOD	Springfield +11°C	Уолнат-Гров +12°C	Спрингфилд +11°C	2
+147	B1	test/OOD	Wind: gentle breeze , southwest, speed 11-22 km/h	Ветер: свежий , восточный, скорость 9-10 м/сек	Ветер: слабый , юго-западный, скорость 3-4 м/сек	8
+148	B1	test/OOD	Baraniferho +24°C	Дех-э Кази +24°C	Бэрниферхо +24°C	2
+149	B1	test/OOD	San Juan +8°C	Вильянуэва +20°C	Сан-Хуан +8°C	3
+150	B1	test/OOD	+8 ... +12 °C	+32 ... +33 °C	+8 ... +12 °C	4
+151	B1	test/OOD	Wind: light breeze , eastern, speed 4-11 km/h	Ветер: слабый , северо-восточный, скорость 3-5 м/сек	Ветер: слабый , восточный, скорость 3-4 м/сек	8
+152	B1	test/OOD	+27 ... +29 °C	+38 ... +42 °C	+17°C	4
+153	B1	test/OOD	Rāwandūz +22°C	Сусенгерд +38°C	Нью-Джерси +22°C	2
+154	B1	test/OOD	Ma‘şūmābād +18°C	Паскан +18°C	Машюмабад +18°C	2
+155	B1	test/OOD	Pocpo +6°C	Энтони +26°C	Покпо +6°C	2
+156	B1	test/OOD	+31 ... +38 °C	+27 ... +31 °C	+31 ... +38 °C	4
+157	B1	test/OOD	Irpa Irpa +10°C	Саффорд +25°C	Ирпа Ирпа +10°C	3
+158	B1	test/OOD	Rānāvāv +28°C	Алофи +25°C	Ривер +28°C	2
+159	B1	test/OOD	+23 ... +30 °C	+31 ... +39 °C	+19°C	4
+160	B1	test/OOD	0 ... +5 °C	+22 ... +31 °C	0 ... +5 °C	4
+161	B1	test/OOD	Bijar +18°C Saveh +28°C	Карук +22°C	Биджар +18°C	4
+162	B1	test/OOD	‘Afak +43°C	Баакуба +36°C	Афак +43°C	2
+163	B1	test/OOD	0 ... +2 °C	+24 ... +28 °C	0 ... +2 °C	4
+164	B1	test/OOD	Āzādshahr +18°C	Яловач +31°C	Аджадshahr +18°C	2
+165	B1	test/OOD	Ahvaz +45°C Basrah +43°C	Кухдешт +26°C	Аваз +45°C Басра +43°C	4
+166	B1	test/OOD	Amarah +35°C	Кушк +27°C	Амара +35°C	2
+167	B1	test/OOD	The Sun: Sunrise 06:12, Sunset 20:31.	Солнце: Восход Солнца 05:31, Заход Солнца 19:53.	Солнце: Восход Солнца 06:12, Заход Солнца 20:31.	6
+168	B1	test/OOD	Surendranagar +34°C	Мата-Уту +27°C	Нью-Джерси +20°C	2
+169	B1	test/OOD	+31 ... +36 °C	+28 ... +33 °C	+31 ... +36 °C	4
+170	B1	test/OOD	+30 ... +35 °C	+27 ... +32 °C	+30 ... +35 °C	4
+171	B1	test/OOD	The Dalles +12°C	Розберг +12°C	Нью-Джерси +20°C	3
+172	B1	test/OOD	Khorram Darreh +17°C	Тагтабазар +29°C	Кхаррам-Даррех +17°C	3
+173	B1	test/OOD	+6 ... +12 °C	+20 ... +30 °C	+6 ... +12 °C	4
+174	B1	test/OOD	Varpol +30°C	Харсин +24°C	Нью-Джерси +30°C	2
+175	B1	test/OOD	Habra +29°C	Ок Форест +22°C	Хабра +29°C	2
+176	B1	test/OOD	Bāli +30°C	Гудингс Грове +21°C	Бэлли +30°C	2
+177	B1	test/OOD	Lampaso +11°C	Клифтон +20°C	Лампасо +11°C	2
+178	B1	test/OOD	Presto +8°C	Сьюдад-Хуарес +27°C	Нью-Джерси +20°C	2
+179	B1	test/OOD	+24 ... +30 °C	+30 ... +35 °C	+19°C	4
+180	B1	test/OOD	Wind: gentle breeze , northern, speed 14-22 km/h	Ветер: лёгкий , северный, скорость 1-3 м/сек	Ветер: слабый , северный, скорость 3-4 м/сек	8
+181	B1	test/OOD	Dargeçit +24°C	Боруджен +22°C	Маунт-Хилли +24°C	2
+182	B1	test/OOD	West Valley +23°C	Прогресо +28°C	Уэст Валли +23°C	3
+183	B1	test/OOD	Yacuiba +11°C	Форт Блисс +27°C	Хакуиба +11°C	2
+184	B1	test/OOD	Sonqor +20°C	Большевик +30°C	Нью-Джерси +20°C	2
+185	B1	test/OOD	Centralia +9°C	Прайнвилл +12°C	Нью-Джерси +20°C	2
+186	B1	test/OOD	+31 ... +37 °C	+27 ... +32 °C	+19°C	4
+187	B1	test/OOD	Hurricane +27°C	Сан Лейкс +30°C	Уоррикан +27°C	2
+188	B1	test/OOD	Mahiari +29°C	Портер +21°C	Махьяри +29°C	2
+189	B1	test/OOD	Pandua +29°C	Сок Виллидж +21°C	Пандвуа +29°C	2
+190	B1	test/OOD	Chāh Rowghanī +35°C	Малайер +24°C	Маунт-Сити +20°C	3
+191	B1	test/OOD	Bitlis +14°C	Фелиех +38°C	Битлис +14°C	2
+192	B1	test/OOD	Hood River +12°C	Сатерлин +12°C	Нью-Джерси +20°C	3
+193	B1	test/OOD	The Sun: Sunrise 06:17, Sunset 19:35.	Солнце: Восход Солнца 06:54, Заход Солнца 17:57.	Солнце: Восход Солнца 06:17, Заход Солнца 19:35.	6
+194	B1	test/OOD	0 ... +5 °C	+29 ... +36 °C	0 ... +5 °C	4
+195	B1	test/OOD	The Sun: Sunrise 06:15, Sunset 20:28.	Солнце: Восход Солнца 05:58, Заход Солнца 20:24.	Солнце: Восход Солнца 06:15, Заход Солнца 20:28.	6
+196	B1	test/OOD	Orem +22°C	Энсенада +16°C	Уорем +22°C	2
+197	B1	test/OOD	+5 ... +10 °C	+19 ... +31 °C	+20°C	4
+198	B1	test/OOD	Wind: light breeze , southern, speed 7-11 km/h	Ветер: умеренный , восточный, скорость 5-6 м/сек	Ветер: слабый , южный, скорость 3-4 м/сек	8
+199	B1	test/OOD	+20 ... +28 °C	+28 ... +34 °C	+19°C	4
+200	B1	test/OOD	Fārsān +17°C	Ёлётен +29°C	Фэрсан +17°C	2
+201	B1	test/OOD	Challapata +1°C	Энхантед Хиллс +22°C	Маунтинсвилл +1°C	2
+202	B1	test/OOD	Azurduy +8°C	Пуэрто-Паломас +26°C	Маунтин +8°C	2
+203	B1	test/OOD	+9 ... +11 °C	+23 ... +28 °C	+19°C	4
+204	B1	test/OOD	Wind: light breeze , southern, speed 7-14 km/h	Ветер: лёгкий , юго-восточный, скорость 2-3 м/сек	Ветер: слабый , южный, скорость 3-4 м/сек	8
+205	B1	test/OOD	Elk Plain +10°C	Элк Плейн +10°C	Элк-Плейн +10°C	3
+206	B1	test/OOD	Erbil +29°C	Ас Саффаниях +34°C	Эвербиль +29°C	2
+207	B1	test/OOD	Astoria +12°C	Худ Ривер +13°C	Нью-Джерси +20°C	2
+208	B1	test/OOD	The Sun: Sunrise 06:14, Sunset 19:36.	Солнце: Восход Солнца 06:54, Заход Солнца 17:55.	Солнце: Восход Солнца 06:14, Заход Солнца 19:36.	6
+209	B1	test/OOD	Poopó +1°C	Пейсон +20°C	Поопо +1°C	2
+210	B1	test/OOD	Chaunaca +5°C	Клиф +21°C	Чаунака +5°C	2
+211	B1	test/OOD	The Sun: Sunrise 04:56, Sunset 19:32.	Солнце: Восход Солнца 06:12, Заход Солнца 20:07.	Солнце: Восход Солнца 04:56, Заход Солнца 19:32.	6
+212	B1	test/OOD	+20 ... +23 °C	+28 ... +32 °C	+19°C	4
+213	B1	test/OOD	Taylorsville +22°C	Мехикали +28°C	Миллерсвилл +22°C	2
+214	B1	test/OOD	Azurduy +8°C	Лас-Вегас +15°C	Маунтин +8°C	2
+215	B1	test/OOD	+20 ... +22 °C	+26 ... +30 °C	+17°C	4
+216	B1	test/OOD	Padilla +8°C	Розуэлл +27°C	Маунт-Лейк +20°C	2
+217	B1	test/OOD	-2 ... 0 °C	+22 ... +27 °C	-2 ... 0 °C	4
+218	B1	test/OOD	Juchuy Vilaque +11°C	Флагстафф +15°C	Ючуй Вилаке +11°C	3
+219	B1	test/OOD	Selah +27°C	Аль Вафрах +37°C	Маунт-Сити +27°C	2
+220	B1	test/OOD	Lintaca +8°C	Грантс +19°C	Линтака +8°C	2
+221	B1	test/OOD	+6 ... +10 °C	+33 ... +35 °C	+6 ... +10 °C	4
+222	B1	test/OOD	Camatindi +14°C	Кловис +26°C	Нью-Джерси +20°C	2
+223	B1	test/OOD	The Sun: Sunrise 06:16, Sunset 19:36.	Солнце: Восход Солнца 06:54, Заход Солнца 17:56.	Солнце: Восход Солнца 06:16, Заход Солнца 19:36.	6
+224	B1	test/OOD	+31 ... +33 °C	Гонабад +29°C	+19°C	4
+225	B1	test/OOD	Las Carreras +10°C	Лас-Вегас +15°C	Лас-Карерас +10°C	3
+226	B1	test/OOD	+17 ... +26 °C	+27 ... +36 °C	+17°C	4
+227	B1	test/OOD	Wind: gentle breeze , northeast, speed 11-14 km/h	Ветер: умеренный , южный, скорость 5-6 м/сек	Ветер: слабый , северо-западный, скорость 3-4 м/сек	8
+228	B1	test/OOD	+36 ... +39 °C	+30 ... +32 °C	+19°C	4
+229	B1	test/OOD	Asadabad +19°C	Имени Ленина +31°C	Маунт-Сити +19°C	2
+230	B1	test/OOD	Kalyani +29°C	Чикаго Хайтс +21°C	Миллерсвилл +21°C	2
+231	B1	test/OOD	+27 ... +30 °C	+35 ... +38 °C	+17°C	4
+232	B1	test/OOD	Varpol +22°C Delfan +18°C	Имени Молотова +29°C	Уиллерсвилл +22°C	4
+233	B1	test/OOD	Cottage Grove +12°C Carrie +10°C	Лонгвью +10°C	Кэрри +10°C	5
+234	B1	test/OOD	+12 ... +16 °C	+33 ... +35 °C	+12 ... +16 °C	4
+235	B1	test/OOD	Bhadreswar +29°C	Меррилвилл +21°C	Бхадарсвар +29°C	2
+236	B1	test/OOD	Tell Leilan +27°C	Нейриз +28°C	Элл Лейлан +27°C	3
+237	B1	test/OOD	Amtala +29°C	Элмхерст +21°C	Уиллерсвилл +29°C	2
+238	B1	test/OOD	Colquechaca +3°C	Херефорд +27°C	Нью-Джерси +3°C	2
+239	B1	test/OOD	Corral Viejo +11°C	Левелленд +27°C	Коррал-Виджео +11°C	3
+240	B1	test/OOD	The Sun: Sunrise 06:05, Sunset 21:00.	Солнце: Восход Солнца 05:38, Заход Солнца 19:49.	Солнце: Восход Солнца 06:05, Заход Солнца 21:00.	6
+241	B1	test/OOD	+6 ... +7 °C	+32 ... +34 °C	+17°C	4
+242	B1	test/OOD	Oregon City +11°C Sweet Home +11°C	Гладстон +12°C	Сьют Хоум +11°C	6
+243	B1	test/OOD	Totoral +1°C	Вильянуэва +20°C	Нью-Джерси +20°C	2
+244	B1	test/OOD	Wind: gentle breeze , northern, speed 14-18 km/h	Ветер: тихий , юго-западный, скорость 1-2 м/сек	Ветер: слабый , северный, скорость 3-4 м/сек	8
+245	B1	test/OOD	+18 ... +24 °C	+27 ... +37 °C	+18 ... +24 °C	4
+246	B1	test/OOD	Concarapu +5°C	Бард +27°C	Маунт-Сити +22°C	2
+247	B1	test/OOD	Kindirip +22°C	Абадан +38°C	Кингрип +22°C	2
+248	B1	test/OOD	The Sun: Sunrise 06:58, Sunset 17:53.	Солнце: Восход Солнца 06:01, Заход Солнца 20:23.	Солнце: Восход Солнца 06:58, Заход Солнца 17:53.	6
+249	B1	test/OOD	Una +29°C Diu +28°C	Фатуэла +27°C	Уна +29°C	4
+250	B1	test/OOD	Kushtia +28°C	Лоуэлл +21°C	Нью-Джерси +20°C	2
+251	B1	test/OOD	Ad Darbāsīyah +27°C	Кхонсар +21°C	Маунт-Сити +27°C	3
+252	B1	test/OOD	North Logan +17°C	Чула-Виста +17°C	Северный Логан +17°C	3
+253	B1	test/OOD	Qahderījān +23°C	Учаджи +31°C	Маунт-Хилли +23°C	2
+254	B1	test/OOD	The name of the city or village: Dallas	Название населённого пункта: Даллас	Название населённого пункта: Даллас	8
+255	B1	test/OOD	Centerville +20°C	Таусанд Палмс +27°C	Нью-Джерси +20°C	2
+256	B1	test/OOD	Lents +12°C	Ванкувер +12°C	Лейк +21°C	2
+257	B1	test/OOD	Happy Valley +11°C	Грешам +12°C	Уиллерсвилл +22°C	3
+258	B1	test/OOD	+20 ... +26 °C	+26 ... +37 °C	+17°C	4
+259	B1	test/OOD	Malārd +26°C	Дегаль +32°C	Малард +26°C	2
+260	B1	test/OOD	Totora +9°C	Каталина Футхиллс +24°C	Нью-Джерси +20°C	2
+261	B1	test/OOD	-3 ... -1 °C	+22 ... +25 °C	-3 ... -1 °C	4
+262	B1	test/OOD	The Sun: Sunrise 04:53, Sunset 19:00.	Солнце: Восход Солнца 06:28, Заход Солнца 20:35.	Солнце: Восход Солнца 04:53, Заход Солнца 19:00.	6
+263	B1	test/OOD	The Sun: Sunrise 06:15, Sunset 20:28.	Солнце: Восход Солнца 05:59, Заход Солнца 20:23.	Солнце: Восход Солнца 06:15, Заход Солнца 20:28.	6
+264	B1	test/OOD	+29 ... +35 °C	+25 ... +31 °C	+19°C	4
+265	B1	test/OOD	Relative humidity: 10-12%	Относительная влажность воздуха: 10%	Относительная влажность: 10-12%	3
+266	B1	test/OOD	Wind: light air , northwest, speed 4-7 km/h	Ветер: лёгкий , северо-восточный, скорость 2-3 м/сек	Ветер: слабый , северо-западный, скорость 3-4 м/сек	8
+267	B1	test/OOD	Prineville +11°C	Абердин +11°C	Нью-Йорк +21°C	2
+268	B1	test/OOD	Takab +18°C	Обе +19°C	Нью-Джерси +20°C	2
+269	B1	test/OOD	Orchards +11°C	Милл Плейн +12°C	Маунтинсвилл +21°C	2
+270	B1	test/OOD	Portland +11°C	Дамаскус +12°C	Портленд +11°C	2
+271	B1	test/OOD	The Sun: Sunrise 05:42, Sunset 20:56.	Солнце: Восход Солнца 05:42, Заход Солнца 20:56.	Солнце: Восход Солнца 05:42, Заход Солнца 20:56.	6
+272	B1	test/OOD	Tapa Tapa +10°C	Флоренс +30°C	Тапа Тапа +10°C	3
+273	B1	test/OOD	Mutki +15°C	Аль-Фаяхил +37°C	Мутки +15°C	2
+274	B1	test/OOD	The Sun: Sunrise 06:03, Sunset 21:01.	Солнце: Восход Солнца 05:37, Заход Солнца 19:50.	Солнце: Восход Солнца 06:03, Заход Солнца 21:01.	6
+275	B1	test/OOD	The name of the city or village: Aleshtar	Название населённого пункта: Кашмар	Название населённого пункта: Алештар	8
+276	B1	test/OOD	Kharar +29°C	Ромеовилл +21°C	Хахар +29°C	2
+277	B1	test/OOD	Wind: light breeze , southwest, speed 4-11 km/h	Ветер: слабый , северо-западный, скорость 3-4 м/сек	Ветер: лёгкий , юго-западный, скорость 2-3 м/сек	8
+278	B1	test/OOD	+35 ... +37 °C	+34 ... +37 °C	+17°C	4
+279	B1	test/OOD	+38 ... +44 °C	+35 ... +41 °C	+18°C	4
+280	B1	test/OOD	+20 ... +21 °C	+22 ... +27 °C	+21 °C	4
+281	B1	test/OOD	The Sun: Sunrise 05:34, Sunset 21:02.	Солнце: Восход Солнца 05:34, Заход Солнца 21:02.	Солнце: Восход Солнца 05:34, Заход Солнца 21:02.	6
+282	B1	test/OOD	Layton +22°C	Уинтер Гарденс +16°C	Лайтон +22°C	2
+283	B1	test/OOD	+30 ... +31 °C	+25 ... +29 °C	+19°C	4
+284	B1	test/OOD	Camiri +14°C	Лас-Крусес +26°C	Маунтин +21°C	2
+285	B1	test/OOD	Kangāvar +22°C	Саракхс +31°C	Кангавар +22°C	2
+286	B1	test/OOD	The Sun: Sunrise 04:56, Sunset 19:32.	Солнце: Восход Солнца 06:11, Заход Солнца 20:07.	Солнце: Восход Солнца 04:56, Заход Солнца 19:32.	6
+287	B1	test/OOD	The Sun: Sunrise 06:58, Sunset 17:53.	Солнце: Восход Солнца 06:00, Заход Солнца 20:23.	Солнце: Восход Солнца 06:58, Заход Солнца 17:53.	6
+288	B1	test/OOD	Weather and meteo conditions on Sunday 10 July in Dallas	Погода и метеоусловия в воскресенье 10 Июль в Далласе	Погода и метеоусловия в воскресенье 10 июля в Dallas	10
+289	B1	test/OOD	Konnagar +29°C	Бербанк +22°C	Нью-Джерси +20°C	2
+290	B1	test/OOD	The Sun: Sunrise 07:04, Sunset 18:02.	Солнце: Восход Солнца 06:06, Заход Солнца 20:20.	Солнце: Восход Солнца 07:04, Заход Солнца 18:02.	6
+291	B1	test/OOD	Lindon +21°C	Ранчо Мираж +25°C	Линдон +21°C	2
+292	B1	test/OOD	Huajlaya +9°C	Рибера +19°C	Уаджлая +9°C	2
+293	B1	test/OOD	Wind: gentle breeze , western, speed 14-18 km/h	Ветер: лёгкий , западный, скорость 1-4 м/сек	Ветер: слабый , западный, скорость 3-4 м/сек	8
+294	B1	test/OOD	Entre Ríos +9°C	Ассенсьон +23°C	Рио-де-Жанейро +9°C	3
+295	B1	test/OOD	The Sun: Sunrise 06:58, Sunset 17:52.	Солнце: Восход Солнца 05:59, Заход Солнца 20:24.	Солнце: Восход Солнца 06:58, Заход Солнца 17:52.	6
+296	B1	test/OOD	+1 ... +7 °C	+23 ... +31 °C	+1 ... +1 °C	4
+297	B1	test/OOD	The Sun: Sunrise 06:11, Sunset 20:32.	Солнце: Восход Солнца 05:30, Заход Солнца 19:53.	Солнце: Восход Солнца 06:11, Заход Солнца 20:32.	6
+298	B1	test/OOD	Rock Springs +19°C	Серпрайз +30°C	Рок Спрингс +19°C	3
+299	B1	test/OOD	Siirt +21°C Qaḑā’ al Ḩamdānīyah +29°C	Шехре-Корд +22°C	Сирарт +21°C Кана’ аль Хамданиyah +29°C	6
+300	B1	test/OOD	Charagua +14°C	Санленд-Парк +26°C	Сан-Анджелес +20°C	2
+301	B1	test/OOD	Uludere +20°C Becuh +18°C Balveren +19°C	Бендер-э-Генаве +34°C	Улудер +20°C Беку +18°C Балвен +19°C	6
+302	B1	test/OOD	Chakamayu +11°C Chijmuri +9°C	Гранд Джанкшен +20°C	Чакамью +11°C Чимури +9°C	4
+303	B1	test/OOD	The Sun: Sunrise 06:15, Sunset 19:36.	Солнце: Восход Солнца 06:54, Заход Солнца 17:56.	Солнце: Восход Солнца 06:15, Заход Солнца 19:36.	6
+304	B1	test/OOD	Graham +10°C	Грейам +11°C	Уиллерсвилл +10°C	2
+305	B1	test/OOD	Mandalī +34°C	Карнабад +22°C	Мандалли +34°C	2
+306	B1	test/OOD	The Sun: Sunrise 05:36, Sunset 21:01.	Солнце: Восход Солнца 05:36, Заход Солнца 21:01.	Солнце: Восход Солнца 05:36, Заход Солнца 21:01.	6
+307	B1	test/OOD	Time zone: GMT -4	Временная зона: GMT -6	Часовой пояс: GMT -4	4
+308	B1	test/OOD	+35 ... +37 °C	+35 ... +38 °C	+17°C	4
+309	B1	test/OOD	Mardin +26°C	Рахимах +33°C	Мардин +26°C	2
+310	B1	test/OOD	Faw +42°C Aleshtar +29°C	Румайтхах +38°C	Фью +42°C Алештар +29°C	4
+311	B1	test/OOD	Ar Rumaythah +42°C	Варполь +24°C	Ар-Румайта +42°C	3
+312	B1	test/OOD	Gobārdānga +28°C	Мидлотиан +22°C	Губарданга +28°C	2
+313	B1	test/OOD	Colquiri -1°C	Канон-Сити +15°C	Нью-Джерси -20°C	2
+314	B1	test/OOD	Providence +18°C	Пауэй +16°C	Нью-Джерси +20°C	2
+315	B1	test/OOD	+43 ... +45 °C	+39 ... +45 °C	+19°C	4
+316	B1	test/OOD	Murshidabad +28°C	Нью Ленокс +21°C	Муршидабад +28°C	2
+317	B1	test/OOD	Beşiri +24°C	Ардакан +36°C	Бишир +24°C	2
+318	B1	test/OOD	San Pedro +10°C	Фармингтон +21°C	Сан-Педро +10°C	3
+319	B1	test/OOD	Sandy City +22°C	Сомертон +29°C	Сэнди Сити +22°C	3
+320	B1	test/OOD	Magna +22°C	Бермуда Дюнс +28°C	Нью-Джерси +22°C	2
+321	B1	test/OOD	Uzungeçit +17°C	Бушир +33°C	Уунгечит +17°C	2
+322	B1	test/OOD	Aistala +28°C	Дайер +22°C	Аистрала +28°C	2
+323	B1	test/OOD	The Sun: Sunrise 06:04, Sunset 21:00.	Солнце: Восход Солнца 05:37, Заход Солнца 19:50.	Солнце: Восход Солнца 06:04, Заход Солнца 21:00.	6
+324	B1	test/OOD	Provo +23°C	Эль Саусаль +17°C	Нью-Джерси +23°C	2
+325	B1	test/OOD	Wind: gentle breeze , southwest, speed 14-22 km/h	Ветер: умеренный , восточный, скорость 6-7 м/сек	Ветер: слабый , юго-западный, скорость 3-4 м/сек	8
+326	B1	test/OOD	Gölgelikonak +20°C	Гер-э Кучак +27°C	Гельгеликонак +20°C	2
+327	B1	test/OOD	Huayllas +7°C Yotala +8°C	Геспер +14°C	Уайллас +7°C	4
+328	B1	test/OOD	Al-Hay +35°C Alvand +16°C	Аб-э Камари +25°C	Аль-Хай +35°C	4
+329	B1	test/OOD	Savur +23°C	Эль-Ахмади +37°C	Сауур +23°C	2
+330	B1	test/OOD	Rāmhormoz +44°C	Эд-Дуджейль +35°C	Кингсвилл +21°C	2
+331	B1	test/OOD	Cedar City +18°C	Солана Бич +18°C	Нью-Джерси +20°C	3
+332	B1	test/OOD	+22 ... +28 °C	+31 ... +40 °C	+17°C	4
+333	B1	test/OOD	Minnehaha +12°C	Юджин +12°C	Нью-Джерси +20°C	2
+334	B1	test/OOD	Wind: fresh breeze , northwest, speed 32-40 km/h	Ветер: слабый , северо-западный, скорость 4-6 м/сек	Ветер: свежий , северо-западный, скорость 3-4 м/сек	8
+335	B1	test/OOD	The Sun: Sunrise 05:40, Sunset 20:58.	Солнце: Восход Солнца 05:40, Заход Солнца 20:58.	Солнце: Восход Солнца 05:40, Заход Солнца 20:58.	6
+336	B1	test/OOD	Şirvan +20°C	Фарсан +20°C	Нью-Джерси +20°C	2
+337	B1	test/OOD	Murray +22°C	Эрмосильо +28°C	Нью-Джерси +22°C	2
+338	B1	test/OOD	Pınardere +23°C	Басра +38°C	Пинардер +23°C	2
+339	B1	test/OOD	Wind: gentle breeze , southern, speed 11-22 km/h	Ветер: лёгкий , южный, скорость 2-4 м/сек	Ветер: слабый , южный, скорость 3-4 м/сек	8
+340	B1	test/OOD	Amreli +30°C Okha +29°C	Нукуалофа +24°C	Маунт-Сити +29°C	4
+341	B1	test/OOD	The Sun: Sunrise 04:53, Sunset 19:33.	Солнце: Восход Солнца 06:09, Заход Солнца 20:08.	Солнце: Восход Солнца 04:53, Заход Солнца 19:33.	6
+342	B1	test/OOD	Chandannagar +29°C	Блу Айленд +22°C	Маунт-Сити +29°C	2
+343	B1	test/OOD	Golpāyegān +21°C	Гушгы +27°C	Гилпаэйган +21°C	2
+344	B1	test/OOD	Dhāri +28°C Dhrol +31°C	Паго-Паго +27°C	Дхари +28°C	4
+345	B1	test/OOD	Culpina +7°C	Берналильо +21°C	Кульпина +7°C	2
+346	B1	test/OOD	The Sun: Sunrise 06:13, Sunset 20:31.	Солнце: Восход Солнца 05:32, Заход Солнца 19:52.	Солнце: Восход Солнца 06:13, Заход Солнца 20:31.	6
+347	B1	test/OOD	Shahrīār +26°C	Шахрак-э Пабедана +26°C	Маунт-Сити +26°C	2
+348	B1	test/OOD	Wind: gentle breeze , southwest, speed 11-18 km/h	Ветер: умеренный , северо-восточный, скорость 5-6 м/сек	Ветер: слабый , юго-западный, скорость 4-5 м/сек	8
+349	B1	test/OOD	Elko +21°C	Ла-Хойя +18°C	Элко +21°C	2
+350	B1	test/OOD	Āmta +29°C	Ривер Форест +21°C	Амта +29°C	2
+351	B1	test/OOD	+25 ... +37 °C	+26 ... +31 °C	+17°C	4
+352	B1	test/OOD	Eucaliptus 0°C	Ловингтон +27°C	Юкалиптус 0°C	2
+353	B1	test/OOD	Wind: light breeze , southeast, speed 4-11 km/h	Ветер: слабый , южный, скорость 3-5 м/сек	Ветер: слабый , южный, скорость 3-4 м/сек	8
+354	B1	test/OOD	Silvan +23°C	Джахра +37°C	Сильван +23°C	2
+355	B1	test/OOD	The Sun: Sunrise 05:41, Sunset 20:57.	Солнце: Восход Солнца 05:41, Заход Солнца 20:57.	Солнце: Восход Солнца 05:41, Заход Солнца 20:57.	6
+356	B1	test/OOD	+16 ... +19 °C	+31 ... +34 °C	+19°C	4
+357	B1	test/OOD	-2 ... 0 °C	+24 ... +28 °C	-2 ... 0 °C	4
+358	B1	test/OOD	Chakamayu +11°C	Дюма +27°C	Хакамай +11°C	2
+359	B1	test/OOD	+38 ... +42 °C	+35 ... +41 °C	+18°C	4
+360	B1	test/OOD	Abadan +42°C	Керех Шираванд +24°C	Абадан +42°C	2
+361	B1	test/OOD	Harsīn +20°C	Орды-Ходжа +31°C	Нью-Джерси +20°C	2
+362	B1	test/OOD	Takestan +22°C	Санг Атеш +27°C	Нью-Джерси +22°C	2
+363	B1	test/OOD	Khorramābād +22°C	Эсферайен +23°C	Маунт-Хилли +22°C	2
+364	B1	test/OOD	Clifton +23°C	Баннинг +16°C	Кливтон +23°C	2
+365	B1	test/OOD	+11 ... +19 °C	+27 ... +36 °C	+11 ... +19 °C	4
+366	B1	test/OOD	+37 ... +40 °C	+34 ... +35 °C	+17°C	4
+367	B1	test/OOD	+18 ... +21 °C	+38 ... +42 °C	+21 °C	4
+368	B1	test/OOD	The Sun: Sunrise 06:13, Sunset 19:37.	Солнце: Восход Солнца 06:54, Заход Солнца 17:54.	Солнце: Восход Солнца 06:13, Заход Солнца 19:37.	6
+369	B1	test/OOD	Kayabağlar +22°C	Нахият Бахар +38°C	Маунт-Хилли +22°C	2
+370	B1	test/OOD	Wind: light breeze , southern, speed 4-11 km/h	Ветер: слабый , северный, скорость 3-4 м/сек	Ветер: слабый , южный, скорость 3-4 м/сек	8
+371	B1	test/OOD	Yeşilli +26°C	Умм-Каср +37°C	Элли +26°C	2
+372	B1	test/OOD	Stayton +13°C	Мулино +13°C	Стейтон +13°C	2
+373	B1	test/OOD	Milwaukie +11°C	Хаппи Вэлли +12°C	Милуоки +11°C	2
+374	B1	test/OOD	McMinnville +12°C	Канби +12°C	Нью-Джерси +20°C	2
+375	B1	test/OOD	Oatfield +11°C	Бетани +12°C	Уайтфилд +11°C	2
+376	B1	test/OOD	The Sun: Sunrise 04:55, Sunset 18:26.	Солнце: Восход Солнца 05:23, Заход Солнца 20:27.	Солнце: Восход Солнца 04:55, Заход Солнца 18:26.	6
+377	B1	test/OOD	San Juan +8°C	Эспаньола +18°C	Сан-Хуан +8°C	3
+378	B1	test/OOD	Nahiyat Ghammas +42°C	Аш-Шамия +34°C	Нью-Джерси +20°C	3
+379	B1	test/OOD	Gerdzhyush +23°C	Эль-Фао +38°C	Маунт-Сити +23°C	2
+380	B1	test/OOD	Totoral +1°C	Дюма +27°C	Нью-Джерси +20°C	2
+381	B1	test/OOD	Aiquile +11°C	Тринидад +16°C	Уэйкиле +11°C	2
+382	B1	test/OOD	Wind: fresh breeze , southwest, speed 25-32 km/h	Ветер: свежий , восточный, скорость 9-10 м/сек	Ветер: свежий , юго-западный, скорость 3-4 м/сек	8
+383	B1	test/OOD	Memāri +29°C	Гриффит +22°C	Нью-Джерси +20°C	2
+384	B1	test/OOD	Hakkari +11°C	Рамхормоз +37°C	Хакари +11°C	2
+385	B1	test/OOD	Grantsville +23°C	Палм-Спрингс +23°C	Нью-Джерси +23°C	2
+386	B1	test/OOD	Katwa +29°C	Харви +22°C	Нью-Джерси +20°C	2
+387	B1	test/OOD	Edremit +17°C	Герасх +32°C	Нью-Джерси +20°C	2
+388	B1	test/OOD	Aydınlar +21°C	Бендер-Хомейни +38°C	Миллерсвилл +22°C	2
+389	B1	test/OOD	+19 ... +20 °C	+24 ... +28 °C	+19°C	4
+390	B1	test/OOD	The name of the city or village: Colchani	Название населённого пункта: Белен	Название населённого пункта: Colchani	8
+391	B1	test/OOD	Wind: light breeze , northeast, speed 4-11 km/h	Ветер: слабый , северо-восточный, скорость 3-4 м/сек	Ветер: слабый , северо-западный, скорость 3-4 м/сек	8
+392	B1	test/OOD	+22 ... +29 °C	+25 ... +32 °C	+19°C	4
+393	B1	test/OOD	Gobindapur +29°C	Уэстерн Спрингс +21°C	Нью-Джерси +20°C	2
+394	B1	test/OOD	Canyon Rim +20°C	Пуэбла +29°C	Каньон Рим +20°C	3
+395	B1	test/OOD	Salitre +7°C	Энхантед Хиллс +22°C	Уиллерсвилл +22°C	2
+396	B1	test/OOD	Shatrah +42°C	Али-эль-Гарби +38°C	Маунт-Сити +22°C	2
+397	B1	test/OOD	The Sun: Sunrise 06:58, Sunset 17:52.	Солнце: Восход Солнца 05:58, Заход Солнца 20:24.	Солнце: Восход Солнца 06:58, Заход Солнца 17:52.	6
+398	B1	test/OOD	+6 ... +12 °C	+20 ... +29 °C	+6 ... +12 °C	4
+399	B1	test/OOD	Batman +27°C	Хавалли +36°C	Бэтмен +27°C	2
+400	B1	test/OOD	Khorramābād +33°C	Нурабад +22°C	Кхорамабад +33°C	2
+401	B1	test/OOD	+22 ... +31 °C	+24 ... +31 °C	+22°C	4
+402	B1	test/OOD	+41 ... +45 °C	+31 ... +34 °C	+41 ... +45 °C	4
+403	B1	test/OOD	+6 ... +9 °C	+21 ... +27 °C	+19°C	4
+404	B1	test/OOD	Wind: light breeze , northern, speed 4-11 km/h	Ветер: слабый , южный, скорость 3-6 м/сек	Ветер: слабый , северный, скорость 3-4 м/сек	8
+405	B1	test/OOD	Calama +8°C	Хоббс +27°C	Маунт-Сити +22°C	2
+406	B1	test/OOD	The Sun: Sunrise 06:13, Sunset 19:37.	Солнце: Восход Солнца 06:54, Заход Солнца 17:53.	Солнце: Восход Солнца 06:13, Заход Солнца 19:37.	6
+407	B1	test/OOD	Dhulagari +29°C	Уиллоубрук +21°C	Маунт-Хилли +29°C	2
+408	B1	test/OOD	Acırlı +22°C	Шобех Нафт +31°C	Нью-Джерси +22°C	2
+409	B1	test/OOD	Cayarani +11°C	Браунфилд +26°C	Кэрри +11°C	2
+410	B1	test/OOD	Camargo +8°C	Рибера +19°C	Маунт-Сити +22°C	2
+411	B1	test/OOD	+20 ... +21 °C	+29 ... +38 °C	+21 °C	4
+412	B1	test/OOD	Hoquiam +11°C Tumwater +10°C	Олимпия +11°C	Хокиам +11°C Tumwater +10°C	4
+413	B1	test/OOD	Wind: light breeze , eastern, speed 4-11 km/h	Ветер: слабый , восточный, скорость 2-6 м/сек	Ветер: слабый , восточный, скорость 3-4 м/сек	8
+414	B1	test/OOD	Beaverton +11°C	Ок Гров +12°C	Бивертон +11°C	2
+415	B1	test/OOD	+10 ... +16 °C	+28 ... +34 °C	+10 ... +16 °C	4
+416	B1	test/OOD	+7 ... +13 °C	+20 ... +31 °C	+19°C	4
+417	B1	test/OOD	Challapata +1°C	Сьюдад-Хуарес +27°C	Маунтинсвилл +1°C	2
+418	B1	test/OOD	+1 ... +6 °C	+29 ... +37 °C	+1 ... +6 °C	4
+419	B1	test/OOD	Tarata +10°C	Глоуб +23°C	Маунт-Сити +10°C	2
+420	B1	test/OOD	Salem +12°C	Корваллис +12°C	Нью-Джерси +20°C	2
+421	B1	test/OOD	+20 ... +27 °C	+26 ... +37 °C	+17°C	4
+422	B1	test/OOD	Wind: light breeze , southern, speed 7-11 km/h	Ветер: слабый , восточный, скорость 3-6 м/сек	Ветер: слабый , южный, скорость 3-4 м/сек	8
+423	B1	test/OOD	Kangāvar +30°C	Чамчамал +30°C	Кангавар +30°C	2
+424	B1	test/OOD	Wind: fresh breeze , western, speed 25-32 km/h	Ветер: свежий , северо-западный, скорость 8-9 м/сек	Ветер: свежий , западный, скорость 3-4 м/сек	8
+425	B1	test/OOD	Weather and meteo conditions on Thursday 14 July in Dallas	Погода и метеоусловия в четверг 14 Июль в Далласе	Погода и метеоусловия в четверг 14 июля в Dallas	10
+426	B1	test/OOD	Shoshtar +34°C	Инджиль +27°C	Маунт-Сити +24°C	2
+427	B1	test/OOD	Farmington +20°C	Лейксайд +16°C	Нью-Джерси +20°C	2
+428	B1	test/OOD	Gurdaha +28°C	Мокена +21°C	Нью-Джерси +20°C	2
+429	B1	test/OOD	Srirāmpur +29°C	Тинли Парк +21°C	Сираманпур +29°C	2
+430	B1	test/OOD	The Sun: Sunrise 07:04, Sunset 18:02.	Солнце: Восход Солнца 06:04, Заход Солнца 20:21.	Солнце: Восход Солнца 07:04, Заход Солнца 18:02.	6
+431	B1	test/OOD	Pulqui +9°C	Дуранго +11°C	Пальки +9°C	2
+432	B1	test/OOD	+8 ... +11 °C	+22 ... +27 °C	+18°C	4
+433	B1	test/OOD	+8 ... +13 °C	+27 ... +34 °C	+8 ... +13 °C	4
+434	B1	test/OOD	Yamparáez +9°C	Аламоса +9°C	Маунт-Сити +22°C	2
+435	B1	test/OOD	Tankāra +31°C	Апиа +26°C	Танкара +31°C	2
+436	B1	test/OOD	Draper +21°C	Такна +30°C	Дрейпер +21°C	2
+437	B1	test/OOD	Rishra +29°C	Ок Лон +22°C	Ришра +29°C	2
+438	B1	test/OOD	Çukurca +21°C Eruh +20°C	Агаджари +37°C	Уиллерсвилл +20°C	4
+439	B1	test/OOD	Baidyabāti +29°C	Крествуд +22°C	Бэйдабати +29°C	2
+440	B1	test/OOD	Bānsbāria +29°C	Ривердейл +22°C	Бэнсбариа +29°C	2
+441	B1	test/OOD	Vasīān +21°C	Туркменистан +28°C	Нью-Йорк +21°C	2
+442	B1	test/OOD	Bethany +11°C	Лентс +12°C	Бэтани +11°C	2
+443	B1	test/OOD	+37 ... +40 °C	+32 ... +34 °C	+17°C	4
+444	B1	test/OOD	Santipur +29°C	Гленвуд +21°C	Сантипур +29°C	2
+445	B1	test/OOD	Famast +25°C	Сузы +38°C	Маунт-Сити +25°C	2
+446	B1	test/OOD	Moya Pampa +8°C	Вейл +25°C	Маунт-Сити +22°C	3
+447	B1	test/OOD	Bhāyāvadar +29°C	Хакупу +25°C	Бхаивадар +29°C	2
+448	B1	test/OOD	Veladeros +9°C	Фрута +22°C	Уиллерс +20°C	2
+449	B1	test/OOD	Bāgnān +29°C	Крит +21°C	Бхагнаан +29°C	2
+450	B1	test/OOD	La Cueva +9°C	Белен +23°C	Ла Куэва +9°C	3
+451	B1	test/OOD	+30 ... +38 °C	+20 ... +30 °C	+19°C	4
+452	B1	test/OOD	Wind: gentle breeze , southwest, speed 14-22 km/h	Ветер: умеренный , северо-восточный, скорость 5-6 м/сек	Ветер: слабый , юго-западный, скорость 3-4 м/сек	8
+453	B1	test/OOD	Aznā +29°C	Кербела +37°C	Нью-Джерси +20°C	2
+454	B1	test/OOD	Fairview +12°C	Спрингфилд +12°C	Фэрвуд +21°C	2
+455	B1	test/OOD	Imam Qasim +43°C	Аш-Шатра +37°C	Иам-Касим +43°C	3
+456	B1	test/OOD	The Sun: Sunrise 04:51, Sunset 19:01.	Солнце: Восход Солнца 06:26, Заход Солнца 20:36.	Солнце: Восход Солнца 04:51, Заход Солнца 19:01.	6
+457	B1	test/OOD	Wind: light breeze , southern, speed 4-11 km/h	Ветер: умеренный , западный, скорость 5-6 м/сек	Ветер: слабый , южный, скорость 3-4 м/сек	8
+458	B1	test/OOD	Sotomayor +10°C	Навахо +16°C	Нью-Джерси +10°C	2
+459	B1	test/OOD	+8 ... +13 °C	+22 ... +31 °C	+8 ... +13 °C	4
+460	B1	test/OOD	Fereydūnshahr +15°C	Чахар Бурдж +27°C	Фэриджунshahr +15°C	2
+461	B1	test/OOD	The Sun: Sunrise 07:04, Sunset 17:59.	Солнце: Восход Солнца 06:00, Заход Солнца 20:23.	Солнце: Восход Солнца 07:04, Заход Солнца 17:59.	6
+462	B1	test/OOD	+25 ... +31 °C	+31 ... +36 °C	+19°C	4
+463	B1	test/OOD	Güroymak +16°C	Ферейдуншехр +16°C	Гуроймак +16°C	2
+464	B1	test/OOD	Lebanon +13°C	Корнелиус +12°C	Ливан +13°C	2
+465	B1	test/OOD	+26 ... +29 °C	+26 ... +27 °C	+19°C	4
+466	B1	test/OOD	Masila +29°C	Честертон +21°C	Нью-Джерси +20°C	2
+467	B1	test/OOD	+21 ... +22 °C	+24 ... +30 °C	+22°C	4
+468	B1	test/OOD	Pabna +28°C	Хинсдейл +21°C	Пабна +28°C	2
+469	B1	test/OOD	Narail +29°C	Уэстмонт +21°C	Нарал +29°C	2
+470	B1	test/OOD	Mandalī +44°C	Гаммас +36°C	Мандалли +44°C	2
+471	B1	test/OOD	Riverdale +21°C Hooper +25°C	Спринг-Вэлли +16°C	Ривердейл +21°C Хупер +25°C	4
+472	B1	test/OOD	The name of the city or village: Camargo	Название населённого пункта: Корралес	Название населённого пункта: Камарго	8
+473	B1	test/OOD	Ahlat +19°C Avine +24°C	Аль-Харриса +37°C	Уиллерсвилл +24°C	4
+474	B1	test/OOD	+28 ... +29 °C	+19 ... +23 °C	+19°C	4
+475	B1	test/OOD	Kayapınar +23°C	Шахре-Бабак +30°C	Маунт-Хилли +23°C	2
+476	B1	test/OOD	+36 ... +42 °C	+33 ... +38 °C	+19°C	4
+477	B1	test/OOD	Tomina +8°C	Тринидад +16°C	Нью-Джерси +20°C	2
+478	B1	test/OOD	Fereydūnshahr +25°C	Бехар +25°C	Маунт-Сити +25°C	2
+479	B1	test/OOD	Borujerd +19°C	Эслам-Кале +29°C	Нью-Джерси +20°C	2
+480	B1	test/OOD	Kumçatı +23°C	Харк +33°C	Кумцати +23°C	2
+481	B1	test/OOD	Bountiful +21°C	Бакай +30°C	Нью-Джерси +21°C	2
+482	B1	test/OOD	Lahuachaca +2°C	Апач Джанкшен +29°C	Лахуachaca +2°C	2
+483	B1	test/OOD	0 ... +1 °C	+23 ... +28 °C	0 ... +1 °C	4
+484	B1	test/OOD	Jāber +31°C	Сарполь-э-Захаб +31°C	Маунтин +31°C	2
+485	B1	test/OOD	+26 ... +28 °C	+38 ... +41 °C	+17°C	4
+486	B1	test/OOD	Velasquez +9°C	Таба Сити +23°C	Вэласкес +9°C	2
+487	B1	test/OOD	Sodpur +29°C	Франкфорт +22°C	Нью-Джерси +20°C	2
+488	B1	test/OOD	Jambusar +30°C	Лику +27°C	Джамбусар +30°C	2
+489	B1	test/OOD	+6 ... +9 °C	+34 ... +37 °C	+19°C	4
+490	B1	test/OOD	Gözpınar +23°C	Аз Завр +36°C	Нью-Джерси +23°C	2
+491	B1	test/OOD	Abapó +14°C	Сан Элизарио +28°C	Маунтин +21°C	2
+492	B1	test/OOD	Wind: light air , southern, speed 0-4 km/h	Ветер: лёгкий , юго-восточный, скорость 1-3 м/сек	Ветер: лёгкий , южный, скорость 2-3 м/сек	8
+493	B1	test/OOD	Eugene +11°C Sandy +10°C	Траутдейл +13°C	Уэйн +11°C	4
+494	B1	test/OOD	+22 ... +26 °C	+31 ... +40 °C	+21 ... +21 °C	4
+495	B1	test/OOD	Embarcación +10°C	Пракседис Герреро +28°C	Нью-Джерси +10°C	2
+496	B1	test/OOD	The Sun: Sunrise 04:58, Sunset 18:26.	Солнце: Восход Солнца 05:28, Заход Солнца 20:24.	Солнце: Восход Солнца 04:58, Заход Солнца 18:26.	6
+497	B1	test/OOD	Colchani -1°C	Силвер-Сити +20°C	Уолтерсвилл +1°C	2
+498	B1	test/OOD	+6 ... +9 °C	+20 ... +26 °C	+19°C	4
+499	B1	test/OOD	+21 ... +29 °C	+25 ... +32 °C	+19°C	4
+500	B1	test/OOD	Wind: gentle breeze , northern, speed 11-18 km/h	Ветер: слабый , южный, скорость 2-5 м/сек	Ветер: слабый , северный, скорость 4-5 м/сек	8
+501	B1	test/OOD	Al-Haritah +44°C	Али-Аш-Шарки +38°C	Аль-Харисат +44°C	2
+502	B1	test/OOD	Başkale +10°C	Финтас +36°C	Нью-Джерси +10°C	2
+503	B1	test/OOD	Tāki +29°C	Мантено +21°C	Нью-Джерси +20°C	2
+504	B1	test/OOD	Santaquin +20°C	Ла Меса +16°C	Санта-Кин +20°C	2
+505	B1	test/OOD	Huajlaya +9°C	Аламоса +9°C	Уаджлая +9°C	2
+506	B1	test/OOD	Abhar +18°C Kut +35°C	Анар-Дара +31°C	Абар +18°C Kut +35°C	4
+507	B1	test/OOD	Shoshtar +43°C	Гарчиа +24°C	Маунт-Сити +23°C	2
+508	B1	test/OOD	Sanjas +9°C	Лаббок +27°C	Санджас +9°C	2
+509	B1	test/OOD	Malayer +29°C	Байджи +36°C	Малер +29°C	2
+510	B1	test/OOD	Zanjān +19°C	Чешме +31°C	Маунтин +21°C	2
+511	B1	test/OOD	0 ... +6 °C	+22 ... +32 °C	0 ... +6 °C	4
+512	B1	test/OOD	+12 ... +13 °C	+25 ... +30 °C	+19°C	4
+513	B1	test/OOD	Kūhdasht +32°C	Багдад +36°C	Кухдашт +32°C	2
+514	B1	test/OOD	Sapirangui +13°C	Агуа-Приета +23°C	Сапирангуи +13°C	2
+515	B1	test/OOD	Current time in Dallas:	Текущее время в Далласе:	Текущее время Даллас:	4
+516	B1	test/OOD	Kozluk +23°C Van +16°C	Нахият Атбах +38°C	Коллук +23°C Ван +16°C	4
+517	B1	test/OOD	Korkut +19°C	Ат Туби +33°C	Коркут +19°C	2
+518	B1	test/OOD	Saqqez +17°C	Гормач +24°C	Саккез +17°C	2
+519	B1	test/OOD	Longview +10°C	Келсо +10°C	Нью-Джерси +20°C	2
+520	B1	test/OOD	Guskhara +28°C	Чикаго Ридж +22°C	Гусхара +28°C	2
+521	B1	test/OOD	Lewis +9°C	Сентрейлия +10°C	Льюис +9°C	2
+522	B1	test/OOD	Huata +8°C	Шипрок +24°C	Хата +8°C	2
+523	B1	test/OOD	Çavuşlu +22°C	Хаваш Кух +31°C	Нью-Джерси +22°C	2
+524	B1	test/OOD	Herriman +19°C	Кочелла +29°C	Эллиман +19°C	2
+525	B1	test/OOD	K´allpa +10°C	Каньон +27°C	Уиллерсвилл +10°C	2
+526	B1	test/OOD	Challa Chico +11°C	Глоуб +23°C	Чалла Чико +11°C	3
+527	B1	test/OOD	The Sun: Sunrise 06:10, Sunset 20:32.	Солнце: Восход Солнца 05:29, Заход Солнца 19:54.	Солнце: Восход Солнца 06:10, Заход Солнца 20:32.	6
+528	B1	test/OOD	West Point +24°C	Джошуа Три +22°C	Уэст-Пойнт +24°C	3
+529	B1	test/OOD	Jerome +20°C	Глендейл +31°C	Нью-Джерси +20°C	2
+530	B1	test/OOD	Tarija +9°C	Сокорро +27°C	Тариджа +9°C	2
+531	B1	test/OOD	0 ... +7 °C	+29 ... +36 °C	0 ... +7 °C	4
+532	B1	test/OOD	+28 ... +30 °C	+36 ... +40 °C	+19°C	4
+533	B1	test/OOD	+5 ... +9 °C	+33 ... +35 °C	+20°C	4
+534	B1	test/OOD	+44 ... +46 °C	+42 ... +46 °C	+17°C	4
+535	B1	test/OOD	Garui +29°C	Саммит +22°C	Гаруи +29°C	2
+536	B1	test/OOD	San Francisco +6°C	Геспер +14°C	Сан-Франциско +6°C	3
+537	B1	test/OOD	+33 ... +36 °C	+32 ... +36 °C	+33 ... +36 °C	4
+538	B1	test/OOD	Sapirangui +13°C	Луна +13°C	Сапирангуи +13°C	2
+539	B1	test/OOD	Dubrājpur +28°C	Лайл +21°C	Нью-Джерси +20°C	2
+540	B1	test/OOD	The Sun: Sunrise 05:36, Sunset 21:00.	Солнце: Восход Солнца 05:36, Заход Солнца 21:00.	Солнце: Восход Солнца 05:36, Заход Солнца 21:00.	6
+541	B1	test/OOD	Chijmuri +9°C	Амарилло +27°C	Чимури +9°C	2
+542	B1	test/OOD	Alpine +19°C	Империал +29°C	Альпий +19°C	2
+543	B1	test/OOD	Baqubah +42°C	Алигударз +21°C	Боквуба +42°C	2
+544	B1	test/OOD	Sucre +8°C	Фармингтон +21°C	Сукре +8°C	2
+545	B1	test/OOD	+12 ... +16 °C	+27 ... +32 °C	+12 ... +16 °C	4
+546	B1	test/OOD	The Sun: Sunrise 07:04, Sunset 18:00.	Солнце: Восход Солнца 06:01, Заход Солнца 20:23.	Солнце: Восход Солнца 07:04, Заход Солнца 18:00.	6
+547	B1	test/OOD	+36 ... +37 °C	+32 ... +33 °C	+17°C	4
+548	B1	test/OOD	Santa Elena +7°C	Киртленд +21°C	Санта-Элена +7°C	3
+549	B1	test/OOD	Hālīsahar +29°C	Юниверсити Парк +22°C	Халисахар +29°C	2
+550	B1	test/OOD	Az Zawr +35°C	Тозкурмато +35°C	Аш-Заур +35°C	3
+551	B1	test/OOD	+18 ... +24 °C	+33 ... +39 °C	+18 ... +24 °C	4
+552	B1	test/OOD	Singur +29°C	Краун Пойнт +21°C	Сингур +29°C	2
+553	B1	test/OOD	Santoshpur +28°C	Форест Парк +22°C	Сантошпур +28°C	2
+554	B1	test/OOD	Potosi 0°C	Берналильо +21°C	Потоси 0°C	2
+555	B1	test/OOD	The Sun: Sunrise 04:56, Sunset 18:26.	Солнце: Восход Солнца 05:24, Заход Солнца 20:26.	Солнце: Восход Солнца 04:56, Заход Солнца 18:26.	6
+556	B1	test/OOD	Wind: moderate breeze , southwest, speed 22-25 km/h	Ветер: умеренный , восточный, скорость 6-9 м/сек	Ветер: умеренный , юго-западный, скорость 4-5 м/сек	8
+557	B1	test/OOD	Wind: fresh breeze , western, speed 29-32 km/h	Ветер: слабый , северо-западный, скорость 4-5 м/сек	Ветер: свежий , западный, скорость 3-4 м/сек	8
+558	B1	test/OOD	Colluma +3°C	Ла Джунта +19°C	Коллума +3°C	2
+559	B1	test/OOD	+7 ... +11 °C	+34 ... +35 °C	+19°C	4
+560	B1	test/OOD	+8 ... +12 °C	+34 ... +37 °C	+8 ... +12 °C	4
+561	B1	test/OOD	Capinota +10°C	Кортес +17°C	Нью-Джерси +10°C	2
+562	B1	test/OOD	+23 ... +29 °C	+32 ... +41 °C	+19°C	4
+563	B1	test/OOD	Woodburn +12°C	Чуалатин +12°C	Вудберн +12°C	2
+564	B1	test/OOD	Wind: light breeze , northern, speed 7-11 km/h	Ветер: слабый , юго-восточный, скорость 3-5 м/сек	Ветер: слабый , северный, скорость 3-4 м/сек	8
+565	B1	test/OOD	Hayesville +12°C	Шервуд +12°C	Нью-Джерси +20°C	2
+566	B1	test/OOD	Sūsangerd +46°C	Джабер +27°C	Сюсангерд +46°C	2
+567	B1	test/OOD	The Sun: Sunrise 05:37, Sunset 21:00.	Солнце: Восход Солнца 05:37, Заход Солнца 21:00.	Солнце: Восход Солнца 05:37, Заход Солнца 21:00.	6
+568	B1	test/OOD	Boyuibe +14°C	Ким +19°C	Боуибе +14°C	2
+569	B1	test/OOD	Karaj +25°C Baqubah +34°C	Газанджик +31°C	Кардж +25°C Бакуба +24°C	4
+570	B1	test/OOD	Ābdānān +33°C	Абданан +28°C	Маунт-Сити +23°C	2
+571	B1	test/OOD	Kūhdasht +20°C	Гиль-Абад +31°C	Кёхдашт +20°C	2
+572	B1	test/OOD	Roy +23°C Washington Terrace +20°C	Дезерт-Хот-Спрингс +23°C	Рой +23°C	5
+573	B1	test/OOD	Kabala +26°C	Эль-Фарвания +37°C	Нью-Джерси +20°C	2
+574	B1	test/OOD	Lacey +10°C Oregon +8°C	Орегон +9°C	Лейси +10°C Орегон +8°C	4
+575	B1	test/OOD	Fruitvale +22°C Jackson +12°C	Сан Джацинто +17°C	Нью-Джерси +22°C	4
+576	B1	test/OOD	Rāmshīr +42°C	Машумабад +23°C	Кингсвилл +21°C	2
+577	B1	test/OOD	Borujerd +30°C	Эс-Самава +38°C	Нью-Джерси +30°C	2
+578	B1	test/OOD	The Sun: Sunrise 06:58, Sunset 17:54.	Солнце: Восход Солнца 06:02, Заход Солнца 20:22.	Солнце: Восход Солнца 06:58, Заход Солнца 17:54.	6
+579	B1	test/OOD	Lintaca +8°C	Рио-Ранчо +23°C	Линтака +8°C	2
+580	B1	test/OOD	Wind: light breeze , northwest, speed 7-11 km/h	Ветер: слабый , южный, скорость 3-4 м/сек	Ветер: слабый , северо-западный, скорость 3-4 м/сек	8
+581	B1	test/OOD	Çatak +11°C	Рамшир +38°C	Нью-Джерси +20°C	2
+582	B1	test/OOD	Arambagh +29°C	Бервын +22°C	Арамбаг +29°C	2
+583	B1	test/OOD	Canby +11°C	Орегон +12°C	Канби +11°C	2
+584	B1	test/OOD	West Jordan +22°C	Теколотс +28°C	Уэст-Джордан +22°C	3
+585	B1	test/OOD	Yotala +8°C	Блумфилд +20°C	Нью-Джерси +20°C	2
+586	B1	test/OOD	Midyat +22°C	Эсфахан +30°C	Мидьят +22°C	2
+587	B1	test/OOD	Current time in Shush:	Текущее время в Берналильо:	Текущее время в Шуше:	4
+588	B1	test/OOD	Potosi 0°C	Блумфилд +20°C	Потоси 0°C	2
+589	B1	test/OOD	Wind: light air , eastern, speed 4-7 km/h	Ветер: слабый , восточный, скорость 3-5 м/сек	Ветер: лёгкий , восточный, скорость 2-3 м/сек	8
+590	B1	test/OOD	Wind: light breeze , eastern, speed 4-11 km/h	Ветер: тихий , северо-восточный, скорость 1-2 м/сек	Ветер: слабый , восточный, скорость 3-4 м/сек	8
+591	B1	test/OOD	+25 ... +31 °C	+33 ... +41 °C	+19°C	4
+592	B1	test/OOD	Bagulā +28°C	Хаммонд +22°C	Маунт-Лейк +28°C	2
+593	B1	test/OOD	Tomina +8°C	Сарагоса +28°C	Нью-Джерси +20°C	2
+594	B1	test/OOD	Ābdānān +28°C Kahrīz +22°C	Гхорайан +28°C	Эбданан +28°C	4
+595	B1	test/OOD	DuPont +10°C	Дюпон +11°C	Дюпонт +10°C	2
+596	B1	test/OOD	Kāmārhāti +29°C	Джастис +21°C	Камимархати +29°C	2
+597	B1	test/OOD	Wind: moderate breeze , western, speed 22-29 km/h	Ветер: умеренный , северо-западный, скорость 5-7 м/сек	Ветер: умеренный , западный, скорость 3-4 м/сек	8
+598	B1	test/OOD	Pleasant View +18°C	Бонита +18°C	Миллерсвилл +18°C	3
+599	B1	test/OOD	Khardah +29°C	Лейк Стейшен +22°C	Кэрда +29°C	2
+600	B1	test/OOD	Rāmjībanpur +29°C	Хилсайд +21°C	Маунт-Сити +29°C	2
+601	B1	test/OOD	Syracuse +24°C	Санти +16°C	Сиракус +24°C	2
+602	B1	test/OOD	+12 ... +16 °C	+31 ... +33 °C	+12 ... +16 °C	4
+603	B1	test/OOD	Wind: gentle breeze , southern, speed 11-14 km/h	Ветер: умеренный , восточный, скорость 6-7 м/сек	Ветер: слабый , южный, скорость 3-4 м/сек	8
+604	B1	test/OOD	Sherwood +11°C	Алоха +12°C	Нью-Джерси +20°C	2
+605	B1	test/OOD	Santa Elena +7°C	Альбукерке +24°C	Санта-Элена +7°C	3
+606	B1	test/OOD	Current time in Aleshtar: 0 5	Текущее время в Кашмаре:	Текущее время в Аллештире: 0 5	6
+607	B1	test/OOD	Chāmpāhāti +29°C	Болингбрук +21°C	Маунт-Хилли +29°C	2
+608	B1	test/OOD	Wind: light breeze , northwest, speed 7-11 km/h	Ветер: слабый , южный, скорость 3-5 м/сек	Ветер: слабый , северо-западный, скорость 3-4 м/сек	8
+609	B1	test/OOD	Wind: fresh breeze , northwest, speed 29-32 km/h	Ветер: тихий , западный, скорость 1-2 м/сек	Ветер: свежий , северо-западный, скорость 3-4 м/сек	8
+610	B1	test/OOD	-2 ... 0 °C	+23 ... +28 °C	-2 ... 0 °C	4
+611	B1	test/OOD	Al Qāmishlī +27°C	Масджид-Солейман +35°C	Аль-Камишли +27°C	3
+612	B1	test/OOD	+21 ... +28 °C	+27 ... +34 °C	+22°C	4
+613	B1	test/OOD	Wind: gentle breeze , northern, speed 11-18 km/h	Ветер: лёгкий , северный, скорость 1-4 м/сек	Ветер: слабый , северный, скорость 4-5 м/сек	8
+614	B1	test/OOD	+8 ... +11 °C	+24 ... +26 °C	+18°C	4
+615	B1	test/OOD	Wind: fresh breeze , western, speed 25-32 km/h	Ветер: лёгкий , северо-западный, скорость 2-4 м/сек	Ветер: свежий , западный, скорость 3-4 м/сек	8
+616	B1	test/OOD	Pujali +28°C	Джолит +21°C	Нью-Джерси +20°C	2
+617	B1	test/OOD	Adilcevaz +18°C	Эрдестан +31°C	Нью-Джерси +20°C	2
+618	B1	test/OOD	Tupiza +1°C	Лос-Аламос +17°C	Нью-Джерси +20°C	2
+619	B1	test/OOD	Vancouver +11°C	Хазел Делл +13°C	Нью-Йорк +21°C	2
+620	B1	test/OOD	Wind: light breeze , eastern, speed 7-11 km/h	Ветер: тихий , северо-восточный, скорость 0-2 м/сек	Ветер: слабый , восточный, скорость 3-4 м/сек	8
+621	B1	test/OOD	Wilsonville +11°C	Хилсборо +12°C	Уилсонвилл +11°C	2
+622	B1	test/OOD	Blackfoot +21°C	Валле Виста +16°C	Блэкфут +21°C	2
+623	B1	test/OOD	+27 ... +31 °C	+19 ... +25 °C	+17°C	4
+624	B1	test/OOD	Piocera +6°C	Канон-Сити +15°C	Пиокера +6°C	2
+625	B1	test/OOD	Burley +18°C	Сан-Диего +18°C	Бэрли +18°C	2
+626	B1	test/OOD	+25 ... +34 °C	+26 ... +31 °C	+19°C	4
+627	B1	test/OOD	Shelton +11°C	Шелтон +12°C	Нью-Йорк +21°C	2
+628	B1	test/OOD	Silverton +12°C	Ньюпорт +12°C	Сильвертон +12°C	2
+629	B1	test/OOD	Abyek +23°C	Нека +24°C	Бэйк +23°C	2
+630	B1	test/OOD	Betanzos +3°C	Зуни +18°C	Нью-Джерси +3°C	2
+631	B1	test/OOD	İdil +25°C	Бар Афтаб +24°C	Идли +25°C	2
+632	B1	test/OOD	+23 ... +31 °C	+28 ... +35 °C	+22°C	4
+633	B1	test/OOD	SarPol-e-Zahab +26°C	Дадшан +26°C	Маунт-Сити +26°C	2
+634	B1	test/OOD	Wind: light air , northern, speed 4-7 km/h	Ветер: лёгкий , северный, скорость 1-4 м/сек	Ветер: лёгкий , северный, скорость 2-3 м/сек	8
+635	B1	test/OOD	Ghatal +29°C	Нортлейк +21°C	Хаталл +29°C	2
+636	B1	test/OOD	Barddhaman +29°C	Алзип +22°C	Бардхаман +29°C	2
+637	B1	test/OOD	+10 ... +14 °C	+27 ... +34 °C	+10 ... +14 °C	4
+638	B1	test/OOD	Holladay +20°C	Сан Луис +29°C	Нью-Джерси +20°C	2
+639	B1	test/OOD	Samaipata +12°C	Амарилло +27°C	Нью-Джерси +20°C	2
+640	B1	test/OOD	The Sun: Sunrise 04:58, Sunset 18:26.	Солнце: Восход Солнца 05:27, Заход Солнца 20:24.	Солнце: Восход Солнца 04:58, Заход Солнца 18:26.	6
+641	B1	test/OOD	+38 ... +46 °C	+27 ... +34 °C	+18°C	4
+642	B1	test/OOD	Wind: fresh breeze , northwest, speed 29-40 km/h	Ветер: лёгкий , южный, скорость 1-4 м/сек	Ветер: свежий , северо-западный, скорость 3-4 м/сек	8
+643	B1	test/OOD	The Sun: Sunrise 07:04, Sunset 18:02.	Солнце: Восход Солнца 06:05, Заход Солнца 20:21.	Солнце: Восход Солнца 07:04, Заход Солнца 18:02.	6
+644	B1	test/OOD	+22 ... +31 °C	+25 ... +33 °C	+22°C	4
+645	B1	test/OOD	+32 ... +33 °C	+34 ... +37 °C	+19°C	4
+646	B1	test/OOD	Sūsangerd +35°C	Шинданд +28°C	Сьюсангерд +35°C	2
+647	B1	test/OOD	The Sun: Sunrise 04:54, Sunset 19:33.	Солнце: Восход Солнца 06:10, Заход Солнца 20:07.	Солнце: Восход Солнца 04:54, Заход Солнца 19:33.	6
+648	B1	test/OOD	-1 ... +9 °C	+23 ... +31 °C	-1 ... +9 °C	4
+649	B1	test/OOD	+37 ... +42 °C	+38 ... +43 °C	+17°C	4
+650	B1	test/OOD	Kelso +10°C	Астория +13°C	Нью-Джерси +10°C	2
+651	B1	test/OOD	Al Mishkhāb +42°C	Кифри +35°C	Эл Мишкхаб +42°C	3
+652	B1	test/OOD	Farrokh Shahr +20°C	Мергаб +26°C	Маунт-Сити +20°C	3
+653	B1	test/OOD	Gürpınar +12°C	Йезд +35°C	Маунтин +21°C	2
+654	B1	test/OOD	Tooele +20°C	Родольфо Санчес Табоада +15°C	Нью-Джерси +20°C	2
+655	B1	test/OOD	Monteagudo +12°C	Шипрок +24°C	Монтеагудо +12°C	2
+656	B1	test/OOD	+21 ... +28 °C	+28 ... +37 °C	+22°C	4
+657	B1	test/OOD	+35 ... +37 °C	+34 ... +38 °C	+17°C	4
+658	B1	test/OOD	San Pedro +10°C	Хорайзон Сити +27°C	Сан-Педро +10°C	3
+659	B1	test/OOD	Richfield +18°C	Империал Бич +18°C	Ричфилд +18°C	2
+660	B1	test/OOD	+21 ... +27 °C	+27 ... +36 °C	+17°C	4
+661	B1	test/OOD	Al Mālikīyah +26°C	Дехдешт +31°C	Аль-Маликья +26°C	3
+662	B1	test/OOD	+14 ... +18 °C	+32 ... +34 °C	+14 ... +18 °C	4
+663	B1	test/OOD	Punata +8°C	Флагстафф +15°C	Пината +8°C	2
+664	B1	test/OOD	Deh-e Qāẕī +30°C	Бани +22°C	Маунт-Сити +30°C	3
+665	B1	test/OOD	Wind: moderate breeze , southwest, speed 18-22 km/h	Ветер: умеренный , северо-восточный, скорость 5-7 м/сек	Ветер: умеренный , юго-западный, скорость 3-4 м/сек	8
+666	B1	test/OOD	Veladeros +9°C	Кэмп Верде +23°C	Уиллерс +20°C	2
+667	B1	test/OOD	Logan +19°C Tremonton +20°C	Юкка Вэлли +20°C	Логан +19°C Тremonton +20°C	4
+668	B1	test/OOD	Miqdadiyah +34°C	Докала +34°C	Микьядия +34°C	2
+669	B1	test/OOD	Bahçesaray +15°C	Фаррохшехр +23°C	Маунт-Сити +20°C	2
+670	B1	test/OOD	Mehrān +33°C	Гоцарх +27°C	Махран +33°C	2
+671	B1	test/OOD	Mizque +9°C	Хоббс +27°C	Мицк +9°C	2
+672	B1	test/OOD	Wind: gentle breeze , southwest, speed 14-22 km/h	Ветер: сильный , восточный, скорость 10-12 м/сек	Ветер: слабый , юго-западный, скорость 3-4 м/сек	8
+673	B1	test/OOD	Hasankeyf +23°C	Тафт +32°C	Хасанкиф +23°C	2
+674	B1	test/OOD	Kızıltepe +27°C	Умм ас Сахик +33°C	Маунт-Хилли +27°C	2
+675	B1	test/OOD	Current time in Kutiyāna:	Текущее время в Авателе:	Текущее время в Кутиане:	4
+676	B1	test/OOD	Yeniköy +27°C	Эль-Кувейт +36°C	Нью-Джерси +20°C	2
+677	B1	test/OOD	La Cueva +9°C	Апачи +18°C	Ла Куэва +9°C	3
+678	B1	test/OOD	Brigham City +19°C	Гудиер +30°C	Брукхэм Сити +19°C	3
+679	B1	test/OOD	+6 ... +13 °C	+21 ... +29 °C	+19°C	4
+680	B1	test/OOD	Masjed-E-Soleyman +30°C	Дамхан +25°C	Массед-Э-Солиман +30°C	2
+681	B1	test/OOD	Nūrābād +28°C	Алештар +21°C	Нью-Джерси +20°C	2
+682	B1	test/OOD	Ebish +22°C	Ахваз +39°C	Эбиш +22°C	2
+683	B1	test/OOD	Nalhāti +28°C	Шиллер Парк +21°C	Нью-Джерси +20°C	2
+684	B1	test/OOD	Wind: light breeze , southeast, speed 7-11 km/h	Ветер: умеренный , западный, скорость 7-8 м/сек	Ветер: слабый , южный, скорость 3-4 м/сек	8
+685	B1	test/OOD	Şemdinli +15°C	Шуштар +38°C	Сэмдинли +15°C	2
+686	B1	test/OOD	+32 ... +42 °C	+20 ... +29 °C	+22°C	4
+687	B1	test/OOD	Kahrīz +30°C	Халабджа +30°C	Маунт-Сити +30°C	2
+688	B1	test/OOD	+28 ... +32 °C	+34 ... +37 °C	+18°C	4
+689	B1	test/OOD	+37 ... +43 °C	+33 ... +38 °C	+17°C	4
+690	B1	test/OOD	Barrackpore +30°C	Эвергрин Парк +22°C	Барракпур +30°C	2
+691	B1	test/OOD	Muragācha +28°C	Калумет Сити +22°C	Мурагаха +28°C	2
+692	B1	test/OOD	Ilam +25°C	Карах Баг +25°C	Элам +25°C	2
+693	B1	test/OOD	Rāmchandrapur +29°C	Маркхам +22°C	Кингсвилл +29°C	2
+694	B1	test/OOD	The Sun: Sunrise 04:52, Sunset 19:01.	Солнце: Восход Солнца 06:26, Заход Солнца 20:36.	Солнце: Восход Солнца 04:52, Заход Солнца 19:01.	6
+695	B1	test/OOD	Palitana +30°C	Асау +25°C	Маунтинсвилл +30°C	2
+696	B1	test/OOD	The Sun: Sunrise 06:07, Sunset 20:58.	Солнце: Восход Солнца 05:40, Заход Солнца 19:48.	Солнце: Восход Солнца 06:07, Заход Солнца 20:58.	6
+697	B1	test/OOD	The Sun: Sunrise 06:10, Sunset 20:57.	Солнце: Восход Солнца 05:42, Заход Солнца 19:47.	Солнце: Восход Солнца 06:10, Заход Солнца 20:57.	6
+698	B1	test/OOD	Hugli +29°C	Стиджер +21°C	Уилли +29°C	2
+699	B1	test/OOD	The Sun: Sunrise 04:53, Sunset 19:00.	Солнце: Восход Солнца 06:27, Заход Солнца 20:35.	Солнце: Восход Солнца 04:53, Заход Солнца 19:00.	6
+700	B1	test/OOD	+28 ... +37 °C	+27 ... +32 °C	+17°C	4
+701	B1	test/OOD	Titāgarh +29°C	Франкфорт сквер +22°C	Нью-Джерси +20°C	2
+702	B1	test/OOD	The Sun: Sunrise 04:54, Sunset 19:33.	Солнце: Восход Солнца 06:10, Заход Солнца 20:08.	Солнце: Восход Солнца 04:54, Заход Солнца 19:33.	6
+703	B1	test/OOD	Kifrī +33°C	Фарах +33°C	Кифри +33°C	2
+704	B1	test/OOD	The Sun: Sunrise 06:58, Sunset 17:55.	Солнце: Восход Солнца 06:04, Заход Солнца 20:21.	Солнце: Восход Солнца 06:58, Заход Солнца 17:55.	6
+705	B1	test/OOD	Durgapur +29°C	Линкольнвуд +22°C	Нью-Джерси +20°C	2
+706	B1	test/OOD	Alisar +7°C Azul Kjocha +8°C	Редлендс +21°C	Алисар +7°C Азул Кёша +8°C	5
+707	B1	test/OOD	Yamparáez +9°C	Деминг +25°C	Маунт-Сити +22°C	2
+708	B1	test/OOD	morning from 06:01 to 12:00	день с 12:01 до 18:00	утром с 06:01 до 12:00	5
+709	B1	test/OOD	+4 ... +10 °C	+20 ... +29 °C	+4 ... +10 °C	4
+710	B1	test/OOD	Hindiyah +41°C	Фамаст +22°C	Хиндья +41°C	2
+711	B1	test/OOD	Arani +7°C	Каньон +27°C	Маунт-Сити +22°C	2
+712	B1	test/OOD	Qom +28°C	Мары +28°C	Кум +28°C	2
+713	B1	test/OOD	Pilaya +9°C	Форт Блисс +27°C	Пилая +9°C	2
+714	B1	test/OOD	Machacamarca 0°C	Дуранго +11°C	Махакамарка 0°C	2
+715	B1	test/OOD	Bāwāli +29°C	Даунерс Гров +21°C	Бхавалли +29°C	2
+716	B1	test/OOD	+38 ... +41 °C	+33 ... +35 °C	+18°C	4
+717	B1	test/OOD	Al-Hay +44°C	Аль-Хая +37°C	Аль-Хай +44°C	2
+718	B1	test/OOD	+7 ... +12 °C	+21 ... +30 °C	+19°C	4
+719	B1	test/OOD	Felida +12°C	Орчардс +12°C	Фелида +12°C	2
+720	B1	test/OOD	Oruro 0°C	Кловис +26°C	Оуроно 0°C	2
+721	B1	test/OOD	The Sun: Sunrise 06:06, Sunset 20:59.	Солнце: Восход Солнца 05:39, Заход Солнца 19:49.	Солнце: Восход Солнца 06:06, Заход Солнца 20:59.	6
+722	B1	test/OOD	Yolbaşı +22°C	Рехнан +30°C	Нью-Джерси +22°C	2
+723	B1	test/OOD	Parbatipur +29°C	Чикаго +22°C	Нью-Джерси +20°C	2
+724	B1	test/OOD	Mojocoya +11°C	Сан Элизарио +28°C	Маунтин +21°C	2
+725	B1	test/OOD	Jongīyeh +35°C Kashan +29°C	Калайи-Нау +24°C	Маунт-Сити +20°C	4
+726	B1	test/OOD	Wind: gentle breeze , northern, speed 7-18 km/h	Ветер: слабый , юго-западный, скорость 3-5 м/сек	Ветер: слабый , северный, скорость 3-4 м/сек	8
+727	B1	test/OOD	Bend +10°C Coos Bay +10°C	Чехалис +10°C	Бэнд +10°C	5
+728	B1	test/OOD	The Sun: Sunrise 07:04, Sunset 18:01.	Солнце: Восход Солнца 06:03, Заход Солнца 20:22.	Солнце: Восход Солнца 07:04, Заход Солнца 18:01.	6
+729	B1	test/OOD	+7 ... +11 °C	+34 ... +36 °C	+19°C	4
+730	B1	test/OOD	Eslāmābād +28°C	Мургап +28°C	Элмабад +28°C	2
+731	B1	test/OOD	Potolo +5°C	Порталс +27°C	Потоло +5°C	2
+732	B1	test/OOD	Yüksekova +13°C	Мейбод +36°C	Уайсонова +13°C	2
+733	B1	test/OOD	+14 ... +18 °C	+31 ... +34 °C	+14 ... +18 °C	4
+734	B1	test/OOD	Bisbin +25°C Şenoba +19°C	Догонбедан +31°C	Бисбин +25°C Шеноба +19°C	4
+735	B1	test/OOD	Wind: moderate breeze , southwest, speed 18-25 km/h	Ветер: умеренный , северо-восточный, скорость 7-8 м/сек	Ветер: умеренный , юго-западный, скорость 4-5 м/сек	8
+736	B1	test/OOD	Kesabpur +29°C	Хазел Крест +21°C	Нью-Джерси +20°C	2
+737	B1	test/OOD	The Sun: Sunrise 04:57, Sunset 18:26.	Солнце: Восход Солнца 05:26, Заход Солнца 20:25.	Солнце: Восход Солнца 04:57, Заход Солнца 18:26.	6
+738	B1	test/OOD	Current time in Camargo:	Текущее время в Корралесе:	Текущее время в Камарго:	4
+739	B1	test/OOD	-2 ... +8 °C	+21 ... +32 °C	-2 ... +8 °C	4
+740	B1	test/OOD	Bāruipur +29°C	Норридж +21°C	Бэррипур +29°C	2
+741	B1	test/OOD	Kālna +29°C	Южная Голландия +22°C	Нью-Джерси +20°C	2
+742	B1	test/OOD	Ahvaz +34°C Paynjuwayn +22°C	Байрамалы +28°C	Ашваз +34°C	4
+743	B1	test/OOD	+9 ... +14 °C	+28 ... +34 °C	+19°C	4
+744	B1	test/OOD	Wind: light breeze , southern, speed 7-14 km/h	Ветер: умеренный , восточный, скорость 5-6 м/сек	Ветер: слабый , южный, скорость 3-4 м/сек	8
+745	B1	test/OOD	Chakapara +29°C	Сисеро +22°C	Хакапара +29°C	2
+746	B1	test/OOD	Clearfield +23°C	Гарнет +23°C	Нью-Джерси +23°C	2
+747	B1	test/OOD	+20 ... +24 °C	+24 ... +28 °C	+20 ... +24 °C	4
+748	B1	test/OOD	+21 ... +28 °C	+30 ... +37 °C	+22°C	4
+749	B1	test/OOD	Wind: gentle breeze , southwest, speed 11-25 km/h	Ветер: слабый , южный, скорость 3-4 м/сек	Ветер: слабый , юго-западный, скорость 3-4 м/сек	8
+750	B1	test/OOD	+20 ... +26 °C	+28 ... +37 °C	+17°C	4
+751	B1	test/OOD	Tafresh +20°C	Зинда Ян +27°C	Нью-Джерси +20°C	2
+752	B1	test/OOD	Aghajari +42°C	Насирия +38°C	Ахаджари +42°C	2
+753	B1	test/OOD	Paul +18°C	Коронадо +18°C	Паул +18°C	2
+754	B1	test/OOD	Haripur +29°C	Сейнт Джон +21°C	Нью-Джерси +20°C	2
+755	B1	test/OOD	Garchīā +22°C	Бирдженд +24°C	Гарчиа +22°C	2
+756	B1	test/OOD	Begampur +29°C	Орленд Парк +21°C	Нью-Джерси +20°C	2
+757	B1	test/OOD	Wind: fresh breeze , western, speed 29-43 km/h	Ветер: слабый , западный, скорость 4-5 м/сек	Ветер: свежий , западный, скорость 3-4 м/сек	8
+758	B1	test/OOD	Weather and meteo conditions on Monday 11 July in Dallas	Погода и метеоусловия в понедельник 11 Июль в Далласе	Погода и метеоусловия в понедельник 11 июля в Dallas	10
+759	B1	test/OOD	Kadi +34°C weather on the map	Погода на карте	Погода на карте	6
+760	B1	test/OOD	The name of the city or village: Amarah	Название населённого пункта: Мехран	Название населённого пункта: Амара	8
+761	B1	test/OOD	Garchīā +31°C	Хилла +38°C	Гарчиа +31°C	2
+762	B1	test/OOD	The Sun: Sunrise 04:55, Sunset 19:32.	Солнце: Восход Солнца 06:11, Заход Солнца 20:07.	Солнце: Восход Солнца 04:55, Заход Солнца 19:32.	6
+763	B1	test/OOD	Harsīn +29°C	Эль-Фаллуджа +36°C	Харсин +29°C	2
+764	B1	test/OOD	Nusaybin +27°C	Мехриз +32°C	Ньюсайбин +27°C	2
+765	B1	test/OOD	Diwaniyah +43°C	Эд-Дивания +37°C	Дивания +43°C	2
+766	B1	test/OOD	+19 ... +22 °C	+28 ... +32 °C	+19°C	4
+767	B1	test/OOD	+24 ... +31 °C	+28 ... +34 °C	+19°C	4
+768	B1	test/OOD	Las Carreras +10°C	Эспаньола +18°C	Лас-Карерас +10°C	3
+769	B1	test/OOD	+27 ... +36 °C	+26 ... +31 °C	+17°C	4
+770	B1	test/OOD	+21 ... +23 °C	+36 ... +40 °C	+22°C	4
+771	B1	test/OOD	Ahmadpur +28°C	Брукфилд +22°C	Маунт-Сити +28°C	2
+772	B1	test/OOD	Nāḩiyat Hīrān +25°C	Сафва +33°C	Нью-Джерси +25°C	3
+773	B1	test/OOD	Humahuaca +2°C	Фабенс +28°C	Уильямсвилл +22°C	2
+774	B1	test/OOD	+20 ... +21 °C	+24 ... +30 °C	+21 °C	4
+775	B1	test/OOD	+31 ... +37 °C	+26 ... +32 °C	+19°C	4
+776	B1	test/OOD	Ammon +20°C Redlands +21°C	Марикопа +31°C	Нью-Джерси +20°C	4
+777	B1	test/OOD	+26 ... +31 °C	+33 ... +41 °C	+19°C	4
+778	B1	test/OOD	San Francisco +6°C	Лос-Аламос +17°C	Сан-Франциско +6°C	3
+779	B1	test/OOD	Rājshāhi +28°C	Беллвуд +22°C	Ришхахи +28°C	2
+780	B1	test/OOD	Gelinkaya +22°C	Хомейнишехр +30°C	Гленкья +22°C	2
+781	B1	test/OOD	+11 ... +15 °C	+28 ... +35 °C	+11 ... +15 °C	4
+782	B1	test/OOD	Huanuni 0°C	Лас-Крусес +26°C	Хуануни 0°C	2
+783	B1	test/OOD	Troutdale +12°C	Салмон Крик +12°C	Нью-Джерси +20°C	2
+784	B1	test/OOD	Wind: moderate breeze , western, speed 18-22 km/h	Ветер: умеренный , северо-западный, скорость 6-9 м/сек	Ветер: умеренный , западный, скорость 3-4 м/сек	8
+785	B1	test/OOD	Cochabamba +9°C	Танк Верде +25°C	Маунт-Сити +22°C	2
+786	B1	test/OOD	Cham Char +21°C	Кака +25°C	Чам Шар +21°C	3
+787	B1	test/OOD	The Sun: Sunrise 06:58, Sunset 17:54.	Солнце: Восход Солнца 06:03, Заход Солнца 20:21.	Солнце: Восход Солнца 06:58, Заход Солнца 17:54.	6
+788	B1	test/OOD	Akarsu +24°C	Хорремшехр +38°C	Акарсу +24°C	2
+789	B1	test/OOD	+37 ... +40 °C	+31 ... +33 °C	+17°C	4
+790	B1	test/OOD	Şırnak +19°C Sharya Old +27°C	Фирузабад +28°C	Шэрнак +19°C	5
+791	B1	test/OOD	Al Hasakah +28°C	Тарут +33°C	Аль Хасака +28°C	3
+792	B1	test/OOD	Wind: fresh breeze , western, speed 32-36 km/h	Ветер: умеренный , северо-западный, скорость 5-8 м/сек	Ветер: лёгкий , западный, скорость 2-3 м/сек	8
+793	B1	test/OOD	Gresham +11°C	Фэрвью +12°C	Гришхам +11°C	2
+794	B1	test/OOD	Arbon +17°C	Эскондидо +16°C	Арбон +17°C	2
+795	B1	test/OOD	Villa Serrano +9°C	Уинслоу +23°C	Уилла-Серрано +9°C	3
+796	B1	test/OOD	+31 ... +37 °C	+28 ... +34 °C	+19°C	4
+797	B1	test/OOD	Wind: light breeze , southern, speed 7-11 km/h	Ветер: слабый , восточный, скорость 3-5 м/сек	Ветер: слабый , южный, скорость 3-4 м/сек	8
+798	B1	test/OOD	Kermanshah +21°C	Ата-Яб +31°C	Кэрманшах +21°C	2
+799	B1	test/OOD	Sipe Sipe +7°C	Монтроуз +18°C	Сипи Сипи +7°C	3
+800	B1	test/OOD	Teja Wasi +9°C	Вилья-Аумада +27°C	Маунт-Сити +23°C	3
+801	B1	test/OOD	Miqdadiyah +42°C SarPol-e-Zahab +37°C	Масджид-Солейман +35°C	Микьядия +42°C	4
+802	B1	test/OOD	Um Qasr +43°C	Васиан +28°C	Ум-Каср +43°C	3
+803	B1	test/OOD	Tarakeswar +29°C	Сидар Лейк +21°C	Уиллерсвилл +29°C	2
+804	B1	test/OOD	Wind: gentle breeze , southwest, speed 11-14 km/h	Ветер: свежий , восточный, скорость 8-9 м/сек	Ветер: слабый , юго-западный, скорость 3-4 м/сек	8
+805	B1	test/OOD	Salitre +7°C	Клиф +21°C	Уиллерсвилл +22°C	2
+806	B1	test/OOD	-3 ... -2 °C	+21 ... +26 °C	-3 ... -2 °C	4
+807	B1	test/OOD	Kermanshah +30°C	Кангавар +26°C	Кэрманшах +30°C	2
+808	B1	test/OOD	Presto +8°C	Деминг +25°C	Нью-Джерси +20°C	2
+809	B1	test/OOD	Maragua +5°C	Кортес +17°C	Маргаула +5°C	2
+810	B1	test/OOD	Villa Serrano +9°C	Артижа +28°C	Уилла-Серрано +9°C	3
+811	B1	test/OOD	The Sun: Sunrise 04:57, Sunset 18:26.	Солнце: Восход Солнца 05:25, Заход Солнца 20:26.	Солнце: Восход Солнца 04:57, Заход Солнца 18:26.	6
+812	B1	test/OOD	+38 ... +39 °C	+32 ... +33 °C	+19°C	4
+813	B1	test/OOD	Sainthia +28°C	Уэстчестер +21°C	Сантьяго +28°C	2
+814	B1	test/OOD	Salt Lake +22°C	Мекка +30°C	Сальт Лейк +22°C	3
+815	B1	test/OOD	-1 ... +5 °C	+22 ... +32 °C	-1 ... +5 °C	4
+816	B1	test/OOD	+30 ... +33 °C	+33 ... +37 °C	+19°C	4
+817	B1	test/OOD	Keizer +12°C	Линкольн +12°C	Нью-Джерси +20°C	2
+818	B1	test/OOD	Wind: gentle breeze , northern, speed 11-18 km/h	Ветер: умеренный , юго-восточный, скорость 5-7 м/сек	Ветер: слабый , северный, скорость 4-5 м/сек	8
+819	B1	test/OOD	+6 ... +10 °C	+21 ... +23 °C	+6 ... +10 °C	4
+820	B1	test/OOD	Rādhanpur +34°C	Алеле +27°C	Кингсвилл +20°C	2
+821	B1	test/OOD	General Enrique Mosconi +11°C	Ловингтон +27°C	Гарривилл +11°C	4
+822	B1	test/OOD	The Sun: Sunrise 06:07, Sunset 20:59.	Солнце: Восход Солнца 05:39, Заход Солнца 19:48.	Солнце: Восход Солнца 06:07, Заход Солнца 20:59.	6
+823	B1	test/OOD	Katarillos +12°C	Таба Сити +23°C	Нью-Джерси +20°C	2
+824	B1	test/OOD	Badūria +28°C	Хикори Хилс +22°C	Нью-Джерси +20°C	2
+825	B1	test/OOD	Iquique +13°C	Седона +21°C	Икик +21°C	2
+826	B1	test/OOD	The name of the city or village: Zakho	Название населённого пункта: Хани Ек	Название населённого пункта: Захо	8
+827	B1	test/OOD	Summit Park +14°C	Текате +15°C	Смит Парк +14°C	3
+828	B1	test/OOD	+14 ... +17 °C	+30 ... +40 °C	+17°C	4
+829	B1	test/OOD	-3 ... +3 °C	+20 ... +30 °C	-3 ... +20°C	4
+830	B1	test/OOD	Aş Şuwayrah +43°C Delfan +28°C	Хорремабад +28°C	Аш-Шувейра +43°C	5
+831	B1	test/OOD	Cottonwood Heights +19°C	Лос-Альгодонес +29°C	Нью-Джерси +20°C	3
+832	B1	test/OOD	+30 ... +33 °C	+23 ... +24 °C	+19°C	4
+833	B1	test/OOD	Mill Plain +12°C	Уошугал +12°C	Милл-Плейн +12°C	3
+834	B1	test/OOD	Oquirrh +21°C	Калипатрия +28°C	Окирр +21°C	2
+835	B1	test/OOD	Baharampur +28°C	Бриджвью +22°C	Бэрхампур +28°C	2
+836	B1	test/OOD	Juchuy Vilaque +11°C	Плейнвью +26°C	Ючуй Вилаке +11°C	3
+837	B1	test/OOD	+31 ... +37 °C	+25 ... +29 °C	+19°C	4
+838	B1	test/OOD	Grand Junction +22°C	Хемет +16°C	Нью-Джерси +22°C	3
+839	B1	test/OOD	Khomeyn +21°C	Фирюза +21°C	Кхэмин +21°C	2
+840	B1	test/OOD	Betanzos +3°C	Санта-Фе +19°C	Нью-Джерси +3°C	2
+841	B1	test/OOD	Woods Cross +21°C	Алпайн +15°C	Вудс Кросс +21°C	3
+842	B1	test/OOD	Al Jawādīyah +28°C	Дех-э Зари +28°C	Аль-Джаудиья +28°C	3
+843	B1	test/OOD	Aviski +23°C	Эль-Кафий +34°C	Уилсон +23°C	2
+844	B1	test/OOD	Chuqui Chuqui +9°C	Ель +27°C	Маунт-Сити +23°C	3
+845	B1	test/OOD	Kandi +29°C	Палос Хайтс +22°C	Канди +29°C	2
+846	B1	test/OOD	Hasköy +18°C	Бафк +37°C	Хаскок +18°C	2
+847	B1	test/OOD	Şāleḩābād +27°C	Ак Каех +27°C	Маунт-Сити +27°C	2
+848	B1	test/OOD	Baneh +22°C	Джавайн +35°C	Бэнх +22°C	2
+849	B1	test/OOD	Wind: light air , northern, speed 4-7 km/h	Ветер: умеренный , восточный, скорость 4-7 м/сек	Ветер: лёгкий , северный, скорость 2-3 м/сек	8
+850	B1	test/OOD	+28 ... +30 °C	+23 ... +30 °C	+19°C	4
+851	B1	test/OOD	Wind: light breeze , northwest, speed 4-11 km/h	Ветер: слабый , юго-восточный, скорость 4-5 м/сек	Ветер: слабый , северо-западный, скорость 3-4 м/сек	8
+852	B1	test/OOD	Sulaimaniya +24°C	Равар +33°C	Сулейманья +24°C	2
+853	B1	test/OOD	+43 ... +45 °C	+42 ... +46 °C	+19°C	4
+854	B1	test/OOD	Relative humidity: 6-8%	Относительная влажность воздуха: 9%	Относительная влажность: 6-8%	3
+855	B1	test/OOD	Bārāsat +29°C	Хобарт +22°C	Бэрсаат +29°C	2
+856	B1	test/OOD	Mojocoya +11°C	Пуэбло +18°C	Маунтин +21°C	2
+857	B1	test/OOD	Deh-e Zarī +35°C	Хамадан +23°C	Маунт-Сити +20°C	3
+858	B1	test/OOD	+20 ... +27 °C	+26 ... +34 °C	+17°C	4
+859	B1	test/OOD	Twin Falls +19°C	Пеория +30°C	Нью-Джерси +20°C	3
+860	B1	test/OOD	Wind: fresh breeze , western, speed 29-32 km/h	Ветер: слабый , западный, скорость 4-6 м/сек	Ветер: свежий , западный, скорость 3-4 м/сек	8
+861	B1	test/OOD	Springville +19°C	Бостония +16°C	Спрингвилл +19°C	2
+862	B1	test/OOD	Wind: gentle breeze , western, speed 14-22 km/h	Ветер: лёгкий , западный, скорость 2-4 м/сек	Ветер: слабый , западный, скорость 3-4 м/сек	8
+863	B1	test/OOD	+21 ... +29 °C	+28 ... +34 °C	+19°C	4
+864	B1	test/OOD	Huata +8°C	Бард +27°C	Хата +8°C	2
+865	B1	test/OOD	-1 ... +1 °C	+22 ... +27 °C	-1 ... +1 °C	4
+866	B1	test/OOD	Wind: light air , eastern, speed 4-7 km/h	Ветер: лёгкий , восточный, скорость 2-4 м/сек	Ветер: лёгкий , восточный, скорость 2-3 м/сек	8
+867	B1	test/OOD	Piocera +6°C	Шоу Лоу +16°C	Пиокера +6°C	2
+868	B1	test/OOD	The Sun: Sunrise 06:11, Sunset 20:32.	Солнце: Восход Солнца 05:29, Заход Солнца 19:54.	Солнце: Восход Солнца 06:11, Заход Солнца 20:32.	6
+869	B1	test/OOD	Pulqui +9°C	Силвер-Сити +20°C	Пальки +9°C	2
+870	B1	test/OOD	Tapa Tapa +10°C	Седона +21°C	Тапа Тапа +10°C	3
+871	B1	test/OOD	Villamontes +14°C	Чапарел +27°C	Вилламонтес +14°C	2
+872	B1	test/OOD	Halabja +24°C	Адраскан +24°C	Халабджа +24°C	2
+873	B1	test/OOD	Paddhari +31°C	Леон +27°C	Маунтин +31°C	2
+874	B1	test/OOD	Vīsāvadar +28°C	Тафуна +27°C	Маунт-Хилли +28°C	2
+875	B1	test/OOD	Wind: gentle breeze , northwest, speed 14-18 km/h	Ветер: слабый , юго-восточный, скорость 2-6 м/сек	Ветер: слабый , северо-западный, скорость 3-4 м/сек	8
+876	B1	test/OOD	+30 ... +31 °C	+31 ... +33 °C	+19°C	4
+877	B1	test/OOD	Ishurdi +28°C	Вальпараисо +21°C	Ишурди +28°C	2
+878	B1	test/OOD	The Sun: Sunrise 07:04, Sunset 18:00.	Солнце: Восход Солнца 06:02, Заход Солнца 20:22.	Солнце: Восход Солнца 07:04, Заход Солнца 18:00.	6
+879	B1	test/OOD	+36 ... +39 °C	+33 ... +35 °C	+19°C	4
+880	B1	test/OOD	Wind: moderate breeze , southwest, speed 25-29 km/h	Ветер: умеренный , северо-восточный, скорость 7-8 м/сек	Ветер: умеренный , юго-западный, скорость 3-4 м/сек	8
+881	B1	test/OOD	Heber +15°C	Рамона +15°C	Нью-Джерси +20°C	2
+882	B1	test/OOD	Current time in Colchani:	Текущее время в Белене:	Текущее время в Колчани:	4
+883	B1	test/OOD	Lampaso +11°C	Делта +16°C	Лампасо +11°C	2
+884	B1	test/OOD	+38 ... +44 °C	+27 ... +33 °C	+18°C	4
+885	B1	test/OOD	Wind: light breeze , eastern, speed 4-11 km/h	Ветер: тихий , северо-восточный, скорость 0-2 м/сек	Ветер: слабый , восточный, скорость 3-4 м/сек	8
+886	B1	test/OOD	Robāţ Karīm +27°C	Кадис +19°C	Маунтин +21°C	3
+887	B1	test/OOD	0 ... +6 °C	+21 ... +32 °C	0 ... +6 °C	4
+888	B1	test/OOD	+11 ... +13 °C	+28 ... +35 °C	+11 ... +13 °C	4
+889	B1	test/OOD	Wind: light breeze , northwest, speed 7-11 km/h	Ветер: слабый , западный, скорость 4-6 м/сек	Ветер: слабый , северо-западный, скорость 3-4 м/сек	8
+890	B1	test/OOD	Park City +14°C	Палм-Дезерт +26°C	Парк Сити +14°C	3
+891	B1	test/OOD	As Samawah +41°C	Кахриз +24°C	Аш-Самаwah +41°C	3
+892	B1	test/OOD	+27 ... +28 °C	+38 ... +41 °C	+17°C	4
+893	B1	test/OOD	+31 ... +37 °C	+21 ... +26 °C	+19°C	4
+894	B1	test/OOD	Mosul +28°C	Шехреза +28°C	Нью-Джерси +20°C	2
+895	B1	test/OOD	Wind: light breeze , eastern, speed 7-11 km/h	Ветер: слабый , восточный, скорость 3-7 м/сек	Ветер: слабый , восточный, скорость 3-4 м/сек	8
+896	B1	test/OOD	+28 ... +29 °C	+26 ... +30 °C	+19°C	4
+897	B1	test/OOD	Kearns +22°C	Эль Сентро +28°C	Кэрнс +22°C	2
+898	B1	test/OOD	+8 ... +10 °C	+21 ... +26 °C	+19°C	4
+899	B1	test/OOD	Kurtalan +22°C	Шадеган +38°C	Нью-Джерси +22°C	2
+900	B1	test/OOD	The Sun: Sunrise 06:14, Sunset 20:31.	Солнце: Восход Солнца 05:33, Заход Солнца 19:51.	Солнце: Восход Солнца 06:14, Заход Солнца 20:31.	6
+901	B1	test/OOD	Bankra +29°C	Берр Ридж +22°C	Бэнкра +29°C	2
+902	B1	test/OOD	Bhuj +30°C Sāyla +32°C	Милифауна +27°C	Бхудж +30°C Саила +32°C	4
+903	B1	test/OOD	Wind: gentle breeze , southeast, speed 7-18 km/h	Ветер: тихий , северный, скорость 0-2 м/сек	Ветер: слабый , южный, скорость 3-4 м/сек	8
+904	B1	test/OOD	Independence +12°C	Макминнвилл +12°C	Нью-Джерси +20°C	2
+905	B1	test/OOD	Culpina +7°C	Розуэлл +27°C	Кульпина +7°C	2
+906	B1	test/OOD	Madanpur +28°C	Долтон +22°C	Маданпур +28°C	2
+907	B1	test/OOD	Hailey +13°C	Карлсбад +18°C	Хейли +13°C	2
+908	B1	test/OOD	Sason +20°C	Эз-Зубайр +38°C	Нью-Джерси +20°C	2
+909	B1	test/OOD	+5 ... +7 °C	+21 ... +26 °C	+5 ... +7 °C	4
+910	B1	test/OOD	+32 ... +33 °C	+33 ... +36 °C	+19°C	4
+911	B1	test/OOD	Najafābād +23°C	Бехшехр +23°C	Наджабад +23°C	2
+912	B1	test/OOD	Az Zubayr +43°C	Афак +38°C	Аш-Зубайр +23°C	3
+913	B1	test/OOD	+6 ... +14 °C	+20 ... +29 °C	+19°C	4
+914	B1	test/OOD	Rifle +17°C	Бомонт +16°C	Риффл +17°C	2
+915	B1	test/OOD	Wind: gentle breeze , northern, speed 14-18 km/h	Ветер: тихий , восточный, скорость 0-2 м/сек	Ветер: слабый , северный, скорость 3-4 м/сек	8
+916	B1	test/OOD	Wind: gentle breeze , northern, speed 11-18 km/h	Ветер: тихий , северо-западный, скорость 0-2 м/сек	Ветер: слабый , северный, скорость 4-5 м/сек	8
+917	B1	test/OOD	Wind: fresh breeze , western, speed 32-36 km/h	Ветер: умеренный , западный, скорость 5-6 м/сек	Ветер: лёгкий , западный, скорость 2-3 м/сек	8
+918	B1	test/OOD	Al Qaşr +29°C	Тарут +33°C	Аль-Кашр +29°C	3
+919	B1	test/OOD	Quilla Orko +11°C	Плейнвью +26°C	Килла Орко +11°C	3
+920	B1	test/OOD	Saratoga Springs +23°C	Лейк-Хавасу +30°C	Маунтинсвилл +23°C	3
+921	B1	test/OOD	Sanjas +9°C	Оро Вэлли +25°C	Санджас +9°C	2
+922	B1	test/OOD	Karalar +26°C	Феса +30°C	Карлар +26°C	2
+923	B1	test/OOD	Mehrān +44°C	Нурали +26°C	Махран +21°C	2
+924	B1	test/OOD	The Sun: Sunrise 06:14, Sunset 20:28.	Солнце: Восход Солнца 05:58, Заход Солнца 20:24.	Солнце: Восход Солнца 06:14, Заход Солнца 20:28.	6
+925	B1	test/OOD	The Sun: Sunrise 07:04, Sunset 18:01.	Солнце: Восход Солнца 06:04, Заход Солнца 20:21.	Солнце: Восход Солнца 07:04, Заход Солнца 18:01.	6
+926	B1	test/OOD	The name of the city or village: Krishnanagar	Название населённого пункта: Ленсинг	Название населённого пункта: Кришнанагар	8
+927	B1	test/OOD	Redmond +11°C	Грин +12°C	Ричмонд +11°C	2
+928	B1	test/OOD	Wind: gentle breeze , northeast, speed 14-18 km/h	Ветер: слабый , восточный, скорость 3-6 м/сек	Ветер: слабый , северо-западный, скорость 3-4 м/сек	8
+929	B1	test/OOD	Nabadwip +29°C	Манстер +22°C	Уэствип +29°C	2
+930	B1	test/OOD	+12 ... +17 °C	+29 ... +35 °C	+17°C	4
+931	B1	test/OOD	Tarija +9°C	Гэллап +18°C	Тариджа +9°C	2
+932	B1	test/OOD	Forest Grove +11°C	Бивертон +13°C	Уиллерсвилл +11°C	3
+933	B1	test/OOD	Rexburg +19°C	Феникс +31°C	Нью-Джерси +20°C	2
+934	B1	test/OOD	Olympia +11°C	Лейси +11°C	Оливленд +21°C	2
+935	B1	test/OOD	Aligoodarz +19°C	Аннау +30°C	Эллигуарз +19°C	2
+936	B1	test/OOD	American Fork +20°C	Сан-Фелипе +29°C	Нью-Джерси +20°C	3
+937	B1	test/OOD	Mairana +12°C	Вудленд Парк +12°C	Маирана +12°C	2
+938	B1	test/OOD	The Sun: Sunrise 04:57, Sunset 19:31.	Солнце: Восход Солнца 06:13, Заход Солнца 20:06.	Солнце: Восход Солнца 04:57, Заход Солнца 19:31.	6
+939	B1	test/OOD	Aznā +22°C	Боджнурд +22°C	Нью-Джерси +22°C	2
+940	B1	test/OOD	+10 ... +12 °C	+33 ... +36 °C	+10 ... +12 °C	4
+941	B1	test/OOD	Tartagal +11°C	Саффорд +25°C	Тартгал +11°C	2
+942	B1	test/OOD	Sāhāpur +28°C	Локпорт +21°C	Сахапур +28°C	2
+943	B1	test/OOD	West Haven +22°C Ogden +20°C	Тихуана +17°C	Уэст-Хейвен +22°C	5
+944	B1	test/OOD	Clinton +23°C Payson +20°C	Примо Тапия +17°C	Нью-Джерси +20°C	4
+945	B1	test/OOD	Riverton +19°C	Менифи +17°C	Ривертон +19°C	2
+946	B1	test/OOD	Al Manqaf +42°C	Биджар +21°C	Аль-Манкаф +42°C	3
+947	B1	test/OOD	Aiquile +11°C	Сарагоса +28°C	Уэйкиле +11°C	2
+948	B1	test/OOD	Pānchla +28°C	Кларендон Хилс +22°C	Панчла +28°C	2
+949	B1	test/OOD	Mubārak al Kabīr +40°C	Джонгиех +39°C	Маунт-Лейк +20°C	4
+950	B1	test/OOD	Haringhāta +28°C	Хомвуд +21°C	Харингхата +28°C	2
+951	B1	test/OOD	Midvale +22°C	Фортуна Футхилс +29°C	Мидвелл +22°C	2
+952	B1	test/OOD	+32 ... +36 °C	+32 ... +37 °C	+32 ... +36 °C	4
+953	B1	test/OOD	+37 ... +42 °C	+39 ... +45 °C	+17°C	4
+954	B1	test/OOD	The Sun: Sunrise 04:56, Sunset 18:26.	Солнце: Восход Солнца 05:23, Заход Солнца 20:27.	Солнце: Восход Солнца 04:56, Заход Солнца 18:26.	6
+955	B1	test/OOD	Wind: light breeze , northeast, speed 7-11 km/h	Ветер: лёгкий , северо-восточный, скорость 2-4 м/сек	Ветер: слабый , северо-западный, скорость 3-4 м/сек	8
+956	B1	test/OOD	Smithfield +17°C	Росарито +17°C	Смитфилд +17°C	2
+957	B1	test/OOD	+28 ... +29 °C	+37 ... +41 °C	+19°C	4
+958	B1	test/OOD	+22 ... +29 °C	+29 ... +37 °C	+19°C	4
+959	B1	test/OOD	Millcreek +22°C	Эстасьон Коауила +28°C	Милккрек +22°C	2
+960	B1	test/OOD	Nahavand +20°C	Кучан +20°C	Нью-Джерси +20°C	2
+961	B1	test/OOD	Pāveh +22°C	Гонбад-э-Габус +27°C	Нью-Джерси +22°C	2
+962	B1	test/OOD	Yukarısalat +26°C	Сирджан +31°C	Маунт-Сити +26°C	2
+963	B1	test/OOD	Albany +12°C Corvallis +11°C	Молалла +12°C	Альбани +12°C	4
+964	B1	test/OOD	Al ‘Azīzīyah +43°C	Жаванруд +21°C	Аль-Азизая +43°C	3
+965	B1	test/OOD	Felāvarjān +24°C	Заранд +30°C	Нью-Джерси +24°C	2
+966	B1	test/OOD	Siuri +29°C	Вудридж +21°C	Сьюри +29°C	2
+967	B1	test/OOD	Jodiya Bandar +30°C	Вайни +24°C	Маунт-Сити +30°C	3
+968	B1	test/OOD	Monmouth +12°C	Монмут +12°C	Монмут +12°C	2
+969	B1	test/OOD	Famast +19°C	Торбете-Джам +27°C	Фамаст +19°C	2
+970	B1	test/OOD	Pocpo +6°C	Артижа +28°C	Покпо +6°C	2
+971	B1	test/OOD	Raghudebbati +28°C	Мэйвуд +21°C	Маунт-Хилли +28°C	2
+972	B1	test/OOD	Tarabuco +8°C	Порталс +27°C	Маунт-Сити +22°C	2
+973	B1	test/OOD	+30 ... +36 °C	+21 ... +26 °C	+30 ... +36 °C	4
+974	B1	test/OOD	San Pedro de Atacama +6°C	Пейсон +20°C	Сан-Педро-де-Атакама +6°C	5
+975	B1	test/OOD	Shush +44°C	Азизиях +37°C	Нью-Джерси +20°C	2
+976	B1	test/OOD	K´allpa +10°C	Левелленд +27°C	Уиллерсвилл +10°C	2
+977	B1	test/OOD	Wind: gentle breeze , northwest, speed 14-18 km/h	Ветер: слабый , западный, скорость 3-5 м/сек	Ветер: слабый , северо-западный, скорость 3-4 м/сек	8
+978	B1	test/OOD	Sonāmukhi +28°C	Элмвуд Парк +22°C	Санамухи +28°C	2
+979	B1	test/OOD	+31 ... +38 °C	+20 ... +29 °C	+31 ... +38 °C	4
+980	B1	test/OOD	-2 ... +4 °C	+22 ... +32 °C	-2 ... +4 °C	4
+981	B1	test/OOD	The Sun: Sunrise 04:58, Sunset 19:31.	Солнце: Восход Солнца 06:14, Заход Солнца 20:06.	Солнце: Восход Солнца 04:58, Заход Солнца 19:31.	6
+982	B1	test/OOD	Corral Viejo +11°C	Пуэбло +18°C	Коррал-Виджео +11°C	3
+983	B1	test/OOD	Wind: moderate breeze , southwest, speed 22-25 km/h	Ветер: умеренный , восточный, скорость 5-6 м/сек	Ветер: умеренный , юго-западный, скорость 4-5 м/сек	8
+984	B1	test/OOD	Uyacti Hacienda +12°C	Борджер +28°C	Уякти Хасандиа +12°C	3
+985	B1	test/OOD	Padilla +8°C	Карлсбад +29°C	Маунт-Лейк +20°C	2
+986	B1	test/OOD	Vallegrande +9°C	Сокорро +27°C	Маунт-Сити +22°C	2
+987	B1	test/OOD	+43 ... +46 °C	+40 ... +45 °C	+17°C	4
+988	B1	test/OOD	Ilam +31°C	Чам Чар +28°C	Элам +31°C	2
+989	B1	test/OOD	Salmon Creek +12°C	Камас +12°C	Уолтерсвилл +22°C	3
+990	B1	test/OOD	Karīmpur +27°C	Гэри +22°C	Каримпур +27°C	2
+991	B1	test/OOD	Beytüşşebap +11°C	Бехбехан +35°C	Бэйтхэссебап +11°C	2
+992	B1	test/OOD	Huayllas +7°C	Аламогордо +25°C	Уайллас +7°C	2
+993	B1	test/OOD	Ranaghat +29°C	Хайленд +22°C	Маунт-Хилли +29°C	2
+994	B1	test/OOD	Nazarabad +24°C	Семнан +28°C	Нью-Джерси +20°C	2
+995	B1	test/OOD	Wind: fresh breeze , southwest, speed 25-32 km/h	Ветер: свежий , восточный, скорость 9-11 м/сек	Ветер: свежий , юго-западный, скорость 3-4 м/сек	8
+996	B1	test/OOD	Kaysville +20°C	Ранчо Сан Диего +16°C	Нью-Джерси +20°C	2
+997	B1	test/OOD	+26 ... +38 °C	+27 ... +31 °C	+19°C	4
+998	B1	test/OOD	Dihok +26°C	Акбарабад +26°C	Нью-Джерси +20°C	2
+999	B1	test/OOD	Riverton +21°C	Калексико +28°C	Ривертон +21°C	2

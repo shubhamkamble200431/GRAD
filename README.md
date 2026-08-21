@@ -1,132 +1,179 @@
-# GRAD: Gradient of Representational Adequacy with Degradation for NMT
+# GRAD: Gradient of Representational Adequacy with Degradation
 
-Evaluation framework for assessing Neural Machine Translation quality across sentence-length buckets using the GRAD-v3 metric.
+**A length-stratified evaluation framework for measuring zero-shot Neural Machine
+Translation quality degradation across sentence-length buckets.**
 
-## Repository Structure
+This repository accompanies the rebuttal materials for GRAD and contains the full
+data-construction, zero-shot-inference, and scoring pipeline used to produce all
+reported numbers: bucketed test-set builders, the multi-model zero-shot batch
+runner, the GRAD-v3 scoring/ablation/statistics scripts, and corpus-level
+reference-metric computation (BLEU, chrF, chrF++, TER, METEOR, COMET, BERTScore,
+BLEURT).
+
+---
+
+## 1. Motivation
+
+Standard corpus-level MT metrics (BLEU, chrF, COMET, ...) report a single scalar
+per system, which hides a translation model's most policy-relevant failure mode:
+**quality collapsing as sentences get longer.** A system that translates 10-token
+sentences well but degrades sharply past 60 tokens can have the same aggregate
+BLEU as a system with flat, gracefully-degrading quality — but the two are not
+equivalent for deployment. GRAD is designed to separate them.
+
+GRAD partitions each language pair's test set into ten equal-width sentence-length
+buckets (**B1**: 1–10 tokens ... **B10**: 91+ tokens), scores a system per bucket
+using a blend of three complementary sentence-level signals, and combines the
+per-bucket scores into a single number that rewards both *high average quality*
+and a *stable (non-degrading) quality profile* across the length spectrum.
+
+## 2. The GRAD-v3 metric
+
+For each bucket *k* and system *c*, GRAD-v3 computes three normalized, 0–1
+component scores per sentence, averaged over the bucket:
+
+| Component | What it measures |
+|---|---|
+| **PFD** (Positional Fidelity Density) | token-level bag overlap between hypothesis and reference, position-aware via reference tri-section |
+| **SSC** (Segment Structural Coverage) | n-gram coverage of the hypothesis against reference thirds, with n adapted by bucket (n=3 for short buckets, dropping to n=1 for long ones — short buckets are scored on tighter local structure, long buckets on looser coverage) |
+| **MSD** (Minimum String Divergence) | 1 − normalized character-level Levenshtein distance |
+
+These are combined per bucket via a **weighted harmonic mean** *G(c, k)*, with
+weights set adaptively from the relative variance of each component (falls back
+to equal weighting when a bucket has too few stable samples, `MIN_STABLE = 20`).
+
+The ten per-bucket scores *G(c, 1..10)* are then combined into the final score:
 
 ```
-GRAD/
+GRAD-v3(c) = ( PowerMean_{p=2}(G) × PCS(G) × Floor(G) ) ^ (1/3)
+```
+
+- **PowerMean** (p=2): quadratic mean of the active per-bucket scores — rewards
+  high average quality, penalizes weak buckets more than a plain mean would.
+- **PCS** (Profile Consistency Score): `exp(−γ·|β_early|) × exp(−γ·|β_late|)`,
+  γ=4.0, where β_early/β_late are the (mean-normalized) linear-fit slopes of
+  *G* over the first 60% and last 60% of buckets (B1–B6 / B5–B10) respectively.
+  PCS is **bidirectional** — it penalizes both a *degrading* profile (quality
+  falling off with length, the classic failure mode) and an *improving* profile
+  (also a form of profile instability, and often a zero-shot domain artifact).
+- **Floor**: the minimum *G* score among buckets with enough samples to be
+  statistically stable — a single catastrophic bucket bounds the whole score.
+- The final **cube-root** rescaling spreads the combined score back into a
+  human-interpretable range while preserving system rankings.
+
+Buckets B1–B10 (10-token bins) are a 2× generalization of the original 5-bucket
+(5-token-bin) GRAD-v1 formulation, with the SSC n-gram schedule and PCS slope
+windows proportionally rescaled to preserve the same "short buckets scored
+tightly, long buckets scored loosely, first/last 60% used for slope" structure.
+
+`scripts/grad_ablation.py` additionally reports 8 metric variants (GRAD-v1
+through GRAD-univ) isolating the effect of each fix — adaptive SSC, relative
+(mean-normalized) slope, cube-root scaling, language-pair-aware SSC scaling,
+and bidirectional PCS — with bootstrap significance testing on the ranking gaps.
+`scripts/grad_stats.py` reports BLEU/chrF per bucket, Spearman/Kendall rank
+correlation between GRAD and BLEU/chrF, and Wilcoxon/bootstrap pairwise
+significance tests. `scripts/compute_pms.py` reports the Profile Monotonicity
+Score (R² of an OLS fit on the per-bucket G-profile) as an independent
+smoothness diagnostic.
+
+## 3. Repository structure
+
+```
+GRAD_rebuttal/
 ├── data/
-│   ├── en-fr/          # English–French parallel data (train/val/test)
-│   └── en-hi/          # English–Hindi parallel data (train/val/test)
+│   ├── LOW/<pair>/test.<src>, test.<tgt>      1,000 sentences / bucket  (10k total)
+│   ├── MEDIUM/<pair>/test.<src>, test.<tgt>   2,000 sentences / bucket  (20k total)
+│   └── HIGH/<pair>/test.<src>, test.<tgt>     4,000 sentences / bucket  (40k total)
+│
 ├── results/
-│   ├── results_eng_fre/predictions/zeroshot/<model>/   # EN→FR predictions
-│   ├── results_eng_hin/predictions/zeroshot/<model>/   # EN→HI predictions
-│   ├── results_fre_eng/predictions/zeroshot/<model>/   # FR→EN predictions
-│   └── results_hin_eng/predictions/zeroshot/<model>/   # HI→EN predictions
+│   ├── LOW|MEDIUM|HIGH/<pair>/results_<src3>_<tgt3>_zeroshot/
+│   │   ├── predictions/zeroshot/<model>/<model>_B1..B10.tsv   (id, bucket, role, src, ref, hyp, src_len)
+│   │   ├── zeroshot_<model>.json, zeroshot_scores.tsv, zeroshot_long.tsv
+│   │   └── plots/zeroshot_{bleu,chrfpp,ter}.png
+│   ├── GRAD_RESULTS/<TIER>_<pair>_{grad_scores,ablation,stats,pms}.txt
+│   ├── SUMMARY/all_pairs_zeroshot_{wide,long}.tsv
+│   └── metrices_results/<TIER>/<pair>_metrics.json + all_pairs_metrics_{wide,long}.tsv, summary.txt
+│
 ├── scripts/
-│   ├── run_zeroshot.py         # Zero-shot NMT evaluation pipeline
-│   ├── calculate_grad_v3.py    # GRAD-v3 score computation
-│   ├── grad_ablation.py        # Ablation study across 8 metric variants
-│   ├── grad_stats.py           # Statistical analysis (BLEU/chrF/significance)
-│   └── run_all_grad.py         # Batch runner for all directions × scripts
-├── requirements.txt
-└── README.md
+│   ├── calculate_grad_v3.py     GRAD-v3 score + ranking
+│   ├── grad_ablation.py         8-variant ablation + bootstrap significance
+│   ├── grad_stats.py            BLEU/chrF correlation + significance tests
+│   ├── compute_pms.py           Profile Monotonicity Score
+│   ├── compute_aggregate_metrics.py   corpus-level BLEU/chrF/chrF++/TER/METEOR/COMET/BERTScore/BLEURT
+│   ├── run_all_grad.py          batch runner for the four GRAD scripts, all tiers × pairs
+│   ├── plot_pms.py, generate_summary.py
+│
+├── pairs_config.yaml            per-pair, per-tier language/model configuration
+├── run_batch.py                 zero-shot batch runner (resume-safe, OOM-safe)
+├── preprocess_all.py            WMT parquet → bucketed LOW/MEDIUM/HIGH test-set builder
+└── resume_dgx.sh                SLURM job to fill in incomplete runs on a DGX A100
 ```
 
-## Setup
+Bucket size targets (LOW=1000, MEDIUM=2000, HIGH=4000 per bucket) follow a
+strict feasibility policy: a pair is only built at a tier if *every* one of its
+10 buckets can hit that count from the source corpus (with one documented
+exception — `en-hi`'s HIGH tier, where B9 is capped at 3,062 instead of 4,000
+since the IITB source corpus has no more 81–90-token examples available).
+
+## 4. Language pairs and data sources
+
+| Pairs | Source |
+|---|---|
+| cs-en, de-en, de-fr, en-cs, en-de, en-ru, fr-de, ru-en | WMT19 (`wmt/wmt19` parquet, `translation` struct) |
+| en-hi, hi-en | IITB English–Hindi parallel corpus (1.4M pairs) |
+| en-fr, fr-en | WMT15 (`wmt/wmt15`, config `fr-en`, 40.8M pairs — Europarl + Common Crawl + News Commentary + UN Corpus + Giga-FrEn) |
+
+All test sets are built by bucketing on the **source-side** token count (10
+buckets of 10 tokens, B10 = 91+) and sampling without replacement, seed 42.
+Reverse directions (e.g. `hi-en` from `en-hi`'s source) are re-bucketed by the
+new source language, not simply mirrored.
+
+## 5. Models evaluated (zero-shot)
+
+| Key | Model |
+|---|---|
+| `nllb` | facebook/nllb-200-distilled-600M |
+| `mbart` | facebook/mbart-large-50-many-to-many-mmt |
+| `m2m100` | facebook/m2m100_418M |
+
+(`mt5`/`longt5` are supported by `run_batch.py` but disabled by default in
+`pairs_config.yaml`.) Inference: batch size 32 (auto-halved on CUDA OOM, resets
+per model/pair), 5 beams, max 400 new tokens, greedy resume from any prior
+partial run.
+
+## 6. Setup
 
 ```bash
-pip install -r requirements.txt
+pip install torch transformers sacrebleu pandas numpy pyarrow matplotlib pyyaml tqdm
+# optional, for the extra reference metrics in compute_aggregate_metrics.py:
+pip install nltk unbabel-comet bert-score bleurt
 ```
 
-Tested with Python 3.10+.
-
-## Data Format
-
-Parallel text files: one sentence per line. Prediction TSV files must have the header:
-
-```
-id  bucket  role  src  ref  hyp  src_len
-```
-
-Bucket assignments: B1 (1–5 tokens), B2 (6–10), B3 (11–15), B4 (16–20), B5 (21+).
-
-## Scripts
-
-### `run_zeroshot.py` — Zero-shot NMT Evaluation
-
-Runs zero-shot translation across all five sentence-length buckets for one or more models. Interactive wizard collects language pair, model selection, data paths, and output directory at runtime.
-
-**Models supported:** `nllb`, `mbart`, `mt5`, `m2m100`, `longt5`
+## 7. Reproducing the pipeline
 
 ```bash
-python scripts/run_zeroshot.py
-```
+# 1. Build bucketed test sets from raw parquet/text sources (see preprocess_all.py
+#    docstring — raw corpora are expected under data/raw/<pair>/, fetched fresh
+#    from the sources in §4; they are not kept in this repo after tiers are built)
+python preprocess_all.py
 
-Outputs per model:
-- `predictions/zeroshot/<model>/<model>_B{1-5}.tsv` — source/reference/hypothesis rows
-- `zeroshot_<model>.json` — BLEU/chrF++/TER scores per bucket
-- `zeroshot_scores.tsv`, `zeroshot_long.tsv` — aggregated score tables
-- `plots/zeroshot_<metric>.png` — bar charts per metric
+# 2. Run zero-shot inference for every model × pair × tier
+python run_batch.py                              # everything
+python run_batch.py --pairs en-hi hi-en           # scope to specific pairs
+python run_batch.py --tiers LOW MEDIUM            # scope to specific tiers
 
-### `calculate_grad_v3.py` — GRAD-v3 Score
-
-Computes GRAD-v3 scores from B1–B5 prediction TSV files and ranks systems.
-
-```bash
-python scripts/calculate_grad_v3.py \
-    --model-dirs results/results_eng_hin/predictions/zeroshot/nllb \
-                 results/results_eng_hin/predictions/zeroshot/mbart \
-    --lang-pair en-hi --split eng_hin --out-dir grad_results
-
-python scripts/calculate_grad_v3.py \
-    --root results/ --lang-pair en-hi --split eng_hin --out-dir grad_results
-```
-
-Output: `<out-dir>/<lang_pair>_<split>_grad_scores.txt`
-
-### `grad_ablation.py` — Ablation Study
-
-Tests 8 metric variants (GRAD-v1 through GRAD-univ) to isolate the effect of each fix (adaptive SSC, relative slope, cube-root scaling, LP-aware scale, bidirectional PCS).
-
-```bash
-python scripts/grad_ablation.py \
-    --model-dirs results/results_eng_hin/predictions/zeroshot/nllb \
-                 results/results_eng_hin/predictions/zeroshot/mbart \
-    --lang-pair en-hi --split eng_hin --out-dir grad_results
-```
-
-Output: `<out-dir>/<lang_pair>_<split>_ablation.txt`
-
-### `grad_stats.py` — Statistical Analysis
-
-Computes BLEU/chrF per bucket, Spearman/Kendall rank correlations between GRAD and BLEU/chrF, pairwise bootstrap significance tests, and Wilcoxon signed-rank tests.
-
-```bash
-python scripts/grad_stats.py \
-    --model-dirs results/results_eng_hin/predictions/zeroshot/nllb \
-                 results/results_eng_hin/predictions/zeroshot/mbart \
-    --lang-pair en-hi --split eng_hin --out-dir grad_results
-```
-
-Output: `<out-dir>/<lang_pair>_<split>_stats.txt`
-
-### `run_all_grad.py` — Batch Runner
-
-Runs all three analysis scripts across all four translation directions (EN↔HI, EN↔FR) using the existing prediction files in `results/`.
-
-```bash
+# 3. Score with GRAD-v3 + ablation + stats + PMS, for every completed pair/tier
 python scripts/run_all_grad.py
+
+# 4. Corpus-level reference metrics (BLEU/chrF/chrF++/TER/METEOR/COMET/BERTScore/BLEURT)
+python scripts/compute_aggregate_metrics.py
 ```
 
-Outputs go to `grad_results/`. Already-completed files are skipped.
+`run_batch.py` is resume-safe by default: every individual `<model>_B1..B10.tsv`
+is checked before re-running inference, so a killed/OOM'd/interrupted job picks
+up exactly where it left off with `--force` the only way to force a clean rerun.
 
-## GRAD-v3 Formula
+## 8. Citation
 
-```
-GRAD = (PowerMean_p=2 × PCS × Floor)^(1/3)
-```
-
-- **PowerMean**: quadratic mean of per-bucket G-scores
-- **PCS** (Profile Consistency Score): bidirectional slope penalty — penalises both degrading and improving length profiles
-- **Floor**: minimum per-bucket G-score (stability anchor)
-- **G(c,k)**: weighted harmonic mean of PFD, SSC (adaptive n-gram), and MSD for bucket k
-- **LSI** (Length Sensitivity Index): diagnostic — `(G_B5 − G_B1) / max(|G_B5|, |G_B1|)`
-
-## Language Pair SSC Scaling
-
-| Target morphology | B1–B2 | B3   | B4–B5 |
-|-------------------|-------|------|-------|
-| Analytic (EN/FR/HI) | ×1.0 | ×1.0 | ×1.0 |
-| Complex/agglutinative (Sanskrit etc.) | ×1.0 | ×1.5 | ×2.5 |
+If you use this evaluation framework, please cite the GRAD paper (rebuttal
+version — citation details to be finalized on acceptance).

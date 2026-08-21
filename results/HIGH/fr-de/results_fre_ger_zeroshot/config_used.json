@@ -1,0 +1,30 @@
+{
+  "models": [
+    "nllb",
+    "mbart",
+    "m2m100"
+  ],
+  "zero_shot_samples": 4000,
+  "inference_batch_size": 32,
+  "inference_max_new_tokens": 400,
+  "num_beams": 5,
+  "device": "auto",
+  "seed": 42,
+  "src_lang_name": "french",
+  "tgt_lang_name": "german",
+  "tier": "HIGH",
+  "pair": "fr-de",
+  "nllb_src": "fra_Latn",
+  "nllb_tgt": "deu_Latn",
+  "mbart_src": "fr_XX",
+  "mbart_tgt": "de_DE",
+  "mt5_src": "French",
+  "mt5_tgt": "German",
+  "m2m100_src": "fr",
+  "m2m100_tgt": "de",
+  "longt5_src": "French",
+  "longt5_tgt": "German",
+  "test_src": "/media/kpdubey/8.0 TB Volume/Shubham/LCS/GRAD_rebuttal/data/HIGH/fr-de/test.fr",
+  "test_tgt": "/media/kpdubey/8.0 TB Volume/Shubham/LCS/GRAD_rebuttal/data/HIGH/fr-de/test.de",
+  "output_dir": "/media/kpdubey/8.0 TB Volume/Shubham/LCS/GRAD_rebuttal/results/HIGH/fr-de/results_fre_ger_zeroshot"
+}

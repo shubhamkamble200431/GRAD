@@ -1,0 +1,618 @@
+# ============================================================
+#  Adaptive Segmentation NMT — Batch Pairs Configuration
+#  Root: /media/kpdubey/8.0 TB Volume/Shubham/LCS/GRAD_rebuttal
+#
+#  Tiers are processed in order: LOW → MEDIUM → HIGH
+#  Within each tier, pairs are processed top-to-bottom.
+#
+#  File layout expected per pair:
+#    <root>/data/<tier>/<pair>/test.<src>
+#    <root>/data/<tier>/<pair>/test.<tgt>
+#
+#  Results are written separately to:
+#    <root>/results/<tier>/<pair>/results_<src3>_<tgt3>_zeroshot/
+#
+#  Override any path with absolute `test_src`, `test_tgt`, etc.
+# ============================================================
+
+global:
+  root_dir: "/media/kpdubey/8.0 TB Volume/Shubham/LCS/GRAD_rebuttal"
+  models: ["nllb", "mbart", "m2m100"]
+  zero_shot_samples: 4000
+  inference_batch_size: 32
+  inference_max_new_tokens: 400
+  num_beams: 5
+  device: "auto"
+  seed: 42
+  # skip a pair if its output dir already contains zeroshot_scores.tsv
+  skip_if_done: true
+
+tiers:
+
+  # ── LOW ────────────────────────────────────────────────────────────
+  - name: LOW
+    pairs:
+
+      - pair: cs-en
+        src_lang: czech
+        tgt_lang: english
+        src_ext: cze       # file extension inside the pair folder
+        tgt_ext: en
+        nllb_src: ces_Latn
+        nllb_tgt: eng_Latn
+        mbart_src: cs_CZ
+        mbart_tgt: en_XX
+        mt5_src: Czech
+        mt5_tgt: English
+        m2m100_src: cs
+        m2m100_tgt: en
+        longt5_src: Czech
+        longt5_tgt: English
+
+      - pair: de-en
+        src_lang: german
+        tgt_lang: english
+        src_ext: de
+        tgt_ext: en
+        nllb_src: deu_Latn
+        nllb_tgt: eng_Latn
+        mbart_src: de_DE
+        mbart_tgt: en_XX
+        mt5_src: German
+        mt5_tgt: English
+        m2m100_src: de
+        m2m100_tgt: en
+        longt5_src: German
+        longt5_tgt: English
+
+      - pair: de-fr
+        src_lang: german
+        tgt_lang: french
+        src_ext: de
+        tgt_ext: fr
+        nllb_src: deu_Latn
+        nllb_tgt: fra_Latn
+        mbart_src: de_DE
+        mbart_tgt: fr_XX
+        mt5_src: German
+        mt5_tgt: French
+        m2m100_src: de
+        m2m100_tgt: fr
+        longt5_src: German
+        longt5_tgt: French
+
+      - pair: en-cs
+        src_lang: english
+        tgt_lang: czech
+        src_ext: en
+        tgt_ext: cze
+        nllb_src: eng_Latn
+        nllb_tgt: ces_Latn
+        mbart_src: en_XX
+        mbart_tgt: cs_CZ
+        mt5_src: English
+        mt5_tgt: Czech
+        m2m100_src: en
+        m2m100_tgt: cs
+        longt5_src: English
+        longt5_tgt: Czech
+
+      - pair: en-de
+        src_lang: english
+        tgt_lang: german
+        src_ext: en
+        tgt_ext: de
+        nllb_src: eng_Latn
+        nllb_tgt: deu_Latn
+        mbart_src: en_XX
+        mbart_tgt: de_DE
+        mt5_src: English
+        mt5_tgt: German
+        m2m100_src: en
+        m2m100_tgt: de
+        longt5_src: English
+        longt5_tgt: German
+
+      - pair: en-ru
+        src_lang: english
+        tgt_lang: russian
+        src_ext: en
+        tgt_ext: ru
+        nllb_src: eng_Latn
+        nllb_tgt: rus_Cyrl
+        mbart_src: en_XX
+        mbart_tgt: ru_RU
+        mt5_src: English
+        mt5_tgt: Russian
+        m2m100_src: en
+        m2m100_tgt: ru
+        longt5_src: English
+        longt5_tgt: Russian
+
+      - pair: fr-de
+        src_lang: french
+        tgt_lang: german
+        src_ext: fr
+        tgt_ext: de
+        nllb_src: fra_Latn
+        nllb_tgt: deu_Latn
+        mbart_src: fr_XX
+        mbart_tgt: de_DE
+        mt5_src: French
+        mt5_tgt: German
+        m2m100_src: fr
+        m2m100_tgt: de
+        longt5_src: French
+        longt5_tgt: German
+
+      - pair: ru-en
+        src_lang: russian
+        tgt_lang: english
+        src_ext: ru
+        tgt_ext: en
+        nllb_src: rus_Cyrl
+        nllb_tgt: eng_Latn
+        mbart_src: ru_RU
+        mbart_tgt: en_XX
+        mt5_src: Russian
+        mt5_tgt: English
+        m2m100_src: ru
+        m2m100_tgt: en
+        longt5_src: Russian
+        longt5_tgt: English
+
+      - pair: en-hi
+        src_lang: english
+        tgt_lang: hindi
+        src_ext: en
+        tgt_ext: hi
+        nllb_src: eng_Latn
+        nllb_tgt: hin_Deva
+        mbart_src: en_XX
+        mbart_tgt: hi_IN
+        mt5_src: English
+        mt5_tgt: Hindi
+        m2m100_src: en
+        m2m100_tgt: hi
+        longt5_src: English
+        longt5_tgt: Hindi
+
+      - pair: hi-en
+        src_lang: hindi
+        tgt_lang: english
+        src_ext: hi
+        tgt_ext: en
+        nllb_src: hin_Deva
+        nllb_tgt: eng_Latn
+        mbart_src: hi_IN
+        mbart_tgt: en_XX
+        mt5_src: Hindi
+        mt5_tgt: English
+        m2m100_src: hi
+        m2m100_tgt: en
+        longt5_src: Hindi
+        longt5_tgt: English
+
+      - pair: en-fr
+        src_lang: english
+        tgt_lang: french
+        src_ext: en
+        tgt_ext: fr
+        nllb_src: eng_Latn
+        nllb_tgt: fra_Latn
+        mbart_src: en_XX
+        mbart_tgt: fr_XX
+        mt5_src: English
+        mt5_tgt: French
+        m2m100_src: en
+        m2m100_tgt: fr
+        longt5_src: English
+        longt5_tgt: French
+
+      - pair: fr-en
+        src_lang: french
+        tgt_lang: english
+        src_ext: fr
+        tgt_ext: en
+        nllb_src: fra_Latn
+        nllb_tgt: eng_Latn
+        mbart_src: fr_XX
+        mbart_tgt: en_XX
+        mt5_src: French
+        mt5_tgt: English
+        m2m100_src: fr
+        m2m100_tgt: en
+        longt5_src: French
+        longt5_tgt: English
+
+  # ── MEDIUM ─────────────────────────────────────────────────────────
+  - name: MEDIUM
+    pairs:
+
+      - pair: cs-en
+        src_lang: czech
+        tgt_lang: english
+        src_ext: cze
+        tgt_ext: en
+        nllb_src: ces_Latn
+        nllb_tgt: eng_Latn
+        mbart_src: cs_CZ
+        mbart_tgt: en_XX
+        mt5_src: Czech
+        mt5_tgt: English
+        m2m100_src: cs
+        m2m100_tgt: en
+        longt5_src: Czech
+        longt5_tgt: English
+
+      - pair: de-en
+        src_lang: german
+        tgt_lang: english
+        src_ext: de
+        tgt_ext: en
+        nllb_src: deu_Latn
+        nllb_tgt: eng_Latn
+        mbart_src: de_DE
+        mbart_tgt: en_XX
+        mt5_src: German
+        mt5_tgt: English
+        m2m100_src: de
+        m2m100_tgt: en
+        longt5_src: German
+        longt5_tgt: English
+
+      - pair: de-fr
+        src_lang: german
+        tgt_lang: french
+        src_ext: de
+        tgt_ext: fr
+        nllb_src: deu_Latn
+        nllb_tgt: fra_Latn
+        mbart_src: de_DE
+        mbart_tgt: fr_XX
+        mt5_src: German
+        mt5_tgt: French
+        m2m100_src: de
+        m2m100_tgt: fr
+        longt5_src: German
+        longt5_tgt: French
+
+      - pair: en-cs
+        src_lang: english
+        tgt_lang: czech
+        src_ext: en
+        tgt_ext: cze
+        nllb_src: eng_Latn
+        nllb_tgt: ces_Latn
+        mbart_src: en_XX
+        mbart_tgt: cs_CZ
+        mt5_src: English
+        mt5_tgt: Czech
+        m2m100_src: en
+        m2m100_tgt: cs
+        longt5_src: English
+        longt5_tgt: Czech
+
+      - pair: en-de
+        src_lang: english
+        tgt_lang: german
+        src_ext: en
+        tgt_ext: de
+        nllb_src: eng_Latn
+        nllb_tgt: deu_Latn
+        mbart_src: en_XX
+        mbart_tgt: de_DE
+        mt5_src: English
+        mt5_tgt: German
+        m2m100_src: en
+        m2m100_tgt: de
+        longt5_src: English
+        longt5_tgt: German
+
+      - pair: en-ru
+        src_lang: english
+        tgt_lang: russian
+        src_ext: en
+        tgt_ext: ru
+        nllb_src: eng_Latn
+        nllb_tgt: rus_Cyrl
+        mbart_src: en_XX
+        mbart_tgt: ru_RU
+        mt5_src: English
+        mt5_tgt: Russian
+        m2m100_src: en
+        m2m100_tgt: ru
+        longt5_src: English
+        longt5_tgt: Russian
+
+      - pair: fr-de
+        src_lang: french
+        tgt_lang: german
+        src_ext: fr
+        tgt_ext: de
+        nllb_src: fra_Latn
+        nllb_tgt: deu_Latn
+        mbart_src: fr_XX
+        mbart_tgt: de_DE
+        mt5_src: French
+        mt5_tgt: German
+        m2m100_src: fr
+        m2m100_tgt: de
+        longt5_src: French
+        longt5_tgt: German
+
+      - pair: ru-en
+        src_lang: russian
+        tgt_lang: english
+        src_ext: ru
+        tgt_ext: en
+        nllb_src: rus_Cyrl
+        nllb_tgt: eng_Latn
+        mbart_src: ru_RU
+        mbart_tgt: en_XX
+        mt5_src: Russian
+        mt5_tgt: English
+        m2m100_src: ru
+        m2m100_tgt: en
+        longt5_src: Russian
+        longt5_tgt: English
+
+      - pair: en-hi
+        src_lang: english
+        tgt_lang: hindi
+        src_ext: en
+        tgt_ext: hi
+        nllb_src: eng_Latn
+        nllb_tgt: hin_Deva
+        mbart_src: en_XX
+        mbart_tgt: hi_IN
+        mt5_src: English
+        mt5_tgt: Hindi
+        m2m100_src: en
+        m2m100_tgt: hi
+        longt5_src: English
+        longt5_tgt: Hindi
+
+      - pair: hi-en
+        src_lang: hindi
+        tgt_lang: english
+        src_ext: hi
+        tgt_ext: en
+        nllb_src: hin_Deva
+        nllb_tgt: eng_Latn
+        mbart_src: hi_IN
+        mbart_tgt: en_XX
+        mt5_src: Hindi
+        mt5_tgt: English
+        m2m100_src: hi
+        m2m100_tgt: en
+        longt5_src: Hindi
+        longt5_tgt: English
+
+      - pair: en-fr
+        src_lang: english
+        tgt_lang: french
+        src_ext: en
+        tgt_ext: fr
+        nllb_src: eng_Latn
+        nllb_tgt: fra_Latn
+        mbart_src: en_XX
+        mbart_tgt: fr_XX
+        mt5_src: English
+        mt5_tgt: French
+        m2m100_src: en
+        m2m100_tgt: fr
+        longt5_src: English
+        longt5_tgt: French
+
+      - pair: fr-en
+        src_lang: french
+        tgt_lang: english
+        src_ext: fr
+        tgt_ext: en
+        nllb_src: fra_Latn
+        nllb_tgt: eng_Latn
+        mbart_src: fr_XX
+        mbart_tgt: en_XX
+        mt5_src: French
+        mt5_tgt: English
+        m2m100_src: fr
+        m2m100_tgt: en
+        longt5_src: French
+        longt5_tgt: English
+
+  # ── HIGH ───────────────────────────────────────────────────────────
+  - name: HIGH
+    pairs:
+
+      - pair: cs-en
+        src_lang: czech
+        tgt_lang: english
+        src_ext: cze
+        tgt_ext: en
+        nllb_src: ces_Latn
+        nllb_tgt: eng_Latn
+        mbart_src: cs_CZ
+        mbart_tgt: en_XX
+        mt5_src: Czech
+        mt5_tgt: English
+        m2m100_src: cs
+        m2m100_tgt: en
+        longt5_src: Czech
+        longt5_tgt: English
+
+      - pair: de-en
+        src_lang: german
+        tgt_lang: english
+        src_ext: de
+        tgt_ext: en
+        nllb_src: deu_Latn
+        nllb_tgt: eng_Latn
+        mbart_src: de_DE
+        mbart_tgt: en_XX
+        mt5_src: German
+        mt5_tgt: English
+        m2m100_src: de
+        m2m100_tgt: en
+        longt5_src: German
+        longt5_tgt: English
+
+      - pair: de-fr
+        src_lang: german
+        tgt_lang: french
+        src_ext: de
+        tgt_ext: fr
+        nllb_src: deu_Latn
+        nllb_tgt: fra_Latn
+        mbart_src: de_DE
+        mbart_tgt: fr_XX
+        mt5_src: German
+        mt5_tgt: French
+        m2m100_src: de
+        m2m100_tgt: fr
+        longt5_src: German
+        longt5_tgt: French
+
+      - pair: en-cs
+        src_lang: english
+        tgt_lang: czech
+        src_ext: en
+        tgt_ext: cze
+        nllb_src: eng_Latn
+        nllb_tgt: ces_Latn
+        mbart_src: en_XX
+        mbart_tgt: cs_CZ
+        mt5_src: English
+        mt5_tgt: Czech
+        m2m100_src: en
+        m2m100_tgt: cs
+        longt5_src: English
+        longt5_tgt: Czech
+
+      - pair: en-de
+        src_lang: english
+        tgt_lang: german
+        src_ext: en
+        tgt_ext: de
+        nllb_src: eng_Latn
+        nllb_tgt: deu_Latn
+        mbart_src: en_XX
+        mbart_tgt: de_DE
+        mt5_src: English
+        mt5_tgt: German
+        m2m100_src: en
+        m2m100_tgt: de
+        longt5_src: English
+        longt5_tgt: German
+
+      - pair: en-ru
+        src_lang: english
+        tgt_lang: russian
+        src_ext: en
+        tgt_ext: ru
+        nllb_src: eng_Latn
+        nllb_tgt: rus_Cyrl
+        mbart_src: en_XX
+        mbart_tgt: ru_RU
+        mt5_src: English
+        mt5_tgt: Russian
+        m2m100_src: en
+        m2m100_tgt: ru
+        longt5_src: English
+        longt5_tgt: Russian
+
+      - pair: fr-de
+        src_lang: french
+        tgt_lang: german
+        src_ext: fr
+        tgt_ext: de
+        nllb_src: fra_Latn
+        nllb_tgt: deu_Latn
+        mbart_src: fr_XX
+        mbart_tgt: de_DE
+        mt5_src: French
+        mt5_tgt: German
+        m2m100_src: fr
+        m2m100_tgt: de
+        longt5_src: French
+        longt5_tgt: German
+
+      - pair: ru-en
+        src_lang: russian
+        tgt_lang: english
+        src_ext: ru
+        tgt_ext: en
+        nllb_src: rus_Cyrl
+        nllb_tgt: eng_Latn
+        mbart_src: ru_RU
+        mbart_tgt: en_XX
+        mt5_src: Russian
+        mt5_tgt: English
+        m2m100_src: ru
+        m2m100_tgt: en
+        longt5_src: Russian
+        longt5_tgt: English
+
+      - pair: en-hi
+        src_lang: english
+        tgt_lang: hindi
+        src_ext: en
+        tgt_ext: hi
+        nllb_src: eng_Latn
+        nllb_tgt: hin_Deva
+        mbart_src: en_XX
+        mbart_tgt: hi_IN
+        mt5_src: English
+        mt5_tgt: Hindi
+        m2m100_src: en
+        m2m100_tgt: hi
+        longt5_src: English
+        longt5_tgt: Hindi
+
+      - pair: hi-en
+        src_lang: hindi
+        tgt_lang: english
+        src_ext: hi
+        tgt_ext: en
+        nllb_src: hin_Deva
+        nllb_tgt: eng_Latn
+        mbart_src: hi_IN
+        mbart_tgt: en_XX
+        mt5_src: Hindi
+        mt5_tgt: English
+        m2m100_src: hi
+        m2m100_tgt: en
+        longt5_src: Hindi
+        longt5_tgt: English
+
+      - pair: en-fr
+        src_lang: english
+        tgt_lang: french
+        src_ext: en
+        tgt_ext: fr
+        nllb_src: eng_Latn
+        nllb_tgt: fra_Latn
+        mbart_src: en_XX
+        mbart_tgt: fr_XX
+        mt5_src: English
+        mt5_tgt: French
+        m2m100_src: en
+        m2m100_tgt: fr
+        longt5_src: English
+        longt5_tgt: French
+
+      - pair: fr-en
+        src_lang: french
+        tgt_lang: english
+        src_ext: fr
+        tgt_ext: en
+        nllb_src: fra_Latn
+        nllb_tgt: eng_Latn
+        mbart_src: fr_XX
+        mbart_tgt: en_XX
+        mt5_src: French
+        mt5_tgt: English
+        m2m100_src: fr
+        m2m100_tgt: en
+        longt5_src: French
+        longt5_tgt: English

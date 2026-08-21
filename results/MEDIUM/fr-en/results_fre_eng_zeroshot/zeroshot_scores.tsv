@@ -1,0 +1,4 @@
+tier	pair	src_lang	tgt_lang	stage	model	model_desc	B1_bleu	B1_chrfpp	B1_ter	B2_bleu	B2_chrfpp	B2_ter	B3_bleu	B3_chrfpp	B3_ter	B4_bleu	B4_chrfpp	B4_ter	B5_bleu	B5_chrfpp	B5_ter	B6_bleu	B6_chrfpp	B6_ter	B7_bleu	B7_chrfpp	B7_ter	B8_bleu	B8_chrfpp	B8_ter	B9_bleu	B9_chrfpp	B9_ter	B10_bleu	B10_chrfpp	B10_ter
+MEDIUM	fr-en	french	english	zero-shot	nllb	NLLB-200 (fra_Latn→eng_Latn)	0.0	0.0	999.0	0.0	0.0	999.0	0.0	0.0	999.0	0.0	0.0	999.0	0.0	0.0	999.0	0.0	0.0	999.0	0.0	0.0	999.0	0.0	0.0	999.0	0.0	0.0	999.0	0.0	0.0	999.0
+MEDIUM	fr-en	french	english	zero-shot	mbart	mBART-50 (fr_XX→en_XX)	0.0	0.0	999.0	0.0	0.0	999.0	0.0	0.0	999.0	0.0	0.0	999.0	0.0	0.0	999.0	0.0	0.0	999.0	0.0	0.0	999.0	0.0	0.0	999.0	0.0	0.0	999.0	0.0	0.0	999.0
+MEDIUM	fr-en	french	english	zero-shot	m2m100	M2M-100 (fr→en)	0.0	0.0	999.0	0.0	0.0	999.0	0.0	0.0	999.0	0.0	0.0	999.0	0.0	0.0	999.0	0.0	0.0	999.0	0.0	0.0	999.0	0.0	0.0	999.0	0.0	0.0	999.0	0.0	0.0	999.0

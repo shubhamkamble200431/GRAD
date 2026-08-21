@@ -1,0 +1,360 @@
+════════════════════════════════════════════════════════════════════════════════
+  GRAD-v3 — Gradient of Representational Adequacy with Degradation
+  Summary of Metric Definition, Formulae, and Findings
+  Source: LCS/wmt19/scripts/calculate_grad_v3.py
+          LCS/wmt19/scripts/run_all_grad.py
+  Dataset: WMT19 zero-shot cross-lingual transfer (cs-en, de-en, de-fr,
+           en-cs, en-de, en-ru, fr-de, ru-en)  — no Sanskrit-Hindi data
+════════════════════════════════════════════════════════════════════════════════
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  1. MOTIVATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+GRAD is a custom evaluation metric for NMT that diagnoses how translation
+quality degrades (or improves) as source sentence length increases.
+
+Standard metrics (BLEU, chrF, TER) collapse to a single aggregate number that
+is dominated by short sentences, hiding systematic failure on longer inputs.
+GRAD computes three orthogonal quality dimensions per length bucket and
+combines them via a score that penalises non-uniform performance across buckets.
+
+Applied here to WMT19 zero-shot conditions (MEDIUM and LOW data tiers, 8
+European language pairs), where models are tested without any direct parallel
+data for the translation direction.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  2. LENGTH BUCKETS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+K = 10 buckets, each spanning a 10-token range of source length:
+
+  B1  :   1 – 10 tokens
+  B2  :  11 – 20 tokens
+  B3  :  21 – 30 tokens
+  B4  :  31 – 40 tokens
+  B5  :  41 – 50 tokens
+  B6  :  51 – 60 tokens
+  B7  :  61 – 70 tokens
+  B8  :  71 – 80 tokens
+  B9  :  81 – 90 tokens
+  B10 :  91+ tokens
+
+Bucket assignment by source token count (by_length):
+  k = 0    if src_len ≤ 10
+  k = 1    if src_len ≤ 20
+  ...
+  k = 9    if src_len > 90
+
+Input format: per-bucket prediction TSV files named e.g. {model}_B1.tsv,
+{model}_B2.tsv, …, {model}_B10.tsv, each with columns: src_len, ref, hyp
+(or header row with "src_len", "ref", "hyp").
+
+Constants:
+  K = 10,   POWER_P = 2,   GAMMA = 4.0
+  EPS = 1e-9,   EPS_FLOOR = 1e-3,   MIN_STABLE = 20
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  3. SSC ADAPT SCALING  (language-pair dependent)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+SSC (Structural Segment Coverage) scores at longer buckets are scaled by
+a per-bucket multiplier to account for morphological complexity.
+
+Two tables are defined:
+
+  COMPLEX  (Sanskrit-Hindi pairs: san-hin, sa-hi):
+    k =  0,1  :  ×1.0
+    k =  2,3  :  ×1.5
+    k = 4..9  :  ×2.5
+
+  ANALYTIC (all other pairs, including all WMT19 European pairs):
+    k = 0..9  :  ×1.0   (no scaling — SSC used as-is)
+
+For all experiments in this summary (WMT19 zero-shot), SSC_ADAPT = 1.0
+for every bucket.  The COMPLEX table is defined in the code for potential
+Sanskrit-Hindi use but is NOT applied here.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  4. THREE COMPONENT METRICS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Computed at sentence level within each bucket k, then averaged.
+
+─────────────────────────────────────────────────────────────────────────────
+  4a. PFD — Positional Feature Density
+─────────────────────────────────────────────────────────────────────────────
+
+Position-weighted unigram precision.  The reference is split into four equal
+quartiles (Q1–Q4); earlier quartiles (head of sentence) are weighted more.
+
+  Quartile weights:   w = [1.0,  0.75,  0.5,  0.25]   (Q1 → Q4)
+
+  For quartile q:
+    Q_q  = reference tokens in the q-th quarter of ref
+    hb   = frequency dict of hypothesis tokens
+
+                       Σ_{t ∈ Q_q}  min(freq_Q_q(t), hb(t)) / |Q_q|
+    coverage(q)   =   ──────────────────────────────────────────────
+
+                     Σ_q  w_q · coverage(q)
+  PFD(hyp, ref) = ────────────────────────
+                        Σ_q  w_q
+
+  PFD ∈ [0, 1].
+
+─────────────────────────────────────────────────────────────────────────────
+  4b. SSC — Structural Segment Coverage
+─────────────────────────────────────────────────────────────────────────────
+
+Measures n-gram coverage of the HEAD, BODY, and TAIL of the reference.
+Uses bucket-adaptive n-gram order to keep coverage meaningful at all lengths.
+
+  Adaptive n-gram order  n(k):
+    k = 0, 1  →  n = 3   (B1, B2: trigrams — longer sentences tolerate it)
+    k = 2, 3  →  n = 2   (B3, B4: bigrams)
+    k = 4..9  →  n = 1   (B5–B10: unigrams — very long, reduce sparsity)
+
+  Three equal-length segments of ref (tokens):
+    HEAD = ref[  :L//3]
+    BODY = ref[L//3 : 2L//3]
+    TAIL = ref[2L//3 :  ]
+
+  For each segment seg_i:
+    S_i = set of n-grams in seg_i
+    H   = set of n-grams in hyp
+    cov_i = |S_i ∩ H| / |S_i|              if S_i is non-empty
+          = |chars(seg_i) ∩ chars(hyp)| / |chars(seg_i)|  (fallback for very short segs)
+
+  SSC(hyp, ref, k) = mean(cov_HEAD, cov_BODY, cov_TAIL)
+
+  After scaling by SSC_ADAPT[k], clamped to [0, 1]:
+    SSC_scaled = min(1.0,  SSC · SSC_ADAPT[k])
+
+  SSC ∈ [0, 1].
+
+─────────────────────────────────────────────────────────────────────────────
+  4c. MSD — Morphological Similarity Distance
+─────────────────────────────────────────────────────────────────────────────
+
+Character-level normalised Levenshtein similarity.  Sensitive to inflection
+errors and morphological agreement violations.
+
+  lev(a, b) = character-level edit distance (Wagner-Fischer DP)
+
+  MSD(hyp, ref) = max(0,  1 − lev(chars(hyp), chars(ref)) / |chars(ref)|)
+
+  Characters are Unicode NFC-normalised before comparison.
+  MSD ∈ [0, 1].
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  5. ADAPTIVE WEIGHTS  w1, w2, w3
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Within each bucket k, sentence-level PFD, SSC, MSD scores form lists
+pl, sl, ml.  If the bucket has ≥ MIN_STABLE (20) sentences:
+
+  sd(v) = sample standard deviation of list v
+
+         sd(pl)             sd(sl)             sd(ml)
+  w1 = 3·──────    w2 = 3·──────    w3 = 3·──────      (sum = 3)
+         Σ sd(·)           Σ sd(·)           Σ sd(·)
+
+  The component with highest variance across sentences gets the highest
+  weight — the metric auto-focuses on the most discriminative dimension.
+
+If bucket has < 20 sentences:  w1 = w2 = w3 = 1.0  (equal weighting).
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  6. PER-BUCKET SCORE  G(c, k)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Let pv, sv, mv = mean PFD, mean SSC_scaled, mean MSD over all sentences in k.
+
+                              3
+  G(c, k) = ─────────────────────────────────────────
+              w1/(pv+ε) + w2/(sv+ε) + w3/(mv+ε)
+
+  Weighted harmonic mean of the three components.
+  A single near-zero component drives G(c,k) → 0.
+  G(c, k) ∈ [0, 1].
+
+  The vector  [G(c,1), G(c,2), …, G(c,10)]  is the degradation curve.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  7. POWER MEAN  PM
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Aggregates G(c,k) across all non-empty buckets using a quadratic mean (p=2).
+
+            ⎛  1                           ⎞^(1/2)
+  PM(c) =   ⎜ ─── · Σ_{k: n_k > 0}  G²_k ⎟          p = 2
+            ⎝  K'                          ⎠
+
+  K' = number of non-empty buckets.  Quadratic mean amplifies variance,
+  so systems with uneven bucket quality score lower than those that are
+  uniformly adequate across all lengths.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  8. PROFILE CONSISTENCY SCORE  PCS  (replaces DSP from v2)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+PCS replaces the old Degradation Slope Penalty (DSP).
+
+Key difference from v2: PCS penalises the absolute value of both slopes,
+not just negative slopes.  This rewards flat (length-invariant) quality
+and penalises both degradation AND unusually strong improvement, measuring
+profile consistency rather than purely degradation resistance.
+
+Piecewise OLS on two overlapping halves of the G curve (10 buckets):
+
+  Early half:  fit on G[0..5]  (B1–B6)   at x-points [1, 2, 3, 4, 5, 6]
+  Late  half:  fit on G[4..9]  (B5–B10)  at x-points [5, 6, 7, 8, 9, 10]
+
+  β_early_raw = OLS slope of [G(B1), G(B2), G(B3), G(B4), G(B5), G(B6)]
+  β_late_raw  = OLS slope of [G(B5), G(B6), G(B7), G(B8), G(B9), G(B10)]
+
+  Normalised relative slopes:
+    β̃_early = clip( β_early_raw / (mean(G[B1..B6]) + ε),  −1, +1 )
+    β̃_late  = clip( β_late_raw  / (mean(G[B5..B10]) + ε), −1, +1 )
+
+  PCS = exp(−γ · |β̃_early|) × exp(−γ · |β̃_late|)       γ = 4.0
+
+  PCS ∈ (0, 1].   PCS = 1.0 only if both slopes = 0 (perfectly flat curve).
+
+  Degradation Profile classification:
+    MONOTONE  : β̃_early < −0.05  AND  β̃_late < −0.02  → steady decline throughout
+    EARLY     : β̃_early < −0.05  (only)                → degrades B1→B6, stable/flat B5–B10
+    LATE      : β̃_late  < −0.02  (only)                → stable B1–B5, collapses B6–B10
+    IMPROVING : β̃_early > +0.05  OR  β̃_late > +0.02   → quality increases with length
+    FLAT      : all other cases                          → quality stable across all buckets
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  9. WORST-CASE FLOOR
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Worst G(c,k) among buckets that have at least max(1, MIN_STABLE//4) = 5
+sentences, clamped to a minimum of EPS_FLOOR = 0.001.
+
+  Floor(c) = max( min_{k: n_k ≥ 5}  G(c,k),  0.001 )
+
+  Ensures that a catastrophic failure on any adequately-sized bucket cannot
+  be hidden by averaging.  A system with G ≈ 0 at B7+ gets Floor ≈ 0.001,
+  pulling the final GRAD score close to zero.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  10. FINAL SCORE  GRAD-v3
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  GRAD(c) = ( PM(c) × PCS(c) × Floor(c) )^(1/3)
+
+  Cube root keeps the score on a comparable scale to its components.
+  GRAD ∈ [0, 1).   Higher is better.
+
+  Displayed in reports as:
+    GRAD-v3 = (PM_p2 × PCS × Floor)^(1/3)
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  11. COMPLETE FORMULA REFERENCE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  ┌─ Per sentence (within bucket k) ───────────────────────────────────────────┐
+  │                                                                             │
+  │  PFD(h, r)    = Σ_q w_q · coverage_q(h, r) / Σ_q w_q                     │
+  │                 w = [1.0, 0.75, 0.5, 0.25]  for Q1–Q4                     │
+  │                                                                             │
+  │  SSC(h, r, k) = mean_{seg ∈ {HEAD, BODY, TAIL}}                           │
+  │                   |ngrams_n(seg) ∩ ngrams_n(h)| / |ngrams_n(seg)|         │
+  │                 n(k) = 3,3,2,2,1,1,1,1,1,1  for k = 0..9                  │
+  │                 SSC_scaled = min(1.0,  SSC × SSC_ADAPT[k])                 │
+  │                 SSC_ADAPT[k] = 1.0 for all k  (WMT19 / non-Sanskrit pairs) │
+  │                                                                             │
+  │  MSD(h, r)    = max(0,  1 − lev(chars(h), chars(r)) / |chars(r)|)         │
+  │                                                                             │
+  └─────────────────────────────────────────────────────────────────────────────┘
+
+  ┌─ Per bucket k ──────────────────────────────────────────────────────────────┐
+  │                                                                             │
+  │  pv = mean PFD,   sv = mean SSC_scaled,   mv = mean MSD   over bucket k   │
+  │                                                                             │
+  │  Adaptive weights (if n_k ≥ 20):                                           │
+  │    w_i = 3 · sd(component_i) / Σ sd(component_j)    (sum = 3)             │
+  │  Else:  w1 = w2 = w3 = 1.0                                                │
+  │                                                                             │
+  │                        3                                                   │
+  │  G(c, k) = ─────────────────────────────────                               │
+  │             w1/(pv+ε) + w2/(sv+ε) + w3/(mv+ε)                             │
+  │                                                                             │
+  └─────────────────────────────────────────────────────────────────────────────┘
+
+  ┌─ System-level ──────────────────────────────────────────────────────────────┐
+  │                                                                             │
+  │  PM    = ( mean_{k: n_k > 0}  G(c,k)² )^(1/2)          [p=2 power mean]  │
+  │                                                                             │
+  │  β̃_early = clip( OLS_slope[G(B1)..G(B6)] / mean[G(B1..B6)],  −1, +1 )   │
+  │  β̃_late  = clip( OLS_slope[G(B5)..G(B10)] / mean[G(B5..B10)], −1, +1 )  │
+  │  PCS   = exp(−4 · |β̃_early|) × exp(−4 · |β̃_late|)                       │
+  │                                                                             │
+  │  Floor = max( min_{k: n_k ≥ 5}  G(c,k),  0.001 )                         │
+  │                                                                             │
+  │  GRAD  = ( PM × PCS × Floor )^(1/3)                                       │
+  │                                                                             │
+  └─────────────────────────────────────────────────────────────────────────────┘
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  12. DATASET CONTEXT
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Language pairs evaluated (WMT19 zero-shot, two data tiers):
+
+  MEDIUM tier: cs-en, de-en, de-fr, en-cs, en-de, en-ru  (6 pairs)
+  LOW tier   : cs-en, de-en, de-fr, en-cs, en-de, en-ru, fr-de, ru-en  (8 pairs)
+
+Models evaluated (zero-shot stage):  NLLB-200, mBART-50, M2M-100
+
+None of these experiments use Sanskrit-Hindi (sa-hi) data.  That dataset
+and its COMPLEX SSC_ADAPT table are defined in the code for a separate
+SanHinCorp evaluation (LCS/GRAD/) and do not apply here.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  13. VERSION HISTORY  (v2 → v3 key changes)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  Buckets     : 5 (B1 = 1–5 tokens, 5-token ranges) →
+                10 (B1 = 1–10 tokens, 10-token ranges)
+
+  DSP → PCS   : Old DSP only penalised negative slopes:
+                  DSP = exp(γ·min(β̃_e,0)) × exp(γ·min(β̃_l,0))
+                New PCS penalises any slope (positive or negative):
+                  PCS = exp(−γ·|β̃_e|) × exp(−γ·|β̃_l|)
+                Rewards strictly flat profiles; penalises both degradation
+                and unexpected improvement.
+
+  Slope halves: v2: early = B1–B3 [x: 1,2,3], late = B3–B5 [x: 3,4,5]
+                v3: early = B1–B6 [x: 1,2,3,4,5,6],
+                    late  = B5–B10 [x: 5,6,7,8,9,10]  (overlap at B5–B6)
+
+  Profile class: added IMPROVING (β̃_early > +0.05 OR β̃_late > +0.02)
+
+  SSC_N_MAP   : extended to 10 buckets (3,3,2,2,1,1,1,1,1,1)
+
+  SSC_ADAPT   : now language-pair-specific; analytic (European) pairs use 1.0
+
+  Parallelism : bucket computation via ProcessPoolExecutor (one worker per bucket)
+
+════════════════════════════════════════════════════════════════════════════════
+  Source: LCS/wmt19/scripts/calculate_grad_v3.py
+════════════════════════════════════════════════════════════════════════════════

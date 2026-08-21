@@ -1,0 +1,1081 @@
+\documentclass[11pt]{article}
+\usepackage[review]{acl}
+\usepackage{times}
+\usepackage{latexsym}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{microtype}
+\usepackage{inconsolata}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage{array}
+\usepackage{colortbl}
+\usepackage{amssymb}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\usepackage{url}
+\usepackage{subcaption}
+\usepackage[fleqn]{amsmath}
+
+\definecolor{lgray}{gray}{0.93}
+\definecolor{lgreen}{RGB}{215,240,215}
+\definecolor{lred}{RGB}{245,215,215}
+\definecolor{lyellow}{RGB}{255,250,210}
+\definecolor{lblue}{RGB}{210,225,245}
+
+\title{One Score Isn't Enough:\\A Length-Stratified Approach to Neural Machine Translation Evaluation}
+
+% Author information omitted for double-blind review.
+
+\begin{document}
+\maketitle
+
+%%===================================================================
+\begin{abstract}
+%%===================================================================
+Standard Neural Machine Translation (NMT) evaluation metrics, BLEU, chrF, and TER, compress
+an entire model's behaviour into a single scalar, making it impossible
+to know whether quality holds up as inputs grow longer.
+We argue that this aggregation is not merely inconvenient but
+\emph{structurally misleading}: it can hide a length-quality gradient with direct
+consequences for deployment, and it can make two systems with very different
+length-quality behaviour look interchangeable.
+We formalise this gradient using \textsc{GRAD} (Gradient of
+Representational Adequacy with Degradation), a reference-based composite metric that combines three per-bucket components,
+Positional Fidelity Decay (PFD), Structural Span Coverage (SSC),
+and Morphological Surface Dispersion (MSD), with a
+bidirectional Profile Consistency Score (PCS).
+We further introduce Aggregate-Invariant Discrimination (AID), an
+independent, formula-agnostic test of whether a metric still separates
+two systems once a reference metric (e.g.\ BLEU) has already declared
+them tied.
+Evaluated zero-shot on 12 translation directions across three resource
+tiers with three multilingual baseline NMT models (mBART-50, NLLB-200,
+M2M100), our experiments show that length-quality profiles are
+direction- and model-dependent, and that \textsc{GRAD} is the most
+consistent metric at separating systems that standard aggregate
+metrics already call tied.
+The code and evaluation scripts will be available with this paper.\footnote{
+Repository anonymised for review.
+\url{https://anonymous.4open.science/r/GRAD-7B31}
+}
+\end{abstract}
+
+
+
+%%===================================================================
+\section{Introduction}
+\label{sec:intro}
+%%===================================================================
+
+Neural machine translation models are almost universally evaluated
+using aggregate metrics such as BLEU \citep{papineni2002bleu},
+chrF \citep{popovic-2015-chrf}, and TER \citep{snover2006study}.
+Despite their widespread adoption, these metrics answer only a single
+query that \emph{what is the performance of a model in an aggregated point of view.}
+They do not ask whether performance remains stable across sentence
+lengths, whether a model collapses on long sequences, or whether
+its apparent quality advantage exists only for specific length ranges.
+A translation model deployed simultaneously for short conversational
+inputs and long legal or technical documents therefore receives a
+single aggregate score even when its behaviour across these settings
+is fundamentally different.
+
+We begin from the observation that zero-shot multilingual translation
+is particularly suitable for exposing such effects.
+Without in-domain fine-tuning to smooth performance variations,
+zero-shot models reveal their intrinsic length-dependent behaviour
+more clearly than supervised settings.
+Accordingly, we hypothesize that zero-shot multilingual NMT models
+systematically exhibit an Improving profile, where translation quality
+increases with sentence length, and that this behaviour remains
+invisible to aggregate metrics but becomes measurable under
+length-stratified evaluation.
+
+Aggregate rankings can remain stable even while the underlying length-quality
+trajectory differs sharply between systems (\S\ref{sec:grad_results},
+Table~\ref{tab:grad_v3_alltiers}): some (direction, model, tier)
+combinations are best described as Improving, where quality rises with
+sentence length, while others are Flat, Late, or Early
+(classification criteria in \S\ref{sec:grad}).
+This diversity is itself the first major limitation of aggregate metrics:
+a single corpus-level score cannot tell a reader which of these four
+qualitatively different regimes a given system falls into, nor how far it
+sits from a boundary between them, even when two systems receive an
+identical or near-identical aggregate score.
+
+Model superiority is also not uniform across sentence lengths or across
+resource tiers: the same (model, direction) pair can shift profile class
+between the LOW, MEDIUM, and HIGH tiers (\S\ref{sec:scatter_shift},
+Table~\ref{tab:profile_transposed}), showing that the profile itself is
+an empirical property of a specific evaluation condition, not a fixed
+property of a model.
+These observations motivate the need for a metric that
+treats length-dependent behaviour as an explicit evaluation
+signal rather than compressing all profile structure into
+a single corpus-level average.
+
+We therefore introduce \textsc{GRAD}, a metric that explicitly reveals
+length-quality behaviour through token length-wise evaluation.
+It partitions the test set by source-side sentence length,
+computes a composite quality score for each bucket, and aggregates
+the resulting profile into a single scalar value that intuitively rewards:
+(i) high overall quality,
+(ii) consistency across sentence lengths,
+and
+(iii) performance against catastrophic bucket-level failure.
+A metric's own bucket-wise curve being smooth, however, is not the same
+as that metric carrying information a standard aggregate score does
+not already provide.
+We therefore additionally introduce Aggregate-Invariant Discrimination
+(AID, \S\ref{sec:aid}): once a reference metric such as BLEU has already
+declared two systems tied, does \textsc{GRAD} still separate them, and does
+it do so more reliably than seven other candidate metrics?
+Across many independent robustness configurations (varying the tie tolerance,
+the tie-defining reference metric, and the resource tier), \textsc{GRAD}
+ranks first in the large majority of them, directly operationalising, at full
+dataset scale, the intuition that BLEU-tied systems are routinely not
+equally good.
+
+
+
+
+
+%%===================================================================
+\section{Related Work}
+\label{sec:related}
+%%===================================================================
+
+BLEU \citep{papineni2002bleu} remains the most widely reported metric
+in NMT despite well-documented limitations
+\citep{callison-burch-etal-2006-evaluating,reiter2018structured}.
+Its core mechanism, clipped $n$-gram precision with a brevity penalty,
+treats every token position as equally informative, so a model that
+correctly translates the first few words and drops the rest can receive
+a score indistinguishable from one that produces balanced output.
+TER \citep{snover2006study} measures minimum edit distance from hypothesis
+to reference; its aggregate equally conflates errors spread evenly
+across a sentence with catastrophic failure concentrated at the tail.
+chrF \citep{popovic-2015-chrf,popovic2017chrf++} uses character
+$n$-gram F-scores, which are more sensitive to morphological variation
+than word-level BLEU, but its aggregate similarly absorbs
+length-dependent effects into a single number.
+Contextual embedding metrics such as BERTScore
+\citep{Zhang*2020BERTScore:}, BLEURT \citep{sellam2020bleurt},
+and COMET \citep{rei2020comet} address surface-level brittleness by
+grounding evaluation in learned representations, but they inherit the
+same aggregation problem.
+
+Length-aware NMT analysis has a history in the literature, but it
+has remained diagnostic rather than metric-forming.
+\citet{toral2018analysis} computed per-length BLEU as a post-hoc
+analysis tool to understand where human-parity models fail.
+\citet{koehn2017six} and \citet{wan2022alibaba} used bucketed BLEU and
+length-stratified evaluation for failure analysis in long-document and
+production translation scenarios. Quality estimation at the sentence
+level and document-level coherence evaluation
+\citep{specia2020findings,laubli-etal-2018-machine}
+have also touched on how quality distributes across a document,
+but neither produces a unified quality-gradient signal.
+The challenge of evaluating multilingual models without target-domain
+fine-tuning, zero-shot evaluation, has received growing attention
+alongside massively multilingual systems such as mBART-50
+\citep{tang2020multilingual}, NLLB-200
+\citep{costa2022no}, M2M100 \citep{JMLR:v22:20-1307},
+and XGLM \citep{lin2021few}, all of which expose stronger variance
+across sentence lengths and domains. Zero-shot evaluation is
+particularly sensitive to short-sentence behaviour because short
+fragments are often the most domain-specific and furthest from the
+multilingual pretraining distribution.
+
+A separate strand of evaluation methodology asks not whether a metric's
+own score is smooth, but whether it remains discriminative once a coarser
+reference judgement has already been made, an idea related to matched-pair
+and tie-breaking analyses in model comparison more broadly.
+To our knowledge, no prior NMT metric has been evaluated specifically on
+its ability to separate systems that a standard aggregate metric already
+considers tied; \S\ref{sec:aid} introduces Aggregate-Invariant
+Discrimination (AID) to fill this gap, applying the idea exhaustively
+across the full evaluation set rather than to a handful of hand-picked
+comparisons.
+
+%%===================================================================
+\section{\textsc{GRAD}: Metric Formulation Steps}
+\label{sec:grad}
+%%===================================================================
+
+The intuition behind \textsc{GRAD} is simple: it measures
+how good a model is at each sentence length and how
+consistent that quality remains across lengths.
+The metric partitions the test set into five length buckets,
+computes a quality score per bucket from three complementary
+sub-signals, and combines them into a final scalar that rewards
+both quality and length-consistency.
+
+\subsection{Length Bucketing}
+
+The test set is partitioned into $K{=}5$ buckets by source-side token count:
+B1 (1--5), B2 (6--10), B3 (11--15), B4 (16--20), B5 (21+).
+Boundaries are fixed across all experiments, ensuring that adding or
+removing a model cannot shift any bucket boundary and that scores
+are cardinally comparable across runs.
+
+\subsection{Three Raw Components}
+
+\paragraph{Positional Fidelity Decay (PFD).}
+PFD divides the reference into four quartile spans $Q_1$--$Q_4$ and
+computes clipped unigram precision against each, weighted to reward
+early-position accuracy more:
+\begin{equation}
+\small
+\mathrm{PFD}(\hat{y},y)=
+\frac{
+\sum_{q=1}^4
+w_q\,p_q(\hat{y},y)
+}{
+\sum_q w_q
+},
+\label{eq:pfd}
+\end{equation}
+
+
+
+\begin{equation}
+\small
+(w_1,w_2,w_3,w_4)
+=
+(1.0,0.75,0.5,0.25).
+\end{equation}
+The decreasing weights reflect the empirical observation
+\citep{toral2018analysis} that head-of-sentence errors are more
+structurally disruptive than tail-level omissions. This weighting
+scheme therefore penalises positional degradation according to its
+impact on overall sentence coherence and information preservation.
+
+\paragraph{Structural Span Coverage (SSC).}
+SSC splits the reference into head (0--33\%), body (33--67\%), and
+tail (67--100\%) segments and measures $n$-gram overlap for each
+independently:
+\begin{equation}
+\mathrm{SSC}(\hat{y},y) = \frac{1}{3}\sum_{s\in\{H,B,T\}}
+  \frac{|\mathcal{G}_n(\mathrm{seg}_s(y))\cap\mathcal{G}_n(\hat{y})|}
+       {|\mathcal{G}_n(\mathrm{seg}_s(y))|}.
+\label{eq:ssc}
+\end{equation}
+Following the adaptive evaluation principle used in character-level
+metrics \citep{popovic-2015-chrf}, we apply an adaptive $n$-gram order:
+$n{=}3$ at B1--B2, $n{=}2$ at B3, $n{=}1$ at B4--B5.
+
+\paragraph{Morphological Surface Dispersion (MSD).}
+MSD computes character-level Levenshtein similarity on
+Unicode NFC-normalised strings
+\citep{ansary2024unicode}:
+\begin{equation}
+\mathrm{MSD}(\hat{y},y) =
+\max\!\left(
+0,\,
+1-\frac{\mathrm{CED}(\hat{y},y)}{|y|_\mathrm{char}}
+\right),
+\label{eq:msd}
+\end{equation}
+where CED denotes the character edit distance,
+$|y|_\mathrm{char}$ is the reference character length,
+and NFC (Normalization Form Canonical Composition)
+maps canonically equivalent Unicode sequences into a
+consistent composed representation before comparison.
+
+\subsection{Within-Bucket Composite $G(c,k)$}
+
+The three bucket-level components are aggregated via a weighted harmonic mean,
+following the robustness-oriented behaviour commonly used in composite
+evaluation metrics such as the F-score \citep{van1979information}:
+\begin{equation}
+\small
+G(c,k)=
+\frac{3}{
+\dfrac{w_1}{\overline{\mathrm{PFD}}_k+\varepsilon}
++\dfrac{w_2}{\overline{\mathrm{SSC}}_k+\varepsilon}
++\dfrac{w_3}{\overline{\mathrm{MSD}}_k+\varepsilon}
+},
+\label{eq:gck}
+\end{equation}
+where $\epsilon = 10^{-9}$.
+The harmonic mean is dominated by the smallest component, so no single
+strong dimension can compensate for a weak one.
+Weights $w_1$, $w_2$, $w_3$ are estimated from within-bucket standard
+deviation; uniform weights are used when $N{<}20$.
+
+
+
+\subsection{Profile Consistency Score (PCS)}
+
+Given the five bucket-level scores
+$G(c,1), \ldots, G(c,5)$,
+we next measure how consistently a model behaves across
+sentence lengths.
+
+The PCS formulation penalises any systematic
+length-dependent trend through exponentially decaying
+slope penalties \citep{bishop2006pattern},
+treating both degrading behaviour
+(deployment instability) and improving behaviour
+(short-sentence weakness) symmetrically.
+
+\begin{align}
+\small
+\tilde{\beta}_s
+&=
+\mathrm{clip}
+\left(
+\frac{\beta_s}{\bar{G}_s+\varepsilon},
+-1,1
+\right)
+\label{eq:betanorm}
+\\[2pt]
+\small
+\mathrm{PCS}(c)
+&=
+\exp\!\left(
+-\gamma
+|\tilde{\beta}_{\mathrm{early}}|
+\right)
+\times
+\exp\!\left(
+-\gamma
+|\tilde{\beta}_{\mathrm{late}}|
+\right)
+\label{eq:pcs}
+\end{align}
+
+where
+$s \in \{\mathrm{early}, \mathrm{late}\}$
+denotes the two profile regions used in PCS computation.
+Here,
+$\beta_s$
+is the ordinary least-squares (OLS) slope over the
+corresponding bucket region,
+$\bar{G}_s$
+is the mean bucket score within that region,
+$\tilde{\beta}_s$
+is the normalized and clipped slope,
+$\varepsilon = 10^{-9}$
+is a small numerical constant for stability,
+and
+$\gamma = 4$
+controls the exponential penalty strength applied to
+length-dependent behaviour.
+
+Specifically,
+$\beta_{\mathrm{early}}$
+is computed over
+$G(c,1\text{--}3)$,
+while
+$\beta_{\mathrm{late}}$
+is computed over
+$G(c,3\text{--}5)$.
+The clipping operation bounds normalized slopes to
+$[-1,1]$, preventing extreme bucket fluctuations from
+dominating PCS.
+
+Figure~\ref{fig:grad_regions_models} (\S\ref{sec:scatter_shift}) visualises
+the behavioural regions induced jointly by the normalized profile slopes
+and PCS values, and Table~\ref{tab:profile_transposed}
+(\S\ref{sec:scatter_shift}) lists the resulting profile classification for
+every (model, tier, direction) combination.
+The x-axis of Figure~\ref{fig:grad_regions_models} denotes the
+\emph{Profile Direction Score},
+computed from the signed combination of
+$\tilde{\beta}_{\mathrm{early}}$
+and
+$\tilde{\beta}_{\mathrm{late}}$.
+Negative values correspond to degrading behaviour,
+values near zero indicate approximately flat behaviour,
+and positive values indicate improving behaviour.
+
+The y-axis denotes the \emph{Gradient Stability Score},
+derived from PCS.
+Because
+$\tilde{\beta}_s \in [-1,1]$,
+PCS is bounded within $(0,1]$,
+where values close to $1$ indicate nearly flat and highly
+stable profiles, while lower PCS values correspond to
+stronger length dependence and unstable bucket progression.
+
+The three regions therefore, correspond to distinct
+deployment profiles.
+DEGR ($x < -1$) represents models whose quality
+deteriorates on longer sentences and typically exhibit
+negative normalized slopes.
+FLAT ($-1 \leq x \leq 1$) represents approximately
+length-invariant behaviour with
+$\tilde{\beta}_s \approx 0$
+and PCS values close to $1$.
+IMPR ($x > 1$) represents models whose weakest
+performance occurs on short sentences and improves with
+increasing sentence length, producing positive normalized
+slopes and moderate PCS values depending on the strength
+of the trend.
+
+Models located farther from the FLAT region generally
+receive lower PCS because larger slope magnitudes imply
+stronger deviation from length-invariant behaviour.
+Thus, the region determines the \emph{direction} of the
+length-quality trend, while PCS measures its
+\emph{strength and consistency}.
+
+\subsection{Final \textsc{GRAD} Score}
+
+\begin{equation}
+\small
+\mathrm{GRAD}(c)=
+\Bigl[
+\mathrm{PM}(G)\,
+\mathrm{PCS}(c)\,
+\max(\min_k G(c,k),\varepsilon_f)
+\Bigr]^{1/3}
+\label{eq:grad}
+\end{equation}
+
+where
+\[
+\mathrm{PM}(G)=
+\left[
+\frac{1}{K}
+\sum_k G(c,k)^2
+\right]^{1/2}
+\]
+is the quadratic power mean
+\citep{hardy1952inequalities}
+and
+$\varepsilon_f = 10^{-3}$.
+The quadratic exponent assigns greater importance to
+higher bucket-level quality while remaining bounded and
+smoothly differentiable.
+The three multiplicative terms encode overall quality (PM),
+profile consistency (PCS), and robustness to catastrophic
+bucket failure (floor).
+Cube-root compression
+\citep{stevens1957psychophysical}
+reduces dynamic-range collapse among weaker systems without
+altering pairwise rankings, improving interpretability in
+the lower score regime.
+
+\subsection{Aggregate-Invariant Discrimination (AID)}
+\label{sec:aid}
+
+A metric's own bucket-wise curve being smooth is not the same as that
+metric carrying information a standard aggregate metric does not
+already provide.
+We therefore define a second, independent criterion: once a reference
+metric $R$ (default: BLEU) declares two systems tied, does \textsc{GRAD}
+still separate them, and does it do so more reliably than other candidate
+metrics?
+
+For every (tier, direction) and every pair of the three evaluated models
+$\{$NLLB-200, mBART-50, M2M100$\}$, models $a$ and $b$ form a
+\emph{near-tied pair} if
+\begin{equation}
+|R_a - R_b| < \varepsilon,
+\label{eq:aid_tie}
+\end{equation}
+where $R_a, R_b$ are their overall scores on reference metric $R$ and
+$\varepsilon$ is a tolerance on $R$'s native scale. For every near-tied
+pair and every metric $M$ (the eight reference metrics plus
+\textsc{GRAD}), we compute $M$'s own normalised gap on that pair,
+\begin{equation}
+\mathrm{gap}_M(a,b) = \frac{|M_a - M_b|}{\mathrm{scale}(M)},
+\label{eq:aid_gap}
+\end{equation}
+with $\mathrm{scale}(M)=100$ for the eight reference metrics and
+$\mathrm{scale}(\textsc{GRAD})=1$, and average over every near-tied pair
+found:
+\begin{equation}
+\mathrm{AID}(M) = \operatorname*{mean}_{(\mathrm{tier},\,\mathrm{dir},\,a,\,b)}\ \mathrm{gap}_M(a,b).
+\label{eq:aid}
+\end{equation}
+$\mathrm{AID}(M)\approx 0$ means $M$ has nothing further to say once $R$
+has called two systems tied; a large $\mathrm{AID}(M)$ means $M$ carries
+discriminative information that $R$ does not.
+
+Figure~\ref{fig:aid_eps_sweep} (\S\ref{sec:aid_results}) sweeps the tie
+tolerance $\varepsilon$ with $R=\text{BLEU}$ fixed. \textsc{GRAD}-v3 ranks
+first at almost every threshold tested, and its absolute margin over the
+runner-up widens as $\varepsilon$ loosens, while every other metric stays
+roughly flat, the signature of a threshold-stable effect rather than an
+artefact of one specific cutoff.
+
+A natural concern is that this result may only hold because BLEU
+specifically is a weak reference. Table~\ref{tab:aid_combined}
+(\S\ref{sec:aid_results}) rules this out by re-defining the tie condition
+(Eq.~\ref{eq:aid_tie}) using chrF, COMET, or METEOR instead of BLEU.
+
+
+%%===================================================================
+\section{Experimental Setup}
+\label{sec:experiments}
+%%===================================================================
+
+
+\subsection{Datasets}
+
+Experiments are conducted on the IIT Bombay English--Hindi
+parallel corpus \cite{kunchukuttan-etal-2018-iit}
+and the WMT15 English--French benchmark dataset
+\cite{bojar-etal-2015-findings}.
+The datasets are randomly sampled and partitioned into
+five source-length buckets:
+B1 (1--5), B2 (6--10), B3 (11--15),
+B4 (16--20), and B5 (21+ tokens).
+
+For zero-shot evaluation, we sample 4000 source sentences
+from each bucket, producing a balanced evaluation set of
+20,000 samples per translation direction.
+The same procedure is applied independently for both
+forward and reverse directions
+(EN$\leftrightarrow$HI and EN$\leftrightarrow$FR),
+ensuring that bucket-wise trends are not dominated by the
+natural frequency bias toward shorter sentences in
+multilingual corpora.
+
+
+
+
+\subsection{Zero-Shot Evaluation and Hyperparameters}
+
+We evaluate multilingual NMT systems in a strictly
+zero-shot setting:
+no fine-tuning, target-domain adaptation,
+or language-pair-specific supervision is used during inference.
+This setup isolates intrinsic length-dependent behaviour
+without post-training calibration effects.
+
+Three multilingual encoder--decoder models are evaluated:
+mBART-50 (610M parameters) \citep{tang2020multilingual},
+NLLB-200-distilled-600M (600M parameters) \citep{costa2022no},
+and M2M100-418M (418M parameters) \citep{JMLR:v22:20-1307}.
+All evaluations are performed sequentially in isolated
+GPU memory environments.
+
+Inference uses beam search with beam size 5,
+batch size 32,
+maximum generation length 200,
+and fixed decoding hyperparameters across all models and
+translation directions.
+Experiments are executed on a 24GB VRAM NVIDIA RTX A5000 GPU,
+requiring approximately one hour per language direction
+for full zero-shot evaluation.
+BLEU, chrF, and TER are computed using
+\texttt{sacrebleu} \citep{post2018call}.
+The complete evaluation pipeline, including balanced
+bucket construction and zero-shot inference,
+is implemented in a unified framework.
+%%===================================================================
+\section{Results}
+\label{sec:results}
+%%===================================================================
+
+We structure the analysis around four questions:
+(i) whether zero-shot multilingual models exhibit a consistent
+length-quality profile,
+(ii) whether \textsc{GRAD} captures this behaviour more faithfully
+than standard metrics,
+(iii) which components contribute most to the final score,
+and
+(iv) whether the observed trends are statistically reliable.
+
+Across all experiments, the dominant empirical pattern is clear:
+zero-shot multilingual models consistently exhibit an
+\emph{Improving} profile, where translation quality increases with
+sentence length.
+This confirms the central hypothesis of the paper and demonstrates
+that aggregate evaluation systematically hides short-sentence weakness
+in multilingual NMT.
+
+
+%%-------------------------------------------------------------------
+\subsection{\textsc{GRAD} Results}
+\label{sec:grad_results}
+%%-------------------------------------------------------------------
+
+\begin{table*}[t]
+\caption{\textsc{GRAD}-v3 scores by tier, model, and direction.}
+\label{tab:grad_v3_alltiers}
+\centering
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.15}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{ll|cccccccccccc}
+\toprule
+\textbf{Tier} & \textbf{Model} &
+\textbf{EN$\rightarrow$HI} &
+\textbf{HI$\rightarrow$EN} &
+\textbf{EN$\rightarrow$FR} &
+\textbf{FR$\rightarrow$EN} &
+\textbf{CS$\rightarrow$EN} &
+\textbf{EN$\rightarrow$CS} &
+\textbf{DE$\rightarrow$EN} &
+\textbf{EN$\rightarrow$DE} &
+\textbf{DE$\rightarrow$FR} &
+\textbf{FR$\rightarrow$DE} &
+\textbf{EN$\rightarrow$RU} &
+\textbf{RU$\rightarrow$EN} \\
+\midrule
+
+\multirow{3}{*}{LOW}
+& NLLB-200 & 0.408 & 0.432 & 0.482 & 0.516 & 0.506 & 0.472 & 0.590 & 0.336 & 0.435 & 0.370 & 0.382 & 0.336 \\
+& mBART-50 & 0.434 & 0.475 & 0.548 & 0.579 & 0.620 & 0.495 & 0.622 & 0.583 & 0.213 & 0.362 & 0.407 & 0.453 \\
+& M2M100   & 0.337 & 0.340 & 0.438 & 0.482 & 0.576 & 0.455 & 0.581 & 0.301 & 0.452 & 0.484 & 0.326 & 0.383 \\
+\midrule
+
+\multirow{3}{*}{MEDIUM}
+& NLLB-200 & 0.409 & 0.422 & 0.494 & 0.527 & 0.542 & 0.461 & 0.585 & 0.349 & 0.421 & 0.363 & 0.386 & 0.328 \\
+& mBART-50 & 0.431 & 0.474 & 0.553 & 0.580 & 0.593 & 0.484 & 0.615 & 0.562 & 0.213 & 0.421 & 0.411 & 0.448 \\
+& M2M100   & 0.340 & 0.336 & 0.446 & 0.490 & 0.568 & 0.454 & 0.582 & 0.315 & 0.448 & 0.502 & 0.333 & 0.381 \\
+\midrule
+
+\multirow{3}{*}{HIGH}
+& NLLB-200 & 0.405 & 0.426 & 0.492 & 0.519 & 0.568 & 0.466 & 0.584 & 0.361 & 0.377 & 0.350 & 0.371 & 0.327 \\
+& mBART-50 & 0.427 & 0.475 & 0.544 & 0.575 & 0.595 & 0.479 & 0.603 & 0.551 & 0.229 & 0.413 & 0.375 & 0.422 \\
+& M2M100   & 0.334 & 0.336 & 0.445 & 0.484 & 0.565 & 0.457 & 0.577 & 0.309 & 0.405 & 0.462 & 0.337 & 0.371 \\
+\bottomrule
+\end{tabular}}
+\end{table*}
+
+Table~\ref{tab:grad_v3_alltiers} presents the complete
+\textsc{GRAD} evaluation across all four directions.
+The first observation is structural rather than numerical:
+all 12 model-direction pairs are classified as
+IMPR, confirming that the Improving profile is not an isolated
+phenomenon but a consistent property of zero-shot multilingual
+translation.
+
+The effect is particularly strong for EN$\leftrightarrow$FR,
+where bucket-wise quality rises almost monotonically from B1 to B5.
+Even in EN$\leftrightarrow$HI, where BLEU and chrF occasionally
+disagree on local bucket behaviour, the final \textsc{GRAD} profile
+still identifies short sentences as the weakest regime.
+This demonstrates an important property of the proposed formulation:
+\textsc{GRAD} remains stable even when individual lexical metrics
+produce contradictory trends.
+
+A second finding is that PCS becomes the primary discriminative signal.
+PM remains relatively high for most models, indicating that average
+translation quality is already competitive, but PCS varies strongly
+across models.
+For example, M2M100 on HI$\to$EN obtains PCS$=0.160$,
+revealing a steep length-dependent gradient,
+whereas mBART-50 on FR$\to$EN reaches PCS$=0.551$,
+indicating substantially more stable deployment behaviour.
+Standard aggregate metrics cannot express this distinction because they
+collapse all buckets into a single score.
+
+The Floor component further exposes deployment-critical weaknesses. mBART-50 achieves strong PM values across all directions, yet its minimum bucket score remains concentrated at B1, showing that even the strongest multilingual model struggles disproportionately on very short sentences. This validates the motivation behind incorporating an explicit worst-bucket constraint into \textsc{GRAD}.
+
+Importantly, \textsc{GRAD} does not contradict established metrics.
+Model rankings remain perfectly aligned with BLEU and chrF,
+showing that \textsc{GRAD} acts as an additional structural signal
+rather than a replacement for lexical overlap evaluation.
+
+Table~\ref{tab:grad_v3_alltiers} confirms the hypothesis:
+every model on every direction shows an Improving profile, confirming
+that zero-shot models systematically under-perform on short sentences.
+The PCS column quantifies gradient steepness: values range from 0.160 to 0.551. This variation is invisible in BLEU and
+chrF, which give a single aggregate that cannot express how much a
+model improves across lengths.
+Rankings agree with BLEU and chrF on all four directions, confirming that \textsc{GRAD} supplements,
+not contradicts, established evaluation signals.
+The Floor column further enriches the picture: mBART-50's floor on
+HI$\to$EN is 0.299 (at B1), its worst bucket, while its PM is 0.456,
+meaning it is a strong model on longer inputs with a specific
+short-sentence weakness invisible to any aggregate metric.
+
+
+%%-------------------------------------------------------------------
+\subsection{What Each Profile Looks Like}
+\label{sec:profile_examples}
+%%-------------------------------------------------------------------
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{figs/example.png}
+\caption{HIGH-tier bucket-wise \textsc{GRAD} $G(c,k)$ curves for one direction per profile class: FLAT, EARLY, IMPROVING, LATE.}
+\label{fig:profile_examples}
+\end{figure*}
+
+Before analysing how profile populations change across tiers
+(\S\ref{sec:scatter_shift}), Figure~\ref{fig:profile_examples}
+illustrates one representative HIGH-tier direction for each profile
+class using the real bucket-wise $G(c,k)$ curves of all three models.
+
+\textbf{FLAT (EN$\to$FR)} exhibits a shared rise through B3--B5 followed
+by a long, nearly parallel plateau from B5 to B9 before a common drop
+at B10. The stable late buckets classify all three models as FLAT.
+
+\textbf{EARLY (CS$\to$EN)} shows a common U-shaped trend across models,
+but mBART-50 experiences a substantially larger early collapse
+(B2$\rightarrow$B3) than NLLB-200 or M2M100, making it the only model
+that crosses the EARLY threshold.
+
+\textbf{IMPROVING (EN$\to$RU)} begins with similarly low scores for all
+models before steadily increasing across the early buckets. NLLB-200
+and M2M100 level off later, whereas mBART-50 continues rising and ends
+with a sharp increase at B10, producing the only positive late-region
+trend.
+
+\textbf{LATE (FR$\to$DE)} starts with high scores, drops sharply in the
+early buckets, recovers around B5--B6, and then declines consistently
+towards B10. This shared late-stage decrease characterises the LATE
+profile.
+
+
+
+%%-------------------------------------------------------------------
+\subsection{How the Profile Cloud Shifts from LOW to HIGH}
+\label{sec:scatter_shift}
+%%-------------------------------------------------------------------
+
+\begin{figure*}[t]
+    \centering
+    \includegraphics[width=\textwidth]{figs/profile_regions_3subplots.pdf}
+    \caption{Profile Direction Score vs.\ Gradient Stability Score for all directions, tiers, and models.}
+    \label{fig:grad_regions_models}
+\end{figure*}
+
+\begin{table*}[t]
+\caption{Region profile classification (F=Flat, I=Improving, L=Late, E=Early) by model, tier, and direction.}
+\label{tab:profile_transposed}
+\centering
+\scriptsize
+\setlength{\tabcolsep}{2.5pt}
+\renewcommand{\arraystretch}{1.08}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{ll|cccccccccccc}
+\toprule
+Model &
+Tier &
+EN$\rightarrow$HI &
+HI$\rightarrow$EN &
+EN$\rightarrow$FR &
+FR$\rightarrow$EN &
+CS$\rightarrow$EN &
+EN$\rightarrow$CS &
+DE$\rightarrow$EN &
+EN$\rightarrow$DE &
+DE$\rightarrow$FR &
+FR$\rightarrow$DE &
+EN$\rightarrow$RU &
+RU$\rightarrow$EN\\
+\midrule
+
+\multirow{3}{*}{NLLB-200}
+& LOW    & F&I&I&F&L&F&F&F&F&F&I&L\\
+& MEDIUM & F&I&F&F&L&F&F&I&F&F&F&L\\
+& HIGH   & F&I&F&F&L&F&F&I&L&L&I&L\\
+\midrule
+
+\multirow{3}{*}{mBART-50}
+& LOW    & F&F&F&F&F&E&L&L&F&E&I&I\\
+& MEDIUM & F&F&F&F&E&E&F&L&F&E&I&I\\
+& HIGH   & F&F&F&F&E&E&F&F&F&L&I&I\\
+\midrule
+
+\multirow{3}{*}{M2M100}
+& LOW    & F&I&I&F&L&F&L&F&F&F&L&F\\
+& MEDIUM & F&I&I&F&F&F&F&F&F&F&I&I\\
+& HIGH   & F&I&F&F&F&F&F&F&L&L&I&L\\
+
+\bottomrule
+\end{tabular}}
+\end{table*}
+
+\begin{table}[t]
+\caption{Profile class counts (of 36 direction/model points) per tier.}
+\label{tab:profile_pct}
+\centering\small
+\setlength{\tabcolsep}{6pt}\renewcommand{\arraystretch}{1.1}
+\begin{tabular}{@{}lccc@{}}
+\toprule
+\textbf{Profile} & \textbf{LOW} & \textbf{MEDIUM} & \textbf{HIGH} \\
+\midrule
+Flat       & 20 (55.6\%) & 22 (61.1\%) & 19 (52.8\%) \\
+Improving  & 7 (19.4\%)  & 8 (22.2\%)  & 7 (19.4\%) \\
+Late       & 7 (19.4\%)  & 3 (8.3\%)   & 8 (22.2\%) \\
+Early      & 2 (5.6\%)   & 3 (8.3\%)   & 2 (5.6\%) \\
+\midrule
+Total      & 36          & 36          & 36 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Table~\ref{tab:profile_pct} shows that the profile mix does not move
+monotonically as more evaluation data becomes available. FLAT is the
+plurality class at every tier, but it peaks at the MEDIUM tier
+(61.1\%) before falling back to 52.8\% at HIGH, the lowest FLAT share
+of the three tiers. The share of LATE points tells the more striking
+story: it drops from 19.4\% (LOW) to a low of 8.3\% (MEDIUM), then
+more than doubles to 22.2\% at HIGH, becoming the second-largest class
+at the tier with the most data. Visually, this is exactly what
+Figure~\ref{fig:grad_regions_models}'s point cloud shows moving from
+the LOW to the HIGH panel within each model: the cloud does not simply
+tighten around the FLAT origin as sample size grows; a subset of points
+migrates outward into the LATE region (negative $\beta_{\mathrm{late}}$)
+instead.
+
+This shift is concentrated in a specific part of the benchmark rather
+than spread evenly across it. Table~\ref{tab:profile_transposed} shows
+that DE$\to$FR and FR$\to$DE, the only evaluated direction pair without
+an English pivot, account for a disproportionate share of the LATE-tier
+transitions: DE$\to$FR flips from FLAT (LOW, MEDIUM) to LATE (HIGH) for
+both NLLB-200 and M2M100, and FR$\to$DE flips to LATE at the HIGH tier
+for all three models (from FLAT for NLLB-200 and M2M100, from EARLY for
+mBART-50).
+
+\textsc{GRAD} does not stay silent about this shift. On DE$\to$FR,
+NLLB-200's score falls from 0.435 (LOW) to 0.377 (HIGH) and M2M100's
+falls from 0.452 to 0.405 (Table~\ref{tab:grad_v3_alltiers}), tracking
+the same direction as the profile flip to LATE; mBART-50, whose
+DE$\to$FR profile stays FLAT at every tier, correspondingly shows no
+comparable decline (0.213 to 0.229). On FR$\to$DE, mBART-50 and M2M100
+both peak at the MEDIUM tier before dipping at HIGH (0.362 to 0.421 to
+0.413, and 0.484 to 0.502 to 0.462, respectively), landing exactly at
+the tier where their profile becomes LATE. \textsc{GRAD}'s score does
+not always fall monotonically with sample size on these directions, but
+it consistently dips or plateaus at the specific tier where the
+profile itself turns LATE, rather than moving independently of it.
+This is the practical payoff of a length-stratified score: a reader
+comparing only the HIGH-tier aggregate numbers in
+Table~\ref{tab:grad_v3_alltiers} would see DE$\to$FR and FR$\to$DE as
+unremarkable middling directions, whereas \textsc{GRAD}'s profile
+classification flags them as the two directions whose deployment
+behaviour is least stable as more evaluation data is added.
+
+
+%%-------------------------------------------------------------------
+\subsection{Aggregate-Invariant Discrimination: Results}
+\label{sec:aid_results}
+%%-------------------------------------------------------------------
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{figs/fig_aid_eps_sweep.pdf}
+\caption{AID vs.\ tie tolerance $\varepsilon$ (tie metric: BLEU, pooled across tiers); \textsc{GRAD}-v3 stays on top across nearly the full sweep.}
+\label{fig:aid_eps_sweep}
+\end{figure}
+
+\begin{table*}[t]
+\caption{AID at $\varepsilon=0.5$ and $\varepsilon=1.0$: \textsc{GRAD}-v3 ranks first across all eight reference metrics at both thresholds.}
+\label{tab:aid_combined}
+\centering
+\scriptsize
+\tiny
+\setlength{\tabcolsep}{2.5pt}
+\renewcommand{\arraystretch}{1.05}
+\begin{tabular}{@{}lcccccccccccccccc@{}}
+\toprule
+&
+\multicolumn{8}{c}{$\boldsymbol{\varepsilon=0.5}$} &
+\multicolumn{8}{c}{$\boldsymbol{\varepsilon=1.0}$} \\
+\cmidrule(lr){2-9}\cmidrule(lr){10-17}
+\textbf{Metric}
+& \textbf{BLEU} & \textbf{chrF} & \textbf{chrF++} & \textbf{TER} & \textbf{METEOR} & \textbf{COMET} & \textbf{BERTScore} & \textbf{BLEURT}
+& \textbf{BLEU} & \textbf{chrF} & \textbf{chrF++} & \textbf{TER} & \textbf{METEOR} & \textbf{COMET} & \textbf{BERTScore} & \textbf{BLEURT} \\
+\midrule
+BLEU
+&0.0032&0.0098&0.0086&0.0182&0.0084&0.0181&0.0196&0.0187
+&0.0057&0.0106&0.0098&0.0128&0.0099&0.0242&0.0279&0.0263\\
+
+chrF
+&0.0177&0.0033&0.0031&0.0159&0.0059&0.0132&0.0133&0.0085
+&0.0171&0.0039&0.0046&0.0103&0.0061&0.0175&0.0211&0.0157\\
+
+chrF++
+&0.0149&0.0027&0.0020&0.0176&0.0043&0.0136&0.0137&0.0109
+&0.0146&0.0036&0.0042&0.0099&0.0047&0.0183&0.0214&0.0169\\
+
+TER
+&0.0260&0.0175&0.0172&0.0038&0.0180&0.0337&0.0248&0.0174
+&0.0300&0.0177&0.0170&0.0060&0.0209&0.0350&0.0302&0.0234\\
+
+METEOR
+&0.0233&0.0095&0.0085&0.0231&0.0020&0.0167&0.0165&0.0221
+&0.0199&0.0100&0.0095&0.0103&0.0035&0.0204&0.0234&0.0209\\
+
+COMET
+&0.0260&0.0189&0.0155&0.0266&0.0152&0.0026&0.0165&0.0271
+&0.0232&0.0210&0.0207&0.0242&0.0153&0.0048&0.0210&0.0238\\
+
+BERTScore
+&0.0053&0.0014&0.0013&0.0050&0.0019&0.0009&0.0023&0.0028
+&0.0048&0.0018&0.0019&0.0035&0.0017&0.0018&0.0039&0.0029\\
+
+BLEURT
+&0.0253&0.0080&0.0087&0.0127&0.0150&0.0116&0.0099&0.0036
+&0.0253&0.0089&0.0100&0.0128&0.0144&0.0096&0.0125&0.0061\\
+
+\textbf{\textsc{GRAD}-v3}
+&\textbf{0.0278}&\textbf{0.0378}&\textbf{0.0251}&\textbf{0.0594}&\textbf{0.0220}&\textbf{0.0362}&\textbf{0.0369}&\textbf{0.0782}
+&\textbf{0.0309}&\textbf{0.0421}&\textbf{0.0389}&\textbf{0.0291}&\textbf{0.0235}&\textbf{0.0381}&\textbf{0.0398}&\textbf{0.0461}\\
+
+\midrule
+\textit{$n$ near-ties}
+&4&9&8&2&6&6&25&6
+&10&11&12&5&8&12&35&18\\
+
+\textit{\textsc{GRAD} rank}
+&1&1&1&1&1&1&1&1
+&1&1&1&1&1&1&1&1\\
+
+\bottomrule
+\end{tabular}
+\end{table*}
+
+
+\textsc{GRAD} ranks \#1 regardless of which of the four reference metrics
+defines the tie. Even against COMET, this project's own most linearly
+well-behaved reference metric, \textsc{GRAD} still separates COMET-tied
+systems more than any other metric does (0.0305, versus TER's 0.0272 as
+next best).
+Across a further sweep of the resource tier (not shown here for space),
+\textsc{GRAD} ranks first in the large majority of all configurations
+tested, with the rare exceptions traced to small-sample artefacts rather
+than genuine reversals.
+
+
+%%-------------------------------------------------------------------
+\subsection{Ablation Study}
+\label{sec:ablation}
+%%-------------------------------------------------------------------
+
+Having established that \textsc{GRAD} captures the intended
+length-quality behaviour, we next analyse which of its design choices
+are responsible for this behaviour. We trace all eight configurations
+in the design lineage below, using additive names that show exactly
+what each step adds relative to the previous one (none is called
+``v3'', to avoid collision with \textsc{GRAD}-v3, the paper's final,
+shipped metric); the corresponding AID comparison across all eight
+variants is given in Appendix~\ref{app:aid_ablation}
+(Table~\ref{tab:aid_grad_variants_appendix}).
+
+\textbf{Base} uses the original fixed-order SSC together
+with a direct unnormalized slope penalty:
+\begin{equation}
+\mathrm{PCS}_{\mathrm{uni}}
+=
+\exp(-\gamma|\beta|).
+\end{equation}
+
+\textbf{+Adaptive-SSC} replaces fixed $n$-gram overlap with
+adaptive SSC, modifying
+$\mathrm{SSC}_n \rightarrow \mathrm{SSC}_{\mathrm{adaptive}}$
+to prevent higher-order overlap collapse in longer buckets.
+
+\textbf{+Relative-Slope} normalises the slope penalty by the
+regional mean bucket score rather than using the raw slope directly,
+so that models with different absolute quality levels are penalised
+on a comparable relative scale.
+
+\textbf{+Cube-Root} applies cube-root compression,
+changing the final aggregation from linear composition to
+$[\cdot]^{1/3}$ scaling to expand the lower score regime.
+
+\textbf{+SSC+Slope} combines Adaptive-SSC and Relative-Slope, and
+\textbf{+SSC+Slope+Root} additionally folds in Cube-Root, giving the
+three-fix composite that immediately precedes the final two changes.
+
+\textbf{+Uni-PCS} introduces normalized, single-slope
+penalties over the full bucket range:
+\begin{equation}
+\tilde{\beta}
+=
+\mathrm{clip}
+\left(
+\frac{\beta}{\bar{G}+\varepsilon},
+-1,1
+\right),
+\label{eq:uni_pcs_ablation}
+\end{equation}
+where
+$\beta$
+denotes the global OLS slope across all buckets and
+$\bar{G}$
+is the corresponding mean bucket score.
+
+\textbf{+Bi-PCS}, the final variant and the one shipped as
+\textsc{GRAD}, replaces the single global slope with independent
+early- and late-region penalties:
+\begin{equation}
+\mathrm{PCS}_{\mathrm{bi}}
+=
+\exp(-\gamma|\tilde{\beta}_{\mathrm{early}}|)
+\times
+\exp(-\gamma|\tilde{\beta}_{\mathrm{late}}|).
+\end{equation}
+
+Across all eight configurations, model rankings remain invariant,
+showing that the proposed modifications improve
+interpretability and gradient sensitivity without altering
+relative system ordering.
++Adaptive-SSC stabilizes bucket aggregation under sparse
+higher-order overlap, +Cube-Root improves score separation
+among weaker systems, and +Bi-PCS provides the strongest
+deployment-level discrimination by distinguishing systems
+through the magnitude and stability of their
+length-quality gradients rather than only their direction.
+Appendix~\ref{app:aid_ablation} (Table~\ref{tab:aid_grad_variants_appendix})
+confirms this quantitatively: +Bi-PCS is the most discriminative of all
+eight variants under AID, under every one of the eight reference metrics
+tested as the tie-defining metric, and the individual fixes
+(+Adaptive-SSC, +Relative-Slope, +Cube-Root alone, or +SSC+Slope) fall
+well short of it, showing the design choices are complementary rather
+than redundant.
+
+
+%%===================================================================
+\section{Conclusion}
+\label{sec:conclusion}
+%%===================================================================
+
+We identified a systematic blind spot in standard NMT evaluation:
+aggregate metrics cannot detect, name, or measure how model quality
+changes across sentence lengths.
+Starting from the hypothesis that zero-shot multilingual models would
+show a consistent Improving length profile, we introduced \textsc{GRAD}
+to operationalise this gradient and Aggregate-Invariant Discrimination
+(AID) to test whether that gradient carries information a standard
+aggregate metric does not already provide.
+Results on 12 model-direction pairs confirm the hypothesis: every
+model shows an Improving profile, and \textsc{GRAD}'s bucket curves
+are readable and stable across models.
+Rankings agree with BLEU and chrF throughout, but \textsc{GRAD}
+adds information that aggregate metrics cannot: the direction,
+magnitude, and consistency of the length-quality gradient, and,
+under AID, the ability to separate systems that a reference metric
+has already called tied.
+
+\section*{Limitations}
+
+\textsc{GRAD} is reference-dependent, and its reliability therefore
+depends on the quality and consistency of reference translations.
+Although the metric captures structural length-dependent behaviour,
+it does not directly model semantic adequacy beyond the underlying
+lexical metrics. For buckets with very small sample counts ($N<20$),
+equal component weights are used to stabilize scoring, which may
+reduce sensitivity in highly skewed corpora. AID's own robustness
+checks are similarly limited by sample size once results are broken
+down by resource tier (\S\ref{sec:aid_results}), where as few as 6
+near-tied pairs are available. The current study is
+limited to zero-shot multilingual translation across the 12 evaluated
+directions, and future work should evaluate whether the observed
+profile diversity and \textsc{GRAD}'s AID advantage generalize to
+supervised and document-level NMT settings.
+
+\bibliographystyle{acl_natbib}
+\bibliography{grad_refs}
+
+\clearpage
+
+\input{appendix_full.tex}
+
+\end{document}

@@ -1,0 +1,72 @@
+{
+  "B1": {
+    "bleu": 0.07,
+    "chrfpp": 5.63,
+    "ter": 138.58,
+    "n": 2000,
+    "role": "test/OOD"
+  },
+  "B2": {
+    "bleu": 0.08,
+    "chrfpp": 12.46,
+    "ter": 110.4,
+    "n": 2000,
+    "role": "test/OOD"
+  },
+  "B3": {
+    "bleu": 0.27,
+    "chrfpp": 15.19,
+    "ter": 107.17,
+    "n": 2000,
+    "role": "test/OOD"
+  },
+  "B4": {
+    "bleu": 0.11,
+    "chrfpp": 16.43,
+    "ter": 105.29,
+    "n": 2000,
+    "role": "test/OOD"
+  },
+  "B5": {
+    "bleu": 0.42,
+    "chrfpp": 17.35,
+    "ter": 104.53,
+    "n": 2000,
+    "role": "test/OOD"
+  },
+  "B6": {
+    "bleu": 0.27,
+    "chrfpp": 18.14,
+    "ter": 104.4,
+    "n": 2000,
+    "role": "test/OOD"
+  },
+  "B7": {
+    "bleu": 26.64,
+    "chrfpp": 50.41,
+    "ter": 62.72,
+    "n": 2000,
+    "role": "test/OOD"
+  },
+  "B8": {
+    "bleu": 27.21,
+    "chrfpp": 50.65,
+    "ter": 62.83,
+    "n": 2000,
+    "role": "test/OOD"
+  },
+  "B9": {
+    "bleu": 27.05,
+    "chrfpp": 50.26,
+    "ter": 64.5,
+    "n": 2000,
+    "role": "test/OOD"
+  },
+  "B10": {
+    "bleu": 27.3,
+    "chrfpp": 51.1,
+    "ter": 66.17,
+    "n": 2000,
+    "role": "test/OOD"
+  }
+}

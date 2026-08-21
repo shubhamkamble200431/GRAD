@@ -1,0 +1,1001 @@
+id	bucket	role	src	ref	hyp	src_len
+0	B1	test/OOD	Ривердейл +22°C	Bānsbāria +29°C	Riverdale is +22°C.	2
+1	B1	test/OOD	Карлсбад +29°C	Carandayti +14°C	Carlsbad +29°C	2
+2	B1	test/OOD	Янг +18°C	Concarapu +5°C	Young is +18°C.	2
+3	B1	test/OOD	Калайи-Нау +24°C	Jongīyeh +35°C Kashan +29°C	Kalai-Nao +24°C	2
+4	B1	test/OOD	Ферейдуншехр +16°C	Güroymak +16°C	It's more like 16°C.	2
+5	B1	test/OOD	Солнце: Восход Солнца 05:38, Заход Солнца 20:59.	The Sun: Sunrise 05:38, Sunset 20:59.	Sunrise at 5:38, sunset at 20:59.	7
+6	B1	test/OOD	Казерун +29°C	+39 ... +42 °C	Caesarean section +29°C	2
+7	B1	test/OOD	Бехбехан +35°C	Beytüşşebap +11°C	Behexan +35°C	2
+8	B1	test/OOD	Солнце: Восход Солнца 05:35, Заход Солнца 21:01.	The Sun: Sunrise 05:35, Sunset 21:01.	Sunrise at 5:35, sunset at 21:01.	7
+9	B1	test/OOD	Чешме +31°C	Zanjān +19°C	The hat is +31°C.	2
+10	B1	test/OOD	Проект был создан и поддерживается компанией FDSTAR, © 2009-2016	The project was created and is maintained by FDSTAR company, 2009-2016 Weather Forecast in Little Cottonwood Creek Valley City	The project was created and maintained by FDSTAR, © 2009-2016	9
+11	B1	test/OOD	Ветер: слабый , восточный, скорость 3-5 м/сек	Wind: light breeze , southern, speed 7-11 km/h	Wind: weak, eastern, speed 3-5 m/s	7
+12	B1	test/OOD	Пейсон +20°C	San Pedro de Atacama +6°C	Payson is +20°C.	2
+13	B1	test/OOD	Сокорро +25°C	Tupiza +1°C	Socorro +25°C	2
+14	B1	test/OOD	+38 ... +42 °C	+29 ... +31 °C	+38 ... +42 °C	4
+15	B1	test/OOD	Отфилд +12°C	Gladstone +11°C	The field is +12°C.	2
+16	B1	test/OOD	Рамади +36°C	Ger-e Kūchak +34°C	Ramadi is +36°C	2
+17	B1	test/OOD	Финтас +36°C	Başkale +10°C	Fintas is +36°C.	2
+18	B1	test/OOD	Солнце: Восход Солнца 05:40, Заход Солнца 19:48.	The Sun: Sunrise 06:08, Sunset 20:58.	Sunrise is 05:40, sunset is 19:48.	7
+19	B1	test/OOD	Ла Куинта +26°C	Lehi +22°C	La Quinta is +26°C	3
+20	B1	test/OOD	Аль-Фаяхил +37°C	Mutki +15°C	Al-Fayahil +37°C	2
+21	B1	test/OOD	Глоуб +23°C	Tarata +10°C	The globe is +23°C.	2
+22	B1	test/OOD	+34 ... +35 °C	+7 ... +11 °C	+34 ... +35 °C	4
+23	B1	test/OOD	+38 ... +43 °C	+36 ... +42 °C	+38 ... +43 °C	4
+24	B1	test/OOD	Ветер: слабый , северо-западный, скорость 3-4 м/сек	Wind: gentle breeze , western, speed 14-22 km/h	Wind: weak, northwest, speed 3-4 m/s	7
+25	B1	test/OOD	Солнце: Восход Солнца 05:41, Заход Солнца 19:47.	The Sun: Sunrise 06:09, Sunset 20:57.	Sunrise at 5:41, sunset at 19:47.	7
+26	B1	test/OOD	Лас-Вегас +15°C	Las Carreras +10°C	Las Vegas is +15°C.	2
+27	B1	test/OOD	Нортлейк +21°C	Ghatal +29°C	Northlake is +21°C.	2
+28	B1	test/OOD	Пейдж +25°C	Estancillas +11°C	Page is +25°C.	2
+29	B1	test/OOD	+31 ... +39 °C	+23 ... +29 °C	+31 ... +39 °C	4
+30	B1	test/OOD	+28 ... +34 °C	+11 ... +17 °C	+28 ... +34 °C	4
+31	B1	test/OOD	Дельта +29°C	South Jordan +22°C	Delta is +29°C	2
+32	B1	test/OOD	Мижар Аль-Кабир +37°C	Al-Shamiyah +42°C	Mejhar Al-Kabir is at +37°C.	3
+33	B1	test/OOD	Солнце: Восход Солнца 06:27, Заход Солнца 20:35.	The Sun: Sunrise 04:52, Sunset 19:00.	Sunrise is 6:27, sunset is 20:35.	7
+34	B1	test/OOD	Фарсан +20°C	Şirvan +20°C	Farshan +20°C	2
+35	B1	test/OOD	Санта-Фе +19°C	Pilaya +9°C	Santa Fe +19°C	2
+36	B1	test/OOD	Солнце: Восход Солнца 05:26, Заход Солнца 20:25.	The Sun: Sunrise 04:57, Sunset 18:26.	Sunrise is 5:26, sunset is 20:25.	7
+37	B1	test/OOD	Северный Бенд +11°C	Sutherlin +11°C	North Bend +11°C	3
+38	B1	test/OOD	Сейнт Джон +21°C	Haripur +29°C	St. John's is +21°C	3
+39	B1	test/OOD	Зуни +18°C	Potolo +5°C	Sunny +18°C	2
+40	B1	test/OOD	+32 ... +33 °C	+15 ... +18 °C	+32 ... +33 °C	4
+41	B1	test/OOD	Катедрал +24°C	Eagle Mountain +22°C	The Cathedral +24°C	2
+42	B1	test/OOD	Балад +34°C	Hillah +42°C	The ballad is +34°C.	2
+43	B1	test/OOD	Зинда Ян +27°C	Tafresh +20°C	Zinda Yan +27°C	3
+44	B1	test/OOD	Нью Ленокс +21°C	Murshidabad +28°C	New Lenox +21°C	3
+45	B1	test/OOD	Мехриз +32°C	Nusaybin +27°C	The temperature is +32°C.	2
+46	B1	test/OOD	Чапарел +27°C	Sotomayor +10°C	The chaparel is +27°C.	2
+47	B1	test/OOD	Апачи +18°C	Tarabuco +8°C	The Apache is +18°C.	2
+48	B1	test/OOD	Каньон +27°C	Arani +7°C	The canyon is +27°C.	2
+49	B1	test/OOD	+21 ... +32 °C	-2 ... +8 °C	+21 ... +32 °C	4
+50	B1	test/OOD	Солнце: Восход Солнца 06:54, Заход Солнца 17:55.	The Sun: Sunrise 06:15, Sunset 19:36.	The sun: sunrise at 06:54, sunset at 17:55.	7
+51	B1	test/OOD	Ветер: лёгкий , западный, скорость 2-4 м/сек	Wind: gentle breeze , western, speed 14-22 km/h	Wind: light , western, speed 2-4 m/s	7
+52	B1	test/OOD	Солнце: Восход Солнца 06:06, Заход Солнца 20:20.	The Sun: Sunrise 07:04, Sunset 18:02.	Sunrise is 06:06, sunset is 20:20.	7
+53	B1	test/OOD	+39 ... +43 °C	+29 ... +30 °C	+39 ... +43 °C	4
+54	B1	test/OOD	Солнце: Восход Солнца 06:13, Заход Солнца 20:06.	The Sun: Sunrise 04:57, Sunset 19:31.	Sunrise is 06:13, sunset is 20:06.	7
+55	B1	test/OOD	+34 ... +37 °C	+8 ... +12 °C	+34 ... +37 °C	4
+56	B1	test/OOD	Западный Сан Сити +31°C	Pocatello +19°C Chubbuck +20°C	West of San City +31°C	4
+57	B1	test/OOD	Имени Ленина +31°C	Asadabad +19°C	Lenin's name is +31°C	3
+58	B1	test/OOD	Аламогордо +25°C	Huayllas +7°C	The Alamogordo +25°C	2
+59	B1	test/OOD	Блу Айленд +22°C	Chandannagar +29°C	Blue Island +22°C	3
+60	B1	test/OOD	Чахар Бурдж +27°C	Fereydūnshahr +15°C	Chahar Burj +27°C	3
+61	B1	test/OOD	Гудингс Грове +21°C	Bāli +30°C	Gooding's Grove +21°C	3
+62	B1	test/OOD	Ак Каех +27°C	Şāleḩābād +27°C	Ah Kaeh +27°C	3
+63	B1	test/OOD	Луна +13°C	Maragua +5°C	The moon is +13°C.	2
+64	B1	test/OOD	Киртленд +21°C	Entre Ríos +9°C	Kirtland +21°C	2
+65	B1	test/OOD	Броли +28°C	Bluffdale +21°C	The number is +28°C.	2
+66	B1	test/OOD	Вэлли Сентер +15°C	Price +21°C Vernal +20°C	Valley Center +15°C	3
+67	B1	test/OOD	+28 ... +35 °C	+23 ... +31 °C	+28 ... +35 °C	4
+68	B1	test/OOD	Темекула +14°C	Lander +14°C	Temperature is +14°C	2
+69	B1	test/OOD	Ясудж +21°C	Çalışkan +26°C	Yasuj is +21°C	2
+70	B1	test/OOD	Гушгы +27°C	Golpāyegān +21°C	Goosebumps +27°C	2
+71	B1	test/OOD	Амара +38°C	Masjed-E-Soleyman +42°C	Amara is +38°C	2
+72	B1	test/OOD	Абаде +26°C	Tililan +26°C	Abade +26°C	2
+73	B1	test/OOD	+27 ... +36 °C	+21 ... +27 °C	+27 ... +36 °C	4
+74	B1	test/OOD	Эль-Кут +38°C	Dehlorān +42°C	El-Kut is +38°C	2
+75	B1	test/OOD	Портер +21°C	Mahiari +29°C	The port is +21°C.	2
+76	B1	test/OOD	+33 ... +35 °C	+36 ... +39 °C	+33 ... +35 °C	4
+77	B1	test/OOD	Спанауэй +10°C	Spanaway +10°C	Spanish High +10°C	2
+78	B1	test/OOD	Яловач +31°C	Āzādshahr +18°C	Catcher +31°C	2
+79	B1	test/OOD	Авондейл +31°C	Evanston +15°C Hyrum +19°C	Avondale is +31°C.	2
+80	B1	test/OOD	Бирдженд +24°C	Garchīā +22°C	It's a little more than 24°C.	2
+81	B1	test/OOD	Руидозо +16°C	Colquechaca +3°C	Ruidozo is +16°C	2
+82	B1	test/OOD	+39 ... +45 °C	+38 ... +43 °C	+39 ... +45 °C	4
+83	B1	test/OOD	Дехлоран +34°C	Nasiriyah +42°C	Dechlorinated +34°C	2
+84	B1	test/OOD	Солнце: Восход Солнца 06:54, Заход Солнца 17:54.	The Sun: Sunrise 06:14, Sunset 19:37.	The sun: sunrise at 06:54, sunset at 17:54.	7
+85	B1	test/OOD	Милуоки +13°C	Rockcreek +11°C	Milwaukee +13°C	2
+86	B1	test/OOD	Риверсайд +21°C	Kolkata +30°C	Riverside +21°C	2
+87	B1	test/OOD	+34 ... +36 °C	+7 ... +11 °C	+34 ... +36 °C	4
+88	B1	test/OOD	Солнце: Восход Солнца 05:39, Заход Солнца 20:59.	The Sun: Sunrise 05:39, Sunset 20:59.	Sunrise at 5:39, sunset at 20:59.	7
+89	B1	test/OOD	Кэрри +11°C	Florence +11°C	Carrie +11°C	2
+90	B1	test/OOD	Ахваз +39°C	Karbalaa +39°C	Ahvaz is +39°C.	2
+91	B1	test/OOD	Лемонт +21°C	Satkhira +29°C	Lemon +21°C	2
+92	B1	test/OOD	+20 ... +29 °C	+32 ... +42 °C	+20 ... +29 °C	4
+93	B1	test/OOD	Шадеган +38°C	Kurtalan +22°C	Shadegan +38°C	2
+94	B1	test/OOD	Аль-Фухуд +38°C	Al Musayyib +41°C	Al-Fuhud +38°C	2
+95	B1	test/OOD	Делта +16°C	Lampaso +11°C	The delta is +16°C.	2
+96	B1	test/OOD	Мерриета +15°C	Delta +20°C	Merrierite +15°C	2
+97	B1	test/OOD	Хомвуд +21°C	Haringhāta +28°C	Homewood +21°C	2
+98	B1	test/OOD	Ветер: умеренный , восточный, скорость 6-7 м/сек	Wind: moderate breeze , southwest, speed 14-25 km/h	Wind: moderate, eastern, speed 6-7 m/s	7
+99	B1	test/OOD	+21 ... +26 °C	+7 ... +10 °C	+21 ... +26 °C	4
+100	B1	test/OOD	+29 ... +39 °C	+22 ... +28 °C	+29 ... +39 °C	4
+101	B1	test/OOD	Карах Баг +25°C	Ilam +25°C	Karach Bag +25°C	3
+102	B1	test/OOD	Ветер: свежий , восточный, скорость 10-11 м/сек	Wind: gentle breeze , southwest, speed 14-22 km/h	Wind: fresh, eastern, speed of 10-11 m/s	7
+103	B1	test/OOD	Ветер: слабый , западный, скорость 4-5 м/сек	Wind: fresh breeze , western, speed 29-43 km/h	Wind: weak, western, speed 4-5 m/s	7
+104	B1	test/OOD	Азна +23°C	Hawally +39°C	Azn +23°C	2
+105	B1	test/OOD	Тикрит +36°C	Al Farwānīyah +42°C	The tickrit is +36°C.	2
+106	B1	test/OOD	Сейнт Хеленс +12°C	Camas +12°C	St. Helens +12°C	3
+107	B1	test/OOD	+25 ... +31 °C	+16 ... +18 °C	+25 ... +31 °C	4
+108	B1	test/OOD	+21 ... +26 °C	+6 ... +8 °C	+21 ... +26 °C	4
+109	B1	test/OOD	Басра +38°C	Bar Āftāb +31°C	Basra is +38°C	2
+110	B1	test/OOD	Аль Касим +37°C	Shādegān +45°C	Al Qasim +37°C	3
+111	B1	test/OOD	Вальпараисо +21°C	Ishurdi +28°C	Valparaiso +21°C	2
+112	B1	test/OOD	Агуа-Приета +23°C	Sapirangui +13°C	Agua-Prieta +23°C	2
+113	B1	test/OOD	Аннау +30°C	Aligoodarz +19°C	Annau +30°C	2
+114	B1	test/OOD	Название населённого пункта: Кашмар	The name of the city or village: Aleshtar	Name of the settlement: Kashmar	4
+115	B1	test/OOD	Фоллбрук +15°C	Craig +15°C	It 's only 15°C .	2
+116	B1	test/OOD	Неиафу +25°C	Khambhāliya +29°C	Neiafu +25°C	2
+117	B1	test/OOD	Индио +29°C	Cedar Hills +19°C	Indian +29°C	2
+118	B1	test/OOD	Флоренс +12°C	Washougal +12°C	Florence +12°C	2
+119	B1	test/OOD	+33 ... +35 °C	+16 ... +20 °C	+33 ... +35 °C	4
+120	B1	test/OOD	Порталс +27°C	Tarabuco +8°C	The portals are +27°C.	2
+121	B1	test/OOD	Шоу Лоу +16°C	Mojotoro +8°C	Show Low +16°C	3
+122	B1	test/OOD	Ветер: умеренный , юго-восточный, скорость 5-7 м/сек	Wind: gentle breeze , northern, speed 11-18 km/h	Wind: moderate , southeast, speed 5-7 m/s	7
+123	B1	test/OOD	Мубарак аль-Кабир +36°C	Amude +27°C	Mubarak al-Kabir +36°C	3
+124	B1	test/OOD	Шуштар +38°C	Aligoodarz +28°C	Shushar +38°C	2
+125	B1	test/OOD	Кондулан +31°C	Sinjār +27°C	The Condulans +31°C	2
+126	B1	test/OOD	Шипрок +24°C	Huata +8°C	It is +24°C.	2
+127	B1	test/OOD	Фелида +12°C	Hazel Dell +12°C	Felidae +12°C	2
+128	B1	test/OOD	Гэри +22°C	Karīmpur +27°C	Gary +22°C	2
+129	B1	test/OOD	Бервын +22°C	Arambagh +29°C	Berwyn is +22°C	2
+130	B1	test/OOD	Портленд +12°C	West Haven-Sylvan +12°C	Portland is +12°C.	2
+131	B1	test/OOD	Гер-э Кучак +27°C	Gölgelikonak +20°C	Ger-e Kochak +27°C	3
+132	B1	test/OOD	Ветер: тихий , северо-восточный, скорость 0-2 м/сек	Wind: light breeze , eastern, speed 4-11 km/h	Wind: calm, northeast, speed 0-2 m/s	7
+133	B1	test/OOD	Тамуотер +10°C	Aberdeen +10°C	The water temperature is +10°C.	2
+134	B1	test/OOD	Ахваз +39°C	Ebish +22°C	Ahvaz is +39°C.	2
+135	B1	test/OOD	+31 ... +36 °C	+25 ... +31 °C	+31 ... +36 °C	4
+136	B1	test/OOD	+26 ... +31 °C	+27 ... +36 °C	+26 ... +31 °C	4
+137	B1	test/OOD	Ветер: слабый , северо-западный, скорость 2-6 м/сек	Wind: light breeze , western, speed 7-11 km/h	Wind: weak, northwest, speed 2-6 m/s	7
+138	B1	test/OOD	Чикаго Ридж +22°C	Guskhara +28°C	The Chicago Ridge +22°C	3
+139	B1	test/OOD	Аль-Мисхикхаб +35°C	Omīdīyeh +42°C	Al-Mishikhab +35°C	2
+140	B1	test/OOD	+26 ... +30 °C	+28 ... +29 °C	+26 ... +30 °C	4
+141	B1	test/OOD	Конча +20°C	Sucre +8°C	The end is +20°C.	2
+142	B1	test/OOD	Ветер: лёгкий , южный, скорость 1-4 м/сек	Wind: fresh breeze , northwest, speed 29-40 km/h	Wind: light, south, speed 1-4 m/s	7
+143	B1	test/OOD	Солнце: Восход Солнца 06:14, Заход Солнца 20:06.	The Sun: Sunrise 04:58, Sunset 19:31.	Sunrise is at 06:14, sunset is at 20:06.	7
+144	B1	test/OOD	+30 ... +34 °C	+13 ... +17 °C	+30 ... +34 °C	4
+145	B1	test/OOD	Уиллоубрук +21°C	Dhulagari +29°C	Willowbrook is 21°C.	2
+146	B1	test/OOD	Уолнат-Гров +12°C	Springfield +11°C	Walnut Grove is +12°C	2
+147	B1	test/OOD	Ветер: свежий , восточный, скорость 9-10 м/сек	Wind: gentle breeze , southwest, speed 11-22 km/h	Wind: fresh, eastern, speed 9-10 m/s	7
+148	B1	test/OOD	Бар Афтаб +24°C	İdil +25°C	Bar of Aftab +24°C	3
+149	B1	test/OOD	Вильянуэва +20°C	San Juan +8°C	Villanueva +20°C	2
+150	B1	test/OOD	+23 ... +31 °C	+1 ... +7 °C	+23 ... +31 °C	4
+151	B1	test/OOD	+29 ... +37 °C	+22 ... +29 °C	+29 ... +37 °C	4
+152	B1	test/OOD	+38 ... +42 °C	+27 ... +29 °C	+38 ... +42 °C	4
+153	B1	test/OOD	Басра +38°C	Pınardere +23°C	Basra is +38°C	2
+154	B1	test/OOD	Торбете-Джам +27°C	Famast +19°C	The Torbete-Jam is +27°C.	2
+155	B1	test/OOD	Энтони +26°C	Pocpo +6°C	Anthony is +26°C.	2
+156	B1	test/OOD	+26 ... +27 °C	+26 ... +29 °C	+26 ... +27 °C	4
+157	B1	test/OOD	Сарагоса +28°C	Tomina +8°C	Zaragoza +28°C	2
+158	B1	test/OOD	Алофи +25°C	Rānāvāv +28°C	Alofi +25°C	2
+159	B1	test/OOD	+31 ... +39 °C	+23 ... +30 °C	+31 ... +39 °C	4
+160	B1	test/OOD	+23 ... +28 °C	0 ... +1 °C	+23 ... +28 °C	4
+161	B1	test/OOD	Дадшан +26°C	SarPol-e-Zahab +26°C	Dadshan +26°C	2
+162	B1	test/OOD	Баакуба +36°C	‘Afak +43°C	Baakuba is +36°C.	2
+163	B1	test/OOD	Солнце: Восход Солнца 06:02, Заход Солнца 20:22.	The Sun: Sunrise 07:04, Sunset 18:00.	Sunrise is 06:02, sunset is 20:22.	7
+164	B1	test/OOD	Сарагт +31°C	Hamadān +19°C	Saraght +31°C	2
+165	B1	test/OOD	Кухдешт +26°C	Ahvaz +45°C Basrah +43°C	It is +26°C.	2
+166	B1	test/OOD	Дамхан +25°C	Masjed-E-Soleyman +30°C	Damhan +25°C	2
+167	B1	test/OOD	+28 ... +34 °C	+20 ... +28 °C	+28 ... +34 °C	4
+168	B1	test/OOD	Мата-Уту +27°C	Surendranagar +34°C	Mother Earth +27°C	2
+169	B1	test/OOD	+34 ... +35 °C	+37 ... +40 °C	+34 ... +35 °C	4
+170	B1	test/OOD	+26 ... +32 °C	+31 ... +37 °C	+26 ... +32 °C	4
+171	B1	test/OOD	Розберг +12°C	The Dalles +12°C	Rosberg is +12°C	2
+172	B1	test/OOD	Анар-Дара +31°C	Abhar +18°C Kut +35°C	Anar-Dara +31°C	2
+173	B1	test/OOD	+20 ... +30 °C	+6 ... +12 °C	+20 ... +30 °C	4
+174	B1	test/OOD	Харсин +24°C	Varpol +30°C	Harsin is +24°C.	2
+175	B1	test/OOD	Ричтон Парк +21°C	Shyamnagar +29°C	Richton Park is 21°C.	3
+176	B1	test/OOD	Лоуэлл +21°C	Kushtia +28°C	Lowell +21°C	2
+177	B1	test/OOD	Клифтон +20°C	Lampaso +11°C	Clifton is +20°C.	2
+178	B1	test/OOD	Бард +27°C	Concarapu +5°C	The bar is +27°C.	2
+179	B1	test/OOD	+25 ... +32 °C	+22 ... +29 °C	+25 ... +32 °C	4
+180	B1	test/OOD	+20 ... +30 °C	-3 ... +3 °C	+20 ... +30 °C	4
+181	B1	test/OOD	Феса +30°C	Karalar +26°C	The weather is +30°C.	2
+182	B1	test/OOD	Прогресо +28°C	West Valley +23°C	Progress is +28°C	2
+183	B1	test/OOD	Форт Блисс +27°C	Yacuiba +11°C	Fort Bliss is +27°C.	3
+184	B1	test/OOD	Эпо +31°C	Bahār +19°C	The epoch is +31°C.	2
+185	B1	test/OOD	Прайнвилл +12°C	Centralia +9°C	Prineville is +12°C.	2
+186	B1	test/OOD	+33 ... +35 °C	+38 ... +41 °C	+33 ... +35 °C	4
+187	B1	test/OOD	Сан Лейкс +30°C	Hurricane +27°C	The San Lakes +30°C	3
+188	B1	test/OOD	Брукфилд +22°C	Ahmadpur +28°C	Brookfield is 22°C.	2
+189	B1	test/OOD	Дайер +22°C	Aistala +28°C	Dier is +22°C.	2
+190	B1	test/OOD	Малайер +24°C	Chāh Rowghanī +35°C	Malaier is +24°C	2
+191	B1	test/OOD	Герасх +32°C	Edremit +17°C	Gerach is +32°C.	2
+192	B1	test/OOD	Сатерлин +12°C	Hood River +12°C	Saturn is +12°C.	2
+193	B1	test/OOD	Солнце: Восход Солнца 06:54, Заход Солнца 17:57.	The Sun: Sunrise 06:17, Sunset 19:35.	The sun: sunrise at 06:54, sunset at 17:57.	7
+194	B1	test/OOD	+33 ... +35 °C	+5 ... +9 °C	+33 ... +35 °C	4
+195	B1	test/OOD	Ветер: лёгкий , западный, скорость 1-4 м/сек	Wind: gentle breeze , western, speed 14-18 km/h	Wind: light, western, speed 1-4 m/s	7
+196	B1	test/OOD	Энсенада +16°C	Orem +22°C	Ensenade +16°C	2
+197	B1	test/OOD	+19 ... +31 °C	+5 ... +10 °C	+19 ... +31 °C	4
+198	B1	test/OOD	+35 ... +38 °C	+27 ... +30 °C	+35 ... +38 °C	4
+199	B1	test/OOD	Ветер: умеренный , восточный, скорость 5-6 м/сек	Wind: light breeze , southern, speed 7-14 km/h	Wind: moderate, eastern, speed 5-6 m/s	7
+200	B1	test/OOD	Санг Атеш +27°C	Takestan +22°C	Sang Atesh +27°C	3
+201	B1	test/OOD	Берналильо +21°C	Potosi 0°C	Bernaliello is +21°C.	2
+202	B1	test/OOD	Кловис +26°C	Oruro 0°C	Clovis is +26°C	2
+203	B1	test/OOD	+23 ... +28 °C	+9 ... +11 °C	+23 ... +28 °C	4
+204	B1	test/OOD	Ветер: лёгкий , юго-восточный, скорость 2-3 м/сек	Wind: light breeze , southern, speed 7-14 km/h	Wind: light, south-east, speed 2-3 m/s	7
+205	B1	test/OOD	Элк Плейн +10°C	Elk Plain +10°C	The Elk Plain +10°C	3
+206	B1	test/OOD	Ар-Рикка +37°C	Ömerli +23°C	Ar-Ricca is +37°C	2
+207	B1	test/OOD	Худ Ривер +13°C	Astoria +12°C	Hood River +13°C	3
+208	B1	test/OOD	Солнце: Восход Солнца 06:54, Заход Солнца 17:55.	The Sun: Sunrise 06:14, Sunset 19:36.	The sun: sunrise at 06:54, sunset at 17:55.	7
+209	B1	test/OOD	Пейсон +20°C	Poopó +1°C	Payson is +20°C.	2
+210	B1	test/OOD	Клиф +21°C	Chaunaca +5°C	The cliff is +21°C.	2
+211	B1	test/OOD	+27 ... +32 °C	+30 ... +35 °C	+27 ... +32 °C	4
+212	B1	test/OOD	+28 ... +32 °C	+20 ... +23 °C	+28 ... +32 °C	4
+213	B1	test/OOD	Мехикали +28°C	Taylorsville +22°C	The mechanics are +28°C.	2
+214	B1	test/OOD	Лас-Вегас +15°C	Azurduy +8°C	Las Vegas is +15°C.	2
+215	B1	test/OOD	+26 ... +30 °C	+20 ... +22 °C	+26 ... +30 °C	4
+216	B1	test/OOD	Розуэлл +27°C	Padilla +8°C	Roswell is 27°C.	2
+217	B1	test/OOD	Солнце: Восход Солнца 06:03, Заход Солнца 20:22.	The Sun: Sunrise 07:04, Sunset 18:01.	Sunrise is 06:03, sunset is 20:22.	7
+218	B1	test/OOD	Флагстафф +15°C	Juchuy Vilaque +11°C	Flagstaff is +15°C.	2
+219	B1	test/OOD	Сирджан +31°C	Yukarısalat +26°C	Sirjan +31°C	2
+220	B1	test/OOD	Энхантед Хиллс +22°C	Challapata +1°C	Enhanced Hills +22°C	3
+221	B1	test/OOD	+22 ... +31 °C	0 ... +5 °C	+22 ... +31 °C	4
+222	B1	test/OOD	Кловис +26°C	Camatindi +14°C	Clovis is +26°C	2
+223	B1	test/OOD	Солнце: Восход Солнца 06:54, Заход Солнца 17:56.	The Sun: Sunrise 06:16, Sunset 19:36.	The sun: sunrise at 06:54, sunset at 17:56.	7
+224	B1	test/OOD	Солнце: Восход Солнца 05:34, Заход Солнца 19:51.	The Sun: Sunrise 06:15, Sunset 20:30.	Sunrise at 05:34, sunset at 19:51.	7
+225	B1	test/OOD	Эспаньола +18°C	San Juan +8°C	Spanishola +18°C	2
+226	B1	test/OOD	+27 ... +36 °C	+17 ... +26 °C	+27 ... +36 °C	4
+227	B1	test/OOD	+24 ... +32 °C	-2 ... -1 °C	+24 ... +32 °C	4
+228	B1	test/OOD	+25 ... +29 °C	+31 ... +37 °C	+25 ... +29 °C	4
+229	B1	test/OOD	Орды-Ходжа +31°C	Harsīn +20°C	Horda-Hoja is +31°C	2
+230	B1	test/OOD	Харви +22°C	Katwa +29°C	Harvey +22°C	2
+231	B1	test/OOD	+26 ... +34 °C	+20 ... +27 °C	+26 ... +34 °C	4
+232	B1	test/OOD	Кака +25°C	Cham Char +21°C	It's like +25°C.	2
+233	B1	test/OOD	Лонгвью +10°C	Cottage Grove +12°C Carrie +10°C	Longview +10°C	2
+234	B1	test/OOD	+33 ... +35 °C	+12 ... +16 °C	+33 ... +35 °C	4
+235	B1	test/OOD	Ок Форест +22°C	Habra +29°C	The Oak Forest +22°C	3
+236	B1	test/OOD	Бендер-Хомейни +38°C	Aydınlar +21°C	Bender-Homey +38°C	2
+237	B1	test/OOD	Франклин Парк +22°C	Lālgola +28°C	Franklin Park is 22°C.	3
+238	B1	test/OOD	Херефорд +27°C	Colquechaca +3°C	Hereford +27°C	2
+239	B1	test/OOD	Левелленд +27°C	Corral Viejo +11°C	This is Levelland +27°C.	2
+240	B1	test/OOD	Солнце: Восход Солнца 05:38, Заход Солнца 19:49.	The Sun: Sunrise 06:05, Sunset 21:00.	Sunrise at 5:38, sunset at 19:49.	7
+241	B1	test/OOD	+32 ... +34 °C	+6 ... +7 °C	+32 ... +34 °C	4
+242	B1	test/OOD	Гладстон +12°C	Oregon City +11°C Sweet Home +11°C	Gladstone is +12°C.	2
+243	B1	test/OOD	Рибера +19°C	Camargo +8°C	The river +19°C	2
+244	B1	test/OOD	+23 ... +28 °C	-2 ... 0 °C	+23 ... +28 °C	4
+245	B1	test/OOD	+27 ... +37 °C	+18 ... +24 °C	+27 ... +37 °C	4
+246	B1	test/OOD	Ель +27°C	Chuqui Chuqui +9°C	It is +27°C.	2
+247	B1	test/OOD	Хаваш Кух +31°C	Çavuşlu +22°C	Hawas Kuch +31°C	3
+248	B1	test/OOD	Солнце: Восход Солнца 06:01, Заход Солнца 20:23.	The Sun: Sunrise 06:58, Sunset 17:53.	Sunrise is 06:01, sunset is 20:23.	7
+249	B1	test/OOD	Фатуэла +27°C	Una +29°C Diu +28°C	Fatuela is +27°C.	2
+250	B1	test/OOD	Джастис +21°C	Kāmārhāti +29°C	Justice +21°C	2
+251	B1	test/OOD	Аль-Харриса +37°C	Ahlat +19°C Avine +24°C	Al-Harrissa is +37°C	2
+252	B1	test/OOD	Чула-Виста +17°C	North Logan +17°C	Chula Vista +17°C	2
+253	B1	test/OOD	Шахрак-э Пабедана +26°C	Shahrīār +26°C	Shahrak-e Pabedana +26°C	3
+254	B1	test/OOD	Название населённого пункта: Даллас	The name of the city or village: Dallas	The name of the settlement: Dallas	4
+255	B1	test/OOD	Таусанд Палмс +27°C	Centerville +20°C	Tausand Palms +27°C	3
+256	B1	test/OOD	Ванкувер +12°C	Lents +12°C	Vancouver is at +12°C.	2
+257	B1	test/OOD	Грешам +12°C	Happy Valley +11°C	Greetings from +12°C	2
+258	B1	test/OOD	+26 ... +37 °C	+20 ... +26 °C	+26 ... +37 °C	4
+259	B1	test/OOD	Равар +33°C	Sulaimaniya +24°C	Ravar +33°C	2
+260	B1	test/OOD	Кэмп Верде +23°C	Veladeros +9°C	Camp Verde +23°C	3
+261	B1	test/OOD	Солнце: Восход Солнца 06:00, Заход Солнца 20:23.	The Sun: Sunrise 07:04, Sunset 17:59.	Sunrise is 06:00, sunset is 20:23.	7
+262	B1	test/OOD	Солнце: Восход Солнца 06:28, Заход Солнца 20:35.	The Sun: Sunrise 04:53, Sunset 19:00.	Sunrise is 6:28, sunset is 20:35.	7
+263	B1	test/OOD	+27 ... +33 °C	+38 ... +44 °C	+27 ... +33 °C	4
+264	B1	test/OOD	+31 ... +33 °C	+37 ... +40 °C	+31 ... +33 °C	4
+265	B1	test/OOD	Ветер: умеренный , южный, скорость 5-6 м/сек	Wind: gentle breeze , northeast, speed 11-14 km/h	Wind: moderate, southern, speed 5-6 m/s	7
+266	B1	test/OOD	Ветер: лёгкий , северо-восточный, скорость 2-3 м/сек	Wind: light air , northwest, speed 4-7 km/h	Wind: light, northeast, speed 2-3 m/s	7
+267	B1	test/OOD	Абердин +11°C	Prineville +11°C	Aberdeen is +11°C	2
+268	B1	test/OOD	Кушкак +33°C	Shahr-e Kord +18°C	Cuckoo +33°C	2
+269	B1	test/OOD	Милл Плейн +12°C	Orchards +11°C	Mill Plain is +12°C.	3
+270	B1	test/OOD	Дамаскус +12°C	Portland +11°C	Damascus is +12°C	2
+271	B1	test/OOD	Солнце: Восход Солнца 05:42, Заход Солнца 20:56.	The Sun: Sunrise 05:42, Sunset 20:56.	Sunrise at 05:42, sunset at 20:56.	7
+272	B1	test/OOD	Апач Джанкшен +29°C	Lahuachaca +2°C	Apatch Jankchen is +29°C	3
+273	B1	test/OOD	Аль-Манкаф +37°C	Tatvan +19°C	Al-Mankaf +37°C	2
+274	B1	test/OOD	Солнце: Восход Солнца 05:37, Заход Солнца 19:50.	The Sun: Sunrise 06:03, Sunset 21:01.	Sunrise is 05:37, sunset is 19:50.	7
+275	B1	test/OOD	Заранд +30°C	Felāvarjān +24°C	Zard +30°C	2
+276	B1	test/OOD	Болингбрук +21°C	Chāmpāhāti +29°C	Bollingbrook +21°C	2
+277	B1	test/OOD	Ветер: слабый , северо-западный, скорость 3-4 м/сек	Wind: light breeze , southwest, speed 4-11 km/h	Wind: weak, northwest, speed 3-4 m/s	7
+278	B1	test/OOD	+34 ... +37 °C	+35 ... +37 °C	+34 ... +37 °C	4
+279	B1	test/OOD	+35 ... +41 °C	+38 ... +44 °C	+35 ... +41 °C	4
+280	B1	test/OOD	Солнце: Восход Солнца 05:30, Заход Солнца 19:53.	The Sun: Sunrise 06:11, Sunset 20:32.	Sunrise at 5:30, sunset at 19:53.	7
+281	B1	test/OOD	Солнце: Восход Солнца 05:34, Заход Солнца 21:02.	The Sun: Sunrise 05:34, Sunset 21:02.	Sunrise is 05:34, sunset is 21:02.	7
+282	B1	test/OOD	Уинтер Гарденс +16°C	Layton +22°C	Winter Gardens is at +16°C.	3
+283	B1	test/OOD	Солнце: Восход Солнца 05:23, Заход Солнца 20:27.	The Sun: Sunrise 04:56, Sunset 18:26.	Sunrise is 5:23, sunset is 20:27.	7
+284	B1	test/OOD	Лас-Крусес +26°C	Camiri +14°C	Las Cruces is +26°C.	2
+285	B1	test/OOD	Гиль-Абад +31°C	Kūhdasht +20°C	Gil-Abad +31°C	2
+286	B1	test/OOD	+30 ... +32 °C	+36 ... +39 °C	+30 ... +32 °C	4
+287	B1	test/OOD	Солнце: Восход Солнца 06:00, Заход Солнца 20:23.	The Sun: Sunrise 06:58, Sunset 17:53.	Sunrise is 06:00, sunset is 20:23.	7
+288	B1	test/OOD	Погода и метеоусловия в воскресенье 10 Июль в Далласе	Weather and meteo conditions on Sunday 10 July in Dallas	Weather and weather Sunday , July 10 in Dallas	9
+289	B1	test/OOD	Орленд Парк +21°C	Begampur +29°C	Orland Park +21°C	3
+290	B1	test/OOD	Ветер: слабый , юго-восточный, скорость 2-6 м/сек	Wind: gentle breeze , northwest, speed 14-18 km/h	Wind: weak, southeast, speed 2-6 m/s	7
+291	B1	test/OOD	Ранчо Мираж +25°C	Lindon +21°C	Rancho Mirage +25°C	3
+292	B1	test/OOD	Рибера +19°C	Huajlaya +9°C	The river +19°C	2
+293	B1	test/OOD	+27 ... +34 °C	+38 ... +46 °C	+27 ... +34 °C	4
+294	B1	test/OOD	Хоббс +27°C	Calama +8°C	Hobbs is +27°C.	2
+295	B1	test/OOD	Солнце: Восход Солнца 05:59, Заход Солнца 20:24.	The Sun: Sunrise 06:58, Sunset 17:52.	Sunrise at 05:59, sunset at 20:24.	7
+296	B1	test/OOD	+24 ... +28 °C	0 ... +2 °C	+24 ... +28 °C	4
+297	B1	test/OOD	+28 ... +34 °C	+21 ... +29 °C	+28 ... +34 °C	4
+298	B1	test/OOD	Серпрайз +30°C	Rock Springs +19°C	Serpraise is +30°C.	2
+299	B1	test/OOD	Фаррохшехр +23°C	Bahçesaray +15°C	Farrohshekhr +23°C	2
+300	B1	test/OOD	Санленд-Парк +26°C	Charagua +14°C	Sunland Park is +26°C.	2
+301	B1	test/OOD	Догонбедан +31°C	Bisbin +25°C Şenoba +19°C	Doughnbedan +31°C	2
+302	B1	test/OOD	Гранд Джанкшен +20°C	Chakamayu +11°C Chijmuri +9°C	Grand Junction +20°C	3
+303	B1	test/OOD	Солнце: Восход Солнца 06:54, Заход Солнца 17:56.	The Sun: Sunrise 06:15, Sunset 19:36.	The sun: sunrise at 06:54, sunset at 17:56.	7
+304	B1	test/OOD	Грейам +11°C	Graham +10°C	Graham is +11°C.	2
+305	B1	test/OOD	Кушк +27°C	Amarah +35°C	The dish is +27°C.	2
+306	B1	test/OOD	Солнце: Восход Солнца 05:36, Заход Солнца 21:01.	The Sun: Sunrise 05:36, Sunset 21:01.	Sunrise at 5:36, sunset at 21:01.	7
+307	B1	test/OOD	Временная зона: GMT -6	Time zone: GMT -4	The time zone is GMT -6 .	4
+308	B1	test/OOD	+35 ... +38 °C	+35 ... +37 °C	+35 ... +38 °C	4
+309	B1	test/OOD	Эз-Зубайр +38°C	Sason +20°C	Ez-Zubair is +38°C	2
+310	B1	test/OOD	Румайтхах +38°C	Faw +42°C Aleshtar +29°C	Rumaithha +38°C	2
+311	B1	test/OOD	Варполь +24°C	Ar Rumaythah +42°C	Warpol +24°C	2
+312	B1	test/OOD	Крит +21°C	Bāgnān +29°C	Crete is +21°C	2
+313	B1	test/OOD	Таба Сити +23°C	Velasquez +9°C	Toba City is +23°C	3
+314	B1	test/OOD	Пауэй +16°C	Providence +18°C	Paway +16°C	2
+315	B1	test/OOD	+39 ... +45 °C	+43 ... +45 °C	+39 ... +45 °C	4
+316	B1	test/OOD	Сисеро +22°C	Chakapara +29°C	Cicero +22°C	2
+317	B1	test/OOD	Фелиех +38°C	Bitlis +14°C	Félix +38°C	2
+318	B1	test/OOD	Фармингтон +21°C	San Pedro +10°C	Farmington is +21°C.	2
+319	B1	test/OOD	Сомертон +29°C	Sandy City +22°C	Somerton is +29°C.	2
+320	B1	test/OOD	Бермуда Дюнс +28°C	Magna +22°C	Bermuda and the Dunes +28°C	3
+321	B1	test/OOD	Акбарабад +26°C	Dihok +26°C	Akbarabad +26°C	2
+322	B1	test/OOD	Хайленд +22°C	Ranaghat +29°C	Highland +22°C	2
+323	B1	test/OOD	Солнце: Восход Солнца 05:37, Заход Солнца 19:50.	The Sun: Sunrise 06:04, Sunset 21:00.	Sunrise is 05:37, sunset is 19:50.	7
+324	B1	test/OOD	Эль Саусаль +17°C	Provo +23°C	El Sausal +17°C	3
+325	B1	test/OOD	Ветер: умеренный , восточный, скорость 6-7 м/сек	Wind: gentle breeze , southwest, speed 14-22 km/h	Wind: moderate, eastern, speed 6-7 m/s	7
+326	B1	test/OOD	Агаджари +37°C	Çukurca +21°C Eruh +20°C	Aghajari +37°C	2
+327	B1	test/OOD	Геспер +14°C	Huayllas +7°C Yotala +8°C	Hesper +14°C	2
+328	B1	test/OOD	Ёлётен +29°C	Fārsān +17°C	Yellow is +29°C.	2
+329	B1	test/OOD	Хавалли +36°C	Batman +27°C	Havalli +36°C	2
+330	B1	test/OOD	Эд-Дуджейль +35°C	Rāmhormoz +44°C	Ed-Dougall is +35°C.	2
+331	B1	test/OOD	Солана Бич +18°C	Cedar City +18°C	Solana Beach is at +18°C.	3
+332	B1	test/OOD	+31 ... +40 °C	+22 ... +28 °C	+31 ... +40 °C	4
+333	B1	test/OOD	Юджин +12°C	Minnehaha +12°C	Eugene is +12°C.	2
+334	B1	test/OOD	Ветер: слабый , северо-западный, скорость 4-6 м/сек	Wind: fresh breeze , northwest, speed 32-40 km/h	Wind: weak, northwest, speed 4-6 m/s	7
+335	B1	test/OOD	Солнце: Восход Солнца 05:40, Заход Солнца 20:58.	The Sun: Sunrise 05:40, Sunset 20:58.	Sunrise is 05:40, sunset is 20:58.	7
+336	B1	test/OOD	Шехре-Корд +22°C	Siirt +21°C Qaḑā’ al Ḩamdānīyah +29°C	Shehre-Kord +22°C	2
+337	B1	test/OOD	Эрмосильо +28°C	Murray +22°C	Heat is +28°C.	2
+338	B1	test/OOD	Эль-Джубайль +33°C	Ortaköy +27°C	El-Jubail +33°C	2
+339	B1	test/OOD	Ветер: лёгкий , южный, скорость 2-4 м/сек	Wind: gentle breeze , southern, speed 11-22 km/h	Wind: light , south, speed 2-4 m/s	7
+340	B1	test/OOD	Нукуалофа +24°C	Amreli +30°C Okha +29°C	Nucalof +24°C	2
+341	B1	test/OOD	Текущее время в Хани Ек: 2 1 :	Current time in Zakho:	Current time in Hany Ek: 2 1:	8
+342	B1	test/OOD	Калумет Парк +22°C	Bhātpāra +29°C	Calumet Park +22°C	3
+343	B1	test/OOD	Имамшехр +22°C	Javānrūd +18°C	Imamshehr +22°C	2
+344	B1	test/OOD	Паго-Паго +27°C	Dhāri +28°C Dhrol +31°C	Pago-Pago +27°C	2
+345	B1	test/OOD	Берналильо +21°C	Culpina +7°C	Bernaliello is +21°C.	2
+346	B1	test/OOD	Ветер: слабый , северо-восточный, скорость 3-5 м/сек	Wind: light breeze , eastern, speed 4-11 km/h	Wind: weak, northeast, speed 3-5 m/s	7
+347	B1	test/OOD	Нека +24°C	Abyek +23°C	Let it be +24°C.	2
+348	B1	test/OOD	Ветер: умеренный , северо-восточный, скорость 5-6 м/сек	Wind: gentle breeze , southwest, speed 11-18 km/h	Wind: moderate, northeast, speed 5-6 m/s	7
+349	B1	test/OOD	Ла-Хойя +18°C	Elko +21°C	La Hoya +18°C	2
+350	B1	test/OOD	Локпорт +21°C	Sāhāpur +28°C	Lockport +21°C	2
+351	B1	test/OOD	Солнце: Восход Солнца 06:09, Заход Солнца 20:08.	The Sun: Sunrise 04:54, Sunset 19:33.	Sunrise is 06:09, sunset is 20:08.	7
+352	B1	test/OOD	Уинслоу +23°C	Villa Serrano +9°C	Winslow +23°C	2
+353	B1	test/OOD	Солнце: Восход Солнца 05:24, Заход Солнца 20:26.	The Sun: Sunrise 04:56, Sunset 18:26.	Sunrise is 5:24, sunset is 20:26.	7
+354	B1	test/OOD	Эрдестан +31°C	Adilcevaz +18°C	Erdoğan +31°C	2
+355	B1	test/OOD	Солнце: Восход Солнца 05:41, Заход Солнца 20:57.	The Sun: Sunrise 05:41, Sunset 20:57.	Sunrise at 05:41, sunset at 20:57.	7
+356	B1	test/OOD	+31 ... +34 °C	+16 ... +19 °C	+31 ... +34 °C	4
+357	B1	test/OOD	Солнце: Восход Солнца 06:01, Заход Солнца 20:23.	The Sun: Sunrise 07:04, Sunset 18:00.	Sunrise is 06:01, sunset is 20:23.	7
+358	B1	test/OOD	Седона +21°C	Iquique +13°C	It 's a sedation . +21°C .	2
+359	B1	test/OOD	+35 ... +41 °C	+38 ... +42 °C	+35 ... +41 °C	4
+360	B1	test/OOD	Керех Шираванд +24°C	Abadan +42°C	Keereh Shiravand +24°C	3
+361	B1	test/OOD	Саракхс +31°C	Kangāvar +22°C	Sarakhs +31°C	2
+362	B1	test/OOD	Тагтабазар +29°C	Khorram Darreh +17°C	Tagtabasar is +29°C	2
+363	B1	test/OOD	Кучан +20°C	Nahavand +20°C	It 's about 20°C .	2
+364	B1	test/OOD	Баннинг +16°C	Clifton +23°C	Banning is +16°C.	2
+365	B1	test/OOD	+27 ... +36 °C	+11 ... +19 °C	+27 ... +36 °C	4
+366	B1	test/OOD	+28 ... +34 °C	+31 ... +37 °C	+28 ... +34 °C	4
+367	B1	test/OOD	+38 ... +42 °C	+18 ... +21 °C	+38 ... +42 °C	4
+368	B1	test/OOD	Солнце: Восход Солнца 06:54, Заход Солнца 17:54.	The Sun: Sunrise 06:13, Sunset 19:37.	The sun: sunrise at 06:54, sunset at 17:54.	7
+369	B1	test/OOD	Тафт +32°C	Hasankeyf +23°C	The taft is +32°C.	2
+370	B1	test/OOD	+18 ... +22 °C	+28 ... +32 °C	+18 ... +22 °C	4
+371	B1	test/OOD	Эль-Кувейт +36°C	Yeniköy +27°C	Al-Kuwait +36°C	2
+372	B1	test/OOD	Мулино +13°C	Stayton +13°C	Moulin +13°C	2
+373	B1	test/OOD	Хаппи Вэлли +12°C	Milwaukie +11°C	Happy Valley +12°C	3
+374	B1	test/OOD	Канби +12°C	McMinnville +12°C	Canby +12°C	2
+375	B1	test/OOD	Бетани +12°C	Oatfield +11°C	Betani +12°C	2
+376	B1	test/OOD	Текущее время в Ленсинге:	Current time in Krishnanagar: 1 8 :	Current time in Lensing:	4
+377	B1	test/OOD	Вильянуэва +20°C	Totoral +1°C	Villanueva +20°C	2
+378	B1	test/OOD	Аш-Шамия +34°C	Nahiyat Ghammas +42°C	Ash Shamia +34°C	2
+379	B1	test/OOD	Эсфахан +30°C	Midyat +22°C	Esfahan +30°C	2
+380	B1	test/OOD	Дюма +27°C	Totoral +1°C	Temperature is +27°C.	2
+381	B1	test/OOD	Сан Элизарио +28°C	Mojocoya +11°C	San Elizario is +28°C	3
+382	B1	test/OOD	Ветер: свежий , восточный, скорость 9-10 м/сек	Wind: fresh breeze , southwest, speed 25-32 km/h	Wind: fresh, eastern, speed 9-10 m/s	7
+383	B1	test/OOD	Чикаго Хайтс +21°C	Kalyani +29°C	Chicago Heights is +21°C.	3
+384	B1	test/OOD	Рамшир +38°C	Çatak +11°C	Ramsay +38°C	2
+385	B1	test/OOD	Палм-Спрингс +23°C	Grantsville +23°C	Palm Springs is +23°C.	2
+386	B1	test/OOD	Долтон +22°C	Madanpur +28°C	Dalton +22°C	2
+387	B1	test/OOD	Мейбод +36°C	Yüksekova +13°C	Mayboard is +36°C.	2
+388	B1	test/OOD	Рамхормоз +37°C	Hakkari +11°C	Rumhormose is +37°C	2
+389	B1	test/OOD	Солнце: Восход Солнца 05:31, Заход Солнца 19:53.	The Sun: Sunrise 06:12, Sunset 20:31.	Sunrise at 05:31, sunset at 19:53.	7
+390	B1	test/OOD	Лаббок +27°C	Muyu Khuchi +10°C	It 's a +27°C .	2
+391	B1	test/OOD	+22 ... +27 °C	+20 ... +21 °C	+22 ... +27 °C	4
+392	B1	test/OOD	+24 ... +28 °C	+20 ... +24 °C	+24 ... +28 °C	4
+393	B1	test/OOD	Манхэттен +21°C	Sānkrāil +28°C	Manhattan is 21°C.	2
+394	B1	test/OOD	Пуэбла +29°C	Canyon Rim +20°C	Poebla is +29°C.	2
+395	B1	test/OOD	Энхантед Хиллс +22°C	Salitre +7°C	Enhanced Hills +22°C	3
+396	B1	test/OOD	Али-эль-Гарби +38°C	Shatrah +42°C	Ali-el-Gharbi +38°C	2
+397	B1	test/OOD	Солнце: Восход Солнца 05:58, Заход Солнца 20:24.	The Sun: Sunrise 06:58, Sunset 17:52.	Sunrise at 05:58, sunset at 20:24.	7
+398	B1	test/OOD	+20 ... +29 °C	+6 ... +12 °C	+20 ... +29 °C	4
+399	B1	test/OOD	Нахият Атбах +38°C	Kozluk +23°C Van +16°C	Nakhit Atbah +38°C	3
+400	B1	test/OOD	Нурабад +22°C	Khorramābād +33°C	Nurabad +22°C	2
+401	B1	test/OOD	Текущее время в Кашмаре:	Current time in Aleshtar: 0 5	Current weather in Kashmir:	4
+402	B1	test/OOD	Ветер: лёгкий , северный, скорость 1-4 м/сек	Wind: light air , northern, speed 4-7 km/h	Wind: light, north, speed 1-4 m/s	7
+403	B1	test/OOD	+21 ... +27 °C	+6 ... +9 °C	+21 ... +27 °C	4
+404	B1	test/OOD	Ветер: слабый , южный, скорость 3-6 м/сек	Wind: light breeze , northern, speed 4-11 km/h	Wind: weak, south, speed 3-6 m/s	7
+405	B1	test/OOD	Херефорд +27°C	Monteagudo +12°C	Hereford +27°C	2
+406	B1	test/OOD	Солнце: Восход Солнца 06:54, Заход Солнца 17:53.	The Sun: Sunrise 06:13, Sunset 19:37.	The sun: sunrise at 06:54, sunset at 17:53.	7
+407	B1	test/OOD	Честертон +21°C	Masila +29°C	Chesterton is +21°C.	2
+408	B1	test/OOD	Хомейнишехр +30°C	Gelinkaya +22°C	Homeinichehr is +30°C	2
+409	B1	test/OOD	Браунфилд +26°C	Cayarani +11°C	Brownfield +26°C	2
+410	B1	test/OOD	Лос-Аламос +17°C	Tupiza +1°C	Los Alamos +17°C	2
+411	B1	test/OOD	+29 ... +38 °C	+20 ... +21 °C	+29 ... +38 °C	4
+412	B1	test/OOD	Олимпия +11°C	Hoquiam +11°C Tumwater +10°C	The Olympics +11°C	2
+413	B1	test/OOD	+25 ... +33 °C	+22 ... +31 °C	+25 ... +33 °C	4
+414	B1	test/OOD	Ок Гров +12°C	Beaverton +11°C	Oak Grove is +12°C	3
+415	B1	test/OOD	+28 ... +34 °C	+10 ... +16 °C	+28 ... +34 °C	4
+416	B1	test/OOD	+20 ... +31 °C	+7 ... +13 °C	+20 ... +31 °C	4
+417	B1	test/OOD	Сьюдад-Хуарес +27°C	Challapata +1°C	Soudad-Houares +27°C	2
+418	B1	test/OOD	+34 ... +37 °C	+6 ... +9 °C	+34 ... +37 °C	4
+419	B1	test/OOD	Ловингтон +27°C	Eucaliptus 0°C	Lovington is 27°C.	2
+420	B1	test/OOD	Корваллис +12°C	Salem +12°C	Corvallis is +12°C	2
+421	B1	test/OOD	+26 ... +37 °C	+20 ... +27 °C	+26 ... +37 °C	4
+422	B1	test/OOD	+36 ... +39 °C	+28 ... +31 °C	+36 ... +39 °C	4
+423	B1	test/OOD	Чамчамал +30°C	Kangāvar +30°C	It 's hotter than 30°C .	2
+424	B1	test/OOD	Ветер: свежий , северо-западный, скорость 8-9 м/сек	Wind: fresh breeze , western, speed 25-32 km/h	Wind: Fresh , northwest, speed 8-9 m/s	7
+425	B1	test/OOD	Погода и метеоусловия в четверг 14 Июль в Далласе	Weather and meteo conditions on Thursday 14 July in Dallas	Weather and weather Thursday , July 14 in Dallas	9
+426	B1	test/OOD	Схах Пасанд +26°C	Khvānsār +19°C	Shah Pasand +26°C	3
+427	B1	test/OOD	Лейксайд +16°C	Farmington +20°C	Lakeside is +16°C.	2
+428	B1	test/OOD	Бербанк +22°C	Konnagar +29°C	Burbank is +22°C.	2
+429	B1	test/OOD	Алзип +22°C	Barddhaman +29°C	Algiers +22°C	2
+430	B1	test/OOD	+29 ... +36 °C	0 ... +5 °C	+29 ... +36 °C	4
+431	B1	test/OOD	Дуранго +11°C	Pulqui +9°C	Durango +11°C	2
+432	B1	test/OOD	+22 ... +27 °C	+8 ... +11 °C	+22 ... +27 °C	4
+433	B1	test/OOD	+27 ... +34 °C	+8 ... +13 °C	+27 ... +34 °C	4
+434	B1	test/OOD	Аламоса +9°C	Yamparáez +9°C	The Alamo +9°C	2
+435	B1	test/OOD	Апиа +26°C	Tankāra +31°C	Apia is +26°C	2
+436	B1	test/OOD	Такна +30°C	Draper +21°C	The temperature is +30°C.	2
+437	B1	test/OOD	Палос Хайтс +22°C	Kandi +29°C	Palos Heights +22°C	3
+438	B1	test/OOD	Дех-э Зари +28°C	Al Jawādīyah +28°C	Deh-e Zari is +28°C	3
+439	B1	test/OOD	Тинли Парк +21°C	Srirāmpur +29°C	Tinley Park +21°C	3
+440	B1	test/OOD	Восточный Чикаго +22°C	Kānchrāpāra +29°C	East of Chicago +22°C	3
+441	B1	test/OOD	Эслам-Кале +29°C	Borujerd +19°C	Eslam-Kale +29°C	2
+442	B1	test/OOD	Лентс +12°C	Bethany +11°C	The lens is +12°C.	2
+443	B1	test/OOD	+27 ... +31 °C	+26 ... +38 °C	+27 ... +31 °C	4
+444	B1	test/OOD	Калумет Сити +22°C	Muragācha +28°C	Calumet City +22°C	3
+445	B1	test/OOD	Сузы +38°C	Famast +25°C	Susy is +38°C	2
+446	B1	test/OOD	Каталина Футхиллс +24°C	Totora +9°C	Catalina Foothills is at +24°C.	3
+447	B1	test/OOD	Хакупу +25°C	Bhāyāvadar +29°C	Hakupu is +25°C.	2
+448	B1	test/OOD	Фрута +22°C	Veladeros +9°C	The fruit is +22°C	2
+449	B1	test/OOD	Мэттесон +21°C	Beldānga +28°C	Matteson is +21°C.	2
+450	B1	test/OOD	Белен +23°C	La Cueva +9°C	It 's white +23°C .	2
+451	B1	test/OOD	+21 ... +26 °C	+30 ... +36 °C	+21 ... +26 °C	4
+452	B1	test/OOD	Ветер: умеренный , северо-восточный, скорость 5-6 м/сек	Wind: gentle breeze , southwest, speed 14-22 km/h	Wind: moderate, northeast, speed 5-6 m/s	7
+453	B1	test/OOD	Кербела +37°C	Aznā +29°C	The cable is +37°C.	2
+454	B1	test/OOD	Спрингфилд +12°C	Fairview +12°C	Springfield is +12°C.	2
+455	B1	test/OOD	Аш-Шатра +37°C	Imam Qasim +43°C	Ash-Shatra +37°C	2
+456	B1	test/OOD	Солнце: Восход Солнца 06:26, Заход Солнца 20:36.	The Sun: Sunrise 04:51, Sunset 19:01.	Sunrise at 06:26, sunset at 20:36.	7
+457	B1	test/OOD	Солнце: Восход Солнца 05:25, Заход Солнца 20:26.	The Sun: Sunrise 04:57, Sunset 18:26.	Sunrise at 05:25, sunset at 20:26.	7
+458	B1	test/OOD	Навахо +16°C	Sotomayor +10°C	The Navajo +16°C	2
+459	B1	test/OOD	+22 ... +31 °C	+8 ... +13 °C	+22 ... +31 °C	4
+460	B1	test/OOD	Герат +27°C	Sanandaj +20°C	Herat is +27°C.	2
+461	B1	test/OOD	Текущее время в Белене:	Current time in Colchani:	Current time in Belén:	4
+462	B1	test/OOD	+33 ... +37 °C	+30 ... +33 °C	+33 ... +37 °C	4
+463	B1	test/OOD	Эль-Фарвания +37°C	Kabala +26°C	El Farvania +37°C	2
+464	B1	test/OOD	Корнелиус +12°C	Lebanon +13°C	Cornelius is +12°C	2
+465	B1	test/OOD	Солнце: Восход Солнца 06:10, Заход Солнца 20:07.	The Sun: Sunrise 04:54, Sunset 19:33.	The sun: sunrise at 06:10, sunset at 20:07.	7
+466	B1	test/OOD	Хеврон +21°C	Debīpur +28°C	Hevron +21°C	2
+467	B1	test/OOD	+24 ... +30 °C	+21 ... +22 °C	+24 ... +30 °C	4
+468	B1	test/OOD	Форест Парк +22°C	Santoshpur +28°C	Forest Park +22°C	3
+469	B1	test/OOD	Ривер Форест +21°C	Āmta +29°C	The Forest River +21°C	3
+470	B1	test/OOD	Гаммас +36°C	Mandalī +44°C	Gamma +36°C	2
+471	B1	test/OOD	Спринг-Вэлли +16°C	Riverdale +21°C Hooper +25°C	Spring Valley +16°C	2
+472	B1	test/OOD	Название населённого пункта: Корралес	The name of the city or village: Camargo	Name of the settlement: Corrales	4
+473	B1	test/OOD	Аль Вафрах +37°C	Selah +27°C	Al Wafrah +37°C	3
+474	B1	test/OOD	+23 ... +24 °C	+30 ... +33 °C	+23 ... +24 °C	4
+475	B1	test/OOD	Джонгиех +39°C	Baykan +22°C	In the jungle +39°C	2
+476	B1	test/OOD	+33 ... +38 °C	+36 ... +42 °C	+33 ... +38 °C	4
+477	B1	test/OOD	Тринидад +16°C	Tomina +8°C	Trinidad and Tobago +16°C	2
+478	B1	test/OOD	Бехар +25°C	Fereydūnshahr +25°C	Bexar +25°C	2
+479	B1	test/OOD	Эсферайен +23°C	Khorramābād +22°C	Espheric +23°C	2
+480	B1	test/OOD	Дехдешт +31°C	Al Mālikīyah +26°C	It is +31°C.	2
+481	B1	test/OOD	Бакай +30°C	Bountiful +21°C	Bakay +30°C	2
+482	B1	test/OOD	Дюма +27°C	Chakamayu +11°C	Temperature is +27°C.	2
+483	B1	test/OOD	Ветер: слабый , западный, скорость 4-6 м/сек	Wind: fresh breeze , western, speed 29-32 km/h	Wind: weak, western, speed 4-6 m/s	7
+484	B1	test/OOD	Сарполь-э-Захаб +31°C	Jāber +31°C	Sarpol-e-Zahab +31°C	2
+485	B1	test/OOD	+38 ... +41 °C	+26 ... +28 °C	+38 ... +41 °C	4
+486	B1	test/OOD	Монтроуз +18°C	Sipe Sipe +7°C	Montrose is +18°C.	2
+487	B1	test/OOD	Уорт +22°C	Jessore +29°C	Wart is +22°C.	2
+488	B1	test/OOD	Лику +27°C	Jambusar +30°C	The face is +27°C.	2
+489	B1	test/OOD	Ветер: тихий , северо-западный, скорость 0-2 м/сек	Wind: gentle breeze , northern, speed 11-18 km/h	Wind: calm , northwest, speed 0-2 m/s	7
+490	B1	test/OOD	Шахре-Бабак +30°C	Kayapınar +23°C	Shahre Babak +30°C	2
+491	B1	test/OOD	Сан Элизарио +28°C	Abapó +14°C	San Elizario is +28°C	3
+492	B1	test/OOD	Ветер: лёгкий , юго-восточный, скорость 1-3 м/сек	Wind: light air , southern, speed 0-4 km/h	Wind: light, south-east, speed 1-3 m/s	7
+493	B1	test/OOD	Траутдейл +13°C	Eugene +11°C Sandy +10°C	Trautdale is +13°C.	2
+494	B1	test/OOD	+31 ... +40 °C	+22 ... +26 °C	+31 ... +40 °C	4
+495	B1	test/OOD	Пракседис Герреро +28°C	Embarcación +10°C	It's the Gherreros. +28°C.	3
+496	B1	test/OOD	Солнце: Восход Солнца 05:27, Заход Солнца 20:24.	The Sun: Sunrise 04:58, Sunset 18:26.	Sunrise is 5:27, sunset is 20:24.	7
+497	B1	test/OOD	Силвер-Сити +20°C	Colchani -1°C	Silver City +20°C	2
+498	B1	test/OOD	+20 ... +26 °C	+6 ... +9 °C	+20 ... +26 °C	4
+499	B1	test/OOD	Солнце: Восход Солнца 05:29, Заход Солнца 19:54.	The Sun: Sunrise 06:11, Sunset 20:32.	Sunrise at 05:29, sunset at 19:54.	7
+500	B1	test/OOD	+29 ... +37 °C	+1 ... +6 °C	+29 ... +37 °C	4
+501	B1	test/OOD	Али-Аш-Шарки +38°C	Al-Haritah +44°C	Al-Ash-Sharki +38°C	2
+502	B1	test/OOD	Эль-Кафий +34°C	Aviski +23°C	El-Kafi +34°C	2
+503	B1	test/OOD	Хинсдейл +21°C	Pabna +28°C	Hinsdale is +21°C.	2
+504	B1	test/OOD	Ла Меса +16°C	Santaquin +20°C	La Mesa +16°C	3
+505	B1	test/OOD	Южный Хомстед Медоус +27°C	Mojotoro +8°C	South Hamstead Meadows +27°C	4
+506	B1	test/OOD	Мургап +28°C	Eslāmābād +28°C	Murgap +28°C	2
+507	B1	test/OOD	Гарчиа +24°C	Shoshtar +43°C	Garcia +24°C	2
+508	B1	test/OOD	Лаббок +27°C	Sanjas +9°C	It 's a +27°C .	2
+509	B1	test/OOD	Байджи +36°C	Malayer +29°C	Bayji +36°C	2
+510	B1	test/OOD	Мергаб +26°C	Farrokh Shahr +20°C	Mergabs +26°C	2
+511	B1	test/OOD	+22 ... +27 °C	-2 ... 0 °C	+22 ... +27 °C	4
+512	B1	test/OOD	+25 ... +30 °C	+12 ... +13 °C	+25 ... +30 °C	4
+513	B1	test/OOD	Багдад +36°C	Kūhdasht +32°C	Baghdad +36°C	2
+514	B1	test/OOD	Вилья-Аумада +27°C	Teja Wasi +9°C	Villa-Aumada +27°C	2
+515	B1	test/OOD	Текущее время в Далласе:	Current time in Dallas:	Current weather in Dallas:	4
+516	B1	test/OOD	Ас Саффаниях +34°C	Erbil +29°C	As Saffany at +34°C	3
+517	B1	test/OOD	Бафк +37°C	Hasköy +18°C	Buff +37°C	2
+518	B1	test/OOD	Бехшехр +23°C	Najafābād +23°C	Bechehr +23°C	2
+519	B1	test/OOD	Келсо +10°C	Longview +10°C	Kelso +10°C	2
+520	B1	test/OOD	Лейк Стейшен +22°C	Khardah +29°C	Lake Stayshan +22°C	3
+521	B1	test/OOD	Сентрейлия +10°C	Lewis +9°C	Centreline is +10°C.	2
+522	B1	test/OOD	Деминг +25°C	Yamparáez +9°C	Deming is +25°C	2
+523	B1	test/OOD	Долатабад +31°C	Gevaş +14°C	Dolatabad +31°C	2
+524	B1	test/OOD	Кочелла +29°C	Herriman +19°C	Cochella is +29°C	2
+525	B1	test/OOD	Каньон +27°C	K´allpa +10°C	The canyon is +27°C.	2
+526	B1	test/OOD	Глоуб +23°C	Challa Chico +11°C	The globe is +23°C.	2
+527	B1	test/OOD	Ветер: слабый , восточный, скорость 3-7 м/сек	Wind: light breeze , eastern, speed 7-11 km/h	Wind: weak, eastern, speed 3-7 m/s	7
+528	B1	test/OOD	Джошуа Три +22°C	West Point +24°C	Joshua Three +22°C	3
+529	B1	test/OOD	Глендейл +31°C	Jerome +20°C	Glendale is +31°C.	2
+530	B1	test/OOD	Хорайзон Сити +27°C	San Pedro +10°C	The horizon of the City +27°C	3
+531	B1	test/OOD	+34 ... +36 °C	+9 ... +11 °C	+34 ... +36 °C	4
+532	B1	test/OOD	+36 ... +40 °C	+28 ... +30 °C	+36 ... +40 °C	4
+533	B1	test/OOD	Ветер: лёгкий , северный, скорость 1-3 м/сек	Wind: gentle breeze , northern, speed 14-22 km/h	Wind: light, north, speed 1-3 m/s	7
+534	B1	test/OOD	+42 ... +46 °C	+44 ... +46 °C	+42 ... +46 °C	4
+535	B1	test/OOD	Гомер Глен +21°C	Bolpur +29°C	Homer Glen +21°C	3
+536	B1	test/OOD	Дуранго +11°C	Machacamarca 0°C	Durango +11°C	2
+537	B1	test/OOD	+32 ... +36 °C	+33 ... +36 °C	+32 ... +36 °C	4
+538	B1	test/OOD	Луна +13°C	Sapirangui +13°C	The moon is +13°C.	2
+539	B1	test/OOD	Шиллер Парк +21°C	Nalhāti +28°C	Shiller Park +21°C	3
+540	B1	test/OOD	Солнце: Восход Солнца 05:36, Заход Солнца 21:00.	The Sun: Sunrise 05:36, Sunset 21:00.	Sunrise at 5:36, sunset at 21:00.	7
+541	B1	test/OOD	Танк Верде +25°C	Cochabamba +9°C	Tank of the Verde +25°C	3
+542	B1	test/OOD	Империал +29°C	Alpine +19°C	The Empire +29°C	2
+543	B1	test/OOD	Алигударз +21°C	Baqubah +42°C	Aligudarz is +21°C	2
+544	B1	test/OOD	Лас-Крусес +26°C	Huanuni 0°C	Las Cruces is +26°C.	2
+545	B1	test/OOD	+27 ... +32 °C	+12 ... +16 °C	+27 ... +32 °C	4
+546	B1	test/OOD	+29 ... +36 °C	0 ... +7 °C	+29 ... +36 °C	4
+547	B1	test/OOD	+26 ... +31 °C	+25 ... +34 °C	+26 ... +31 °C	4
+548	B1	test/OOD	Фармингтон +21°C	Sucre +8°C	Farmington is +21°C.	2
+549	B1	test/OOD	Флоссмур +22°C	Bangaon +29°C	Flowsmoor +22°C	2
+550	B1	test/OOD	Тозкурмато +35°C	Az Zawr +35°C	Tozkurmato is +35°C	2
+551	B1	test/OOD	+33 ... +39 °C	+18 ... +24 °C	+33 ... +39 °C	4
+552	B1	test/OOD	Крествуд +22°C	Baidyabāti +29°C	The crossroad is +22°C.	2
+553	B1	test/OOD	Дариен +21°C	Pātrasāer +28°C	Darien is +21°C.	2
+554	B1	test/OOD	Относительная влажность воздуха: 10%	Relative humidity: 10-12%	Relative humidity of the air: 10%	4
+555	B1	test/OOD	+25 ... +29 °C	+30 ... +31 °C	+25 ... +29 °C	4
+556	B1	test/OOD	Ветер: умеренный , восточный, скорость 6-9 м/сек	Wind: moderate breeze , southwest, speed 22-25 km/h	Wind: moderate, eastern, speed 6-9 m/s	7
+557	B1	test/OOD	Ветер: слабый , северо-западный, скорость 4-5 м/сек	Wind: fresh breeze , western, speed 29-32 km/h	Wind: weak, northwest, speed 4-5 m/s	7
+558	B1	test/OOD	Ла Джунта +19°C	Colluma +3°C	La Junta is +19°C	3
+559	B1	test/OOD	+22 ... +32 °C	0 ... +6 °C	+22 ... +32 °C	4
+560	B1	test/OOD	+21 ... +32 °C	0 ... +6 °C	+21 ... +32 °C	4
+561	B1	test/OOD	Саффорд +25°C	Irpa Irpa +10°C	Saffford +25°C	2
+562	B1	test/OOD	+32 ... +41 °C	+23 ... +29 °C	+32 ... +41 °C	4
+563	B1	test/OOD	Чуалатин +12°C	Woodburn +12°C	Chulatin +12°C	2
+564	B1	test/OOD	Ветер: слабый , юго-восточный, скорость 3-5 м/сек	Wind: light breeze , northern, speed 7-11 km/h	Wind: weak, southeast, speed 3-5 m/s	7
+565	B1	test/OOD	Шервуд +12°C	Hayesville +12°C	Sherwood +12°C	2
+566	B1	test/OOD	Джабер +27°C	Sūsangerd +46°C	Jaber is +27°C.	2
+567	B1	test/OOD	Солнце: Восход Солнца 05:37, Заход Солнца 21:00.	The Sun: Sunrise 05:37, Sunset 21:00.	Sunrise at 5:37, sunset at 21:00.	7
+568	B1	test/OOD	Ким +19°C	Boyuibe +14°C	Kim +19°C	2
+569	B1	test/OOD	Учаджи +31°C	Qahderījān +23°C	Uchaji +31°C	2
+570	B1	test/OOD	Абданан +28°C	Ābdānān +33°C	Abdan +28°C	2
+571	B1	test/OOD	Ахташ-Овлия +30°C	Malayer +22°C	Ahtash Owl +30°C	2
+572	B1	test/OOD	Дезерт-Хот-Спрингс +23°C	Roy +23°C Washington Terrace +20°C	Desert Hot Springs is at +23°C.	2
+573	B1	test/OOD	Умм-Каср +37°C	Yeşilli +26°C	Umm-Kassr +37°C	2
+574	B1	test/OOD	Орегон +9°C	Lacey +10°C Oregon +8°C	Oregon is +9°C.	2
+575	B1	test/OOD	Сан Джацинто +17°C	Fruitvale +22°C Jackson +12°C	San Jacinto +17°C	3
+576	B1	test/OOD	Машумабад +23°C	Rāmshīr +42°C	Mashumabad +23°C	2
+577	B1	test/OOD	Эс-Самава +38°C	Borujerd +30°C	Es-Samawa +38°C	2
+578	B1	test/OOD	Солнце: Восход Солнца 06:02, Заход Солнца 20:22.	The Sun: Sunrise 06:58, Sunset 17:54.	Sunrise is 06:02, sunset is 20:22.	7
+579	B1	test/OOD	Рио-Ранчо +23°C	Lintaca +8°C	Rio Rancho is +23°C	2
+580	B1	test/OOD	Ветер: слабый , южный, скорость 3-4 м/сек	Wind: light breeze , northwest, speed 7-11 km/h	Wind: weak, south, speed 3-4 m/s	7
+581	B1	test/OOD	Шехреза +28°C	Mosul +28°C	It is +28°C.	2
+582	B1	test/OOD	Берр Ридж +22°C	Bankra +29°C	Burr Ridge +22°C	3
+583	B1	test/OOD	Орегон +12°C	Canby +11°C	Oregon is +12°C.	2
+584	B1	test/OOD	Теколотс +28°C	West Jordan +22°C	Tecolots at +28°C	2
+585	B1	test/OOD	Силвер-Сити +20°C	Pulqui +9°C	Silver City +20°C	2
+586	B1	test/OOD	Наджафабад +28°C	Duruca +28°C	Najafabad +28°C	2
+587	B1	test/OOD	Название населённого пункта: Белен	The name of the city or village: Colchani	The name of the settlement: Belen	4
+588	B1	test/OOD	Блумфилд +20°C	Potosi 0°C	Bloomfield +20°C	2
+589	B1	test/OOD	Солнце: Восход Солнца 05:33, Заход Солнца 19:51.	The Sun: Sunrise 06:14, Sunset 20:31.	Sunrise at 05:33, sunset at 19:51.	7
+590	B1	test/OOD	Солнце: Восход Солнца 06:12, Заход Солнца 20:06.	The Sun: Sunrise 04:57, Sunset 19:32.	Sunrise is at 06:12, sunset is at 20:06.	7
+591	B1	test/OOD	+33 ... +41 °C	+25 ... +31 °C	+33 ... +41 °C	4
+592	B1	test/OOD	Манстер +22°C	Nabadwip +29°C	Manster +22°C	2
+593	B1	test/OOD	Сокорро +27°C	Tarija +9°C	Socorro +27°C	2
+594	B1	test/OOD	Ата-Яб +31°C	Kermanshah +21°C	Atha-Yab +31°C	2
+595	B1	test/OOD	Дюпон +11°C	DuPont +10°C	Dupont is +11°C.	2
+596	B1	test/OOD	Бриджвью +22°C	Baharampur +28°C	Bridgeview is +22°C.	2
+597	B1	test/OOD	Ветер: умеренный , северо-западный, скорость 5-7 м/сек	Wind: moderate breeze , western, speed 22-29 km/h	Wind: moderate , northwest, speed 5-7 m/s	7
+598	B1	test/OOD	Бонита +18°C	Pleasant View +18°C	Bonite is +18°C	2
+599	B1	test/OOD	Ок Лон +22°C	Rishra +29°C	Ok Lon +22°C	3
+600	B1	test/OOD	Элмвуд Парк +22°C	Sonāmukhi +28°C	Elmwood Park +22°C	3
+601	B1	test/OOD	Санти +16°C	Syracuse +24°C	Santa is +16°C.	2
+602	B1	test/OOD	+31 ... +33 °C	+12 ... +16 °C	+31 ... +33 °C	4
+603	B1	test/OOD	+33 ... +36 °C	+32 ... +33 °C	+33 ... +36 °C	4
+604	B1	test/OOD	Алоха +12°C	Sherwood +11°C	Garlic +12°C	2
+605	B1	test/OOD	Альбукерке +24°C	Santa Elena +7°C	Albuquerque is at +24°C.	2
+606	B1	test/OOD	Название населённого пункта: Хани Ек	The name of the city or village: Zakho	Name of the settlement: Hani Ek	5
+607	B1	test/OOD	Хилсайд +21°C	Rāmjībanpur +29°C	Hillside +21°C	2
+608	B1	test/OOD	Ветер: слабый , южный, скорость 3-5 м/сек	Wind: light breeze , northwest, speed 7-11 km/h	Wind: weak, south, speed 3-5 m/s	7
+609	B1	test/OOD	Ветер: тихий , западный, скорость 1-2 м/сек	Wind: fresh breeze , northwest, speed 29-32 km/h	Wind: calm, western, speed 1-2 m/s	7
+610	B1	test/OOD	Солнце: Восход Солнца 06:04, Заход Солнца 20:21.	The Sun: Sunrise 07:04, Sunset 18:02.	Sunrise is 06:04, sunset is 20:21.	7
+611	B1	test/OOD	Нахият Бахар +38°C	Kayabağlar +22°C	Nakhit Bahar +38°C	3
+612	B1	test/OOD	Солнце: Восход Солнца 05:32, Заход Солнца 19:52.	The Sun: Sunrise 06:13, Sunset 20:31.	Sunrise is 05:32, sunset is 19:52.	7
+613	B1	test/OOD	+23 ... +31 °C	-1 ... +9 °C	+23 ... +31 °C	4
+614	B1	test/OOD	+24 ... +26 °C	+8 ... +11 °C	+24 ... +26 °C	4
+615	B1	test/OOD	Ветер: лёгкий , северо-западный, скорость 2-4 м/сек	Wind: fresh breeze , western, speed 25-32 km/h	Wind: light , northwest, speed 2-4 m/s	7
+616	B1	test/OOD	Беллвуд +22°C	Rājshāhi +28°C	Bellwood +22°C	2
+617	B1	test/OOD	Кхонсар +21°C	Ad Darbāsīyah +27°C	Khonsar +21°C	2
+618	B1	test/OOD	Санта-Фе +19°C	Betanzos +3°C	Santa Fe +19°C	2
+619	B1	test/OOD	Хазел Делл +13°C	Vancouver +11°C	Hazel Dell is +13°C	3
+620	B1	test/OOD	Солнце: Восход Солнца 06:10, Заход Солнца 20:08.	The Sun: Sunrise 04:54, Sunset 19:33.	The sun: sunrise at 06:10, sunset at 20:08.	7
+621	B1	test/OOD	Хилсборо +12°C	Wilsonville +11°C	The Hillsborough +12°C	2
+622	B1	test/OOD	Валле Виста +16°C	Blackfoot +21°C	The Vesta Valley +16°C	3
+623	B1	test/OOD	+19 ... +23 °C	+28 ... +29 °C	+19 ... +23 °C	4
+624	B1	test/OOD	Канон-Сити +15°C	Piocera +6°C	Canon City +15°C	2
+625	B1	test/OOD	Сан-Диего +18°C	Burley +18°C	San Diego is +18°C.	2
+626	B1	test/OOD	Солнце: Восход Солнца 06:09, Заход Солнца 20:08.	The Sun: Sunrise 04:53, Sunset 19:33.	Sunrise is 06:09, sunset is 20:08.	7
+627	B1	test/OOD	Шелтон +12°C	Shelton +11°C	Shelton +12°C	2
+628	B1	test/OOD	Ньюпорт +12°C	Silverton +12°C	Newport is +12°C.	2
+629	B1	test/OOD	Джавайн +35°C	Baneh +22°C	Javanese +35°C	2
+630	B1	test/OOD	Зуни +18°C	Betanzos +3°C	Sunny +18°C	2
+631	B1	test/OOD	Баган +34°C	Mezrea +10°C	Bagan is +34°C.	2
+632	B1	test/OOD	+34 ... +37 °C	+32 ... +33 °C	+34 ... +37 °C	4
+633	B1	test/OOD	Кушки Кона +24°C	Delījān +26°C	Pieces of Cone +24°C	3
+634	B1	test/OOD	+20 ... +29 °C	+31 ... +38 °C	+20 ... +29 °C	4
+635	B1	test/OOD	Даунерс Гров +21°C	Bāwāli +29°C	Downers Grove +21°C	3
+636	B1	test/OOD	Меррилвилл +21°C	Bhadreswar +29°C	Merrillville is 21°C.	2
+637	B1	test/OOD	+27 ... +34 °C	+10 ... +14 °C	+27 ... +34 °C	4
+638	B1	test/OOD	Сан Луис +29°C	Holladay +20°C	San Luis +29°C	3
+639	B1	test/OOD	Амарилло +27°C	Samaipata +12°C	Amarillo is +27°C	2
+640	B1	test/OOD	+19 ... +25 °C	+27 ... +31 °C	+19 ... +25 °C	4
+641	B1	test/OOD	+30 ... +34 °C	+44 ... +48 °C	+30 ... +34 °C	4
+642	B1	test/OOD	+32 ... +33 °C	+8 ... +12 °C	+32 ... +33 °C	4
+643	B1	test/OOD	Ветер: слабый , южный, скорость 2-5 м/сек	Wind: gentle breeze , northern, speed 11-18 km/h	Wind: weak, south, speed 2-5 m/s	7
+644	B1	test/OOD	Солнце: Восход Солнца 05:29, Заход Солнца 19:54.	The Sun: Sunrise 06:10, Sunset 20:32.	Sunrise at 05:29, sunset at 19:54.	7
+645	B1	test/OOD	Ветер: слабый , восточный, скорость 2-6 м/сек	Wind: light breeze , eastern, speed 4-11 km/h	Wind: weak, eastern, speed 2-6 m/s	7
+646	B1	test/OOD	Мары +28°C	Qom +28°C	The sea is +28°C.	2
+647	B1	test/OOD	+32 ... +34 °C	+37 ... +40 °C	+32 ... +34 °C	4
+648	B1	test/OOD	+24 ... +28 °C	-2 ... 0 °C	+24 ... +28 °C	4
+649	B1	test/OOD	+38 ... +43 °C	+37 ... +42 °C	+38 ... +43 °C	4
+650	B1	test/OOD	Астория +13°C	Kelso +10°C	The story is +13°C.	2
+651	B1	test/OOD	Кифри +35°C	Al Mishkhāb +42°C	The cipher is +35°C.	2
+652	B1	test/OOD	Докала +34°C	Miqdadiyah +34°C	Docks at +34°C	2
+653	B1	test/OOD	Аз Завр +36°C	Gözpınar +23°C	Az Zavr +36°C	3
+654	B1	test/OOD	Родольфо Санчес Табоада +15°C	Tooele +20°C	Rodolfo Sanchez Taboada +15°C	4
+655	B1	test/OOD	Шипрок +24°C	Monteagudo +12°C	It is +24°C.	2
+656	B1	test/OOD	+28 ... +37 °C	+21 ... +28 °C	+28 ... +37 °C	4
+657	B1	test/OOD	+34 ... +38 °C	+35 ... +37 °C	+34 ... +38 °C	4
+658	B1	test/OOD	Пуэрто-Паломас +26°C	Azurduy +8°C	Puerto Palomas +26°C	2
+659	B1	test/OOD	Империал Бич +18°C	Richfield +18°C	The Imperial Beach +18°C	3
+660	B1	test/OOD	+30 ... +37 °C	+21 ... +28 °C	+30 ... +37 °C	4
+661	B1	test/OOD	Фирузабад +28°C	Şırnak +19°C Sharya Old +27°C	Firuzabad +28°C	2
+662	B1	test/OOD	+32 ... +34 °C	+14 ... +18 °C	+32 ... +34 °C	4
+663	B1	test/OOD	Браунфилд +26°C	Katarillos +12°C	Brownfield +26°C	2
+664	B1	test/OOD	Бани +22°C	Deh-e Qāẕī +30°C	Bath +22°C	2
+665	B1	test/OOD	Ветер: умеренный , северо-восточный, скорость 5-7 м/сек	Wind: moderate breeze , southwest, speed 18-22 km/h	Wind: moderate , northeast, speed 5-7 m/s	7
+666	B1	test/OOD	Оро Вэлли +25°C	Sanjas +9°C	The Valley of the Orioles +25°C	3
+667	B1	test/OOD	Юкка Вэлли +20°C	Logan +19°C Tremonton +20°C	Yucca Valley +20°C	3
+668	B1	test/OOD	Обе +19°C	Takab +18°C	Both are +19°C.	2
+669	B1	test/OOD	Нейриз +28°C	Tell Leilan +27°C	Neyris is +28°C.	2
+670	B1	test/OOD	Инджиль +27°C	Shoshtar +34°C	Injeel is +27°C.	2
+671	B1	test/OOD	Хоббс +27°C	Mizque +9°C	Hobbs is +27°C.	2
+672	B1	test/OOD	Ветер: сильный , восточный, скорость 10-12 м/сек	Wind: gentle breeze , southwest, speed 14-22 km/h	Wind: strong, eastern, speed 10-12 m/s	7
+673	B1	test/OOD	Шобех Нафт +31°C	Acırlı +22°C	Shobeh Naft +31°C	3
+674	B1	test/OOD	Сафва +33°C	Nāḩiyat Hīrān +25°C	Saffva +33°C	2
+675	B1	test/OOD	Текущее время в Авателе:	Current time in Kutiyāna:	Current time in Awetel:	4
+676	B1	test/OOD	Шуштар +38°C	Şemdinli +15°C	Shushar +38°C	2
+677	B1	test/OOD	Клиф +21°C	Salitre +7°C	The cliff is +21°C.	2
+678	B1	test/OOD	Гудиер +30°C	Brigham City +19°C	Goodyear +30°C	2
+679	B1	test/OOD	+21 ... +29 °C	+6 ... +13 °C	+21 ... +29 °C	4
+680	B1	test/OOD	Карук +22°C	Bijar +18°C Saveh +28°C	Carruth +22°C	2
+681	B1	test/OOD	Алештар +21°C	Nūrābād +28°C	Alastair +21°C	2
+682	B1	test/OOD	Абадан +38°C	Kindirip +22°C	Abadan is at +38°C.	2
+683	B1	test/OOD	Линкольнвуд +22°C	Durgapur +29°C	Lincolnwood is 22°C.	2
+684	B1	test/OOD	Ветер: слабый , южный, скорость 3-5 м/сек	Wind: light breeze , southeast, speed 4-11 km/h	Wind: weak, south, speed 3-5 m/s	7
+685	B1	test/OOD	Эль-Ахмади +37°C	Savur +23°C	Al-Ahmadi +37°C	2
+686	B1	test/OOD	Солнце: Восход Солнца 05:58, Заход Солнца 20:24.	The Sun: Sunrise 06:14, Sunset 20:28.	Sunrise at 05:58, sunset at 20:24.	7
+687	B1	test/OOD	Халабджа +30°C	Kahrīz +30°C	Khalabja is +30°C	2
+688	B1	test/OOD	+27 ... +34 °C	+21 ... +28 °C	+27 ... +34 °C	4
+689	B1	test/OOD	+33 ... +38 °C	+37 ... +43 °C	+33 ... +38 °C	4
+690	B1	test/OOD	Краун Пойнт +21°C	Singur +29°C	Crown Point is +21°C.	3
+691	B1	test/OOD	Хаммонд +22°C	Bagulā +28°C	Hammond +22°C	2
+692	B1	test/OOD	Фирюза +21°C	Khomeyn +21°C	Firuys +21°C	2
+693	B1	test/OOD	Стиджер +21°C	Hugli +29°C	Stiger is +21°C.	2
+694	B1	test/OOD	Солнце: Восход Солнца 06:26, Заход Солнца 20:36.	The Sun: Sunrise 04:52, Sunset 19:01.	Sunrise at 06:26, sunset at 20:36.	7
+695	B1	test/OOD	Асау +25°C	Palitana +30°C	Asau +25°C	2
+696	B1	test/OOD	Солнце: Восход Солнца 05:40, Заход Солнца 19:48.	The Sun: Sunrise 06:07, Sunset 20:58.	Sunrise is 05:40, sunset is 19:48.	7
+697	B1	test/OOD	Солнце: Восход Солнца 05:42, Заход Солнца 19:47.	The Sun: Sunrise 06:10, Sunset 20:57.	Sunrise at 5:42, sunset at 19:47.	7
+698	B1	test/OOD	Хазел Крест +21°C	Kesabpur +29°C	Hazel Cross +21°C	3
+699	B1	test/OOD	Солнце: Восход Солнца 06:27, Заход Солнца 20:35.	The Sun: Sunrise 04:53, Sunset 19:00.	Sunrise is 6:27, sunset is 20:35.	7
+700	B1	test/OOD	+32 ... +33 °C	+38 ... +39 °C	+32 ... +33 °C	4
+701	B1	test/OOD	Эвергрин Парк +22°C	Barrackpore +30°C	Evergreen Park +22°C	3
+702	B1	test/OOD	+27 ... +32 °C	+28 ... +37 °C	+27 ... +32 °C	4
+703	B1	test/OOD	Семнан +28°C	Nazarabad +24°C	Seed +28°C	2
+704	B1	test/OOD	Солнце: Восход Солнца 06:04, Заход Солнца 20:21.	The Sun: Sunrise 06:58, Sunset 17:55.	Sunrise is 06:04, sunset is 20:21.	7
+705	B1	test/OOD	Норридж +21°C	Bāruipur +29°C	Norridge +21°C	2
+706	B1	test/OOD	Редлендс +21°C	Alisar +7°C Azul Kjocha +8°C	Redlands at +21°C	2
+707	B1	test/OOD	Киртленд +21°C	Santa Elena +7°C	Kirtland +21°C	2
+708	B1	test/OOD	день с 12:01 до 18:00	morning from 06:01 to 12:00	day from 12:01 to 18:00	5
+709	B1	test/OOD	+20 ... +29 °C	+4 ... +10 °C	+20 ... +29 °C	4
+710	B1	test/OOD	Фамаст +22°C	Hindiyah +41°C	Famous +22°C	2
+711	B1	test/OOD	Пуэбло +18°C	Corral Viejo +11°C	It's only 18°C.	2
+712	B1	test/OOD	Адраскан +24°C	Halabja +24°C	Adrascan +24°C	2
+713	B1	test/OOD	Геспер +14°C	San Francisco +6°C	Hesper +14°C	2
+714	B1	test/OOD	Шоу Лоу +16°C	Piocera +6°C	Show Low +16°C	3
+715	B1	test/OOD	Вудридж +21°C	Siuri +29°C	Woodridge is +21°C.	2
+716	B1	test/OOD	+30 ... +34 °C	+30 ... +37 °C	+30 ... +34 °C	4
+717	B1	test/OOD	Аль-Хая +37°C	Al-Hay +44°C	Al-Hayya +37°C	2
+718	B1	test/OOD	+21 ... +30 °C	+7 ... +12 °C	+21 ... +30 °C	4
+719	B1	test/OOD	Орчардс +12°C	Felida +12°C	Orchards at +12°C	2
+720	B1	test/OOD	Сьюдад-Хуарес +27°C	Presto +8°C	Soudad-Houares +27°C	2
+721	B1	test/OOD	Солнце: Восход Солнца 05:39, Заход Солнца 19:49.	The Sun: Sunrise 06:06, Sunset 20:59.	Sunrise at 5:39, sunset at 19:49.	7
+722	B1	test/OOD	Эль-Фао +38°C	Gerdzhyush +23°C	El Fao is +38°C	2
+723	B1	test/OOD	Саммит +22°C	Garui +29°C	The summit is +22°C.	2
+724	B1	test/OOD	Карлсбад +29°C	Padilla +8°C	Carlsbad +29°C	2
+725	B1	test/OOD	Байрамалы +28°C	Ahvaz +34°C Paynjuwayn +22°C	Bayramal +28°C	2
+726	B1	test/OOD	+28 ... +35 °C	+2 ... +9 °C	+28 ... +35 °C	4
+727	B1	test/OOD	Чехалис +10°C	Bend +10°C Coos Bay +10°C	Chehalis +10°C	2
+728	B1	test/OOD	+28 ... +33 °C	+1 ... +7 °C	+28 ... +33 °C	4
+729	B1	test/OOD	+22 ... +32 °C	-1 ... +5 °C	+22 ... +32 °C	4
+730	B1	test/OOD	Шинданд +28°C	Sūsangerd +35°C	Shindand +28°C	2
+731	B1	test/OOD	Порталс +27°C	Potolo +5°C	The portals are +27°C.	2
+732	B1	test/OOD	Хорремшехр +38°C	Akarsu +24°C	Horremshekhr +38°C	2
+733	B1	test/OOD	+31 ... +34 °C	+14 ... +18 °C	+31 ... +34 °C	4
+734	B1	test/OOD	Шираз +27°C	Silopi +27°C	The width is +27°C.	2
+735	B1	test/OOD	Ветер: умеренный , северо-восточный, скорость 7-8 м/сек	Wind: moderate breeze , southwest, speed 18-25 km/h	Wind: moderate, northeast, speed 7-8 m/s	7
+736	B1	test/OOD	Юниверсити Парк +22°C	Hālīsahar +29°C	College Park +22°C	3
+737	B1	test/OOD	Ветер: умеренный , западный, скорость 5-6 м/сек	Wind: light breeze , southern, speed 4-11 km/h	Wind: moderate, western, speed 5-6 m/s	7
+738	B1	test/OOD	Текущее время в Корралесе:	Current time in Camargo:	Current time in Corrales:	4
+739	B1	test/OOD	Ветер: тихий , восточный, скорость 0-2 м/сек	Wind: gentle breeze , northern, speed 14-18 km/h	Wind: calm, east, speed 0-2 m/s	7
+740	B1	test/OOD	Элмхерст +21°C	Amtala +29°C	Elmhurst +21°C	2
+741	B1	test/OOD	Гленвуд +21°C	Santipur +29°C	Glenwood is 21°C.	2
+742	B1	test/OOD	Аб-э Камари +25°C	Al-Hay +35°C Alvand +16°C	Ab-e Kamari is +25°C	3
+743	B1	test/OOD	+28 ... +34 °C	+9 ... +14 °C	+28 ... +34 °C	4
+744	B1	test/OOD	Ветер: слабый , северо-восточный, скорость 3-4 м/сек	Wind: light breeze , northeast, speed 4-11 km/h	Wind: weak, northeast, speed 3-4 m/s	7
+745	B1	test/OOD	Чикаго +22°C	Parbatipur +29°C	Chicago is +22°C.	2
+746	B1	test/OOD	Гарнет +23°C	Clearfield +23°C	Garnet is +23°C.	2
+747	B1	test/OOD	Ветер: лёгкий , восточный, скорость 2-4 м/сек	Wind: light air , eastern, speed 4-7 km/h	Wind: light , eastern, speed 2-4 m/s	7
+748	B1	test/OOD	Ветер: умеренный , восточный, скорость 5-6 м/сек	Wind: light breeze , southern, speed 7-11 km/h	Wind: moderate, eastern, speed 5-6 m/s	7
+749	B1	test/OOD	Ветер: слабый , южный, скорость 3-4 м/сек	Wind: gentle breeze , southwest, speed 11-25 km/h	Wind: weak, south, speed 3-4 m/s	7
+750	B1	test/OOD	+28 ... +37 °C	+20 ... +26 °C	+28 ... +37 °C	4
+751	B1	test/OOD	Бузмейин +29°C	Qohord-e Bālā +19°C	Bozeman +29°C	2
+752	B1	test/OOD	Насирия +38°C	Aghajari +42°C	The pressure is +38°C.	2
+753	B1	test/OOD	Коронадо +18°C	Paul +18°C	Coronado is +18°C.	2
+754	B1	test/OOD	Маркхам +22°C	Rāmchandrapur +29°C	The markham +22°C	2
+755	B1	test/OOD	Боджнурд +22°C	Aznā +22°C	Bojndur +22°C	2
+756	B1	test/OOD	Франкфорт +22°C	Sodpur +29°C	Frankfurt +22°C	2
+757	B1	test/OOD	+33 ... +35 °C	+6 ... +10 °C	+33 ... +35 °C	4
+758	B1	test/OOD	Погода и метеоусловия в понедельник 11 Июль в Далласе	Weather and meteo conditions on Monday 11 July in Dallas	Weather and weather in Dallas on Monday , July 11 .	9
+759	B1	test/OOD	Погода на карте	Kadi +34°C weather on the map	The weather on the map	3
+760	B1	test/OOD	Название населённого пункта: Мехран	The name of the city or village: Amarah	Name of the settlement: Mehran	4
+761	B1	test/OOD	Хилла +38°C	Garchīā +31°C	The hill is +38°C.	2
+762	B1	test/OOD	+25 ... +31 °C	+29 ... +35 °C	+25 ... +31 °C	4
+763	B1	test/OOD	Эль-Фаллуджа +36°C	Harsīn +29°C	El Falluja +36°C	2
+764	B1	test/OOD	Масджид-Солейман +35°C	Al Qāmishlī +27°C	Masjid-Sulayman +35°C	2
+765	B1	test/OOD	Эд-Дивания +37°C	Diwaniyah +43°C	Ed-Divani at +37°C	2
+766	B1	test/OOD	+28 ... +32 °C	+19 ... +22 °C	+28 ... +32 °C	4
+767	B1	test/OOD	Ветер: умеренный , восточный, скорость 6-7 м/сек	Wind: gentle breeze , southern, speed 11-14 km/h	Wind: moderate, eastern, speed 6-7 m/s	7
+768	B1	test/OOD	Эспаньола +18°C	Las Carreras +10°C	Spanishola +18°C	2
+769	B1	test/OOD	+32 ... +33 °C	+36 ... +37 °C	+32 ... +33 °C	4
+770	B1	test/OOD	+36 ... +40 °C	+21 ... +23 °C	+36 ... +40 °C	4
+771	B1	test/OOD	Лагранж +21°C	Haora +30°C	The Lagrange is +21°C.	2
+772	B1	test/OOD	Джахра +37°C	Silvan +23°C	Jahra is +37°C.	2
+773	B1	test/OOD	Фабенс +28°C	Humahuaca +2°C	Fabbens is +28°C.	2
+774	B1	test/OOD	+24 ... +30 °C	+20 ... +21 °C	+24 ... +30 °C	4
+775	B1	test/OOD	Солнце: Восход Солнца 06:11, Заход Солнца 20:07.	The Sun: Sunrise 04:56, Sunset 19:32.	Sunrise is at 06:11, sunset is at 20:07.	7
+776	B1	test/OOD	Марикопа +31°C	Ammon +20°C Redlands +21°C	Maricopa +31°C	2
+777	B1	test/OOD	+33 ... +41 °C	+26 ... +31 °C	+33 ... +41 °C	4
+778	B1	test/OOD	Лос-Аламос +17°C	San Francisco +6°C	Los Alamos +17°C	2
+779	B1	test/OOD	Уэстмонт +21°C	Narail +29°C	Westmont is +21°C.	2
+780	B1	test/OOD	Рехнан +30°C	Yolbaşı +22°C	Red wine +30°C	2
+781	B1	test/OOD	+28 ... +35 °C	+11 ... +15 °C	+28 ... +35 °C	4
+782	B1	test/OOD	Апачи +18°C	La Cueva +9°C	The Apache is +18°C.	2
+783	B1	test/OOD	Салмон Крик +12°C	Troutdale +12°C	Salmon Creek +12°C	3
+784	B1	test/OOD	Ветер: умеренный , северо-западный, скорость 6-9 м/сек	Wind: moderate breeze , western, speed 18-22 km/h	Wind: moderate, northwest, speed 6-9 m/s	7
+785	B1	test/OOD	Каталина +23°C	Colchani +4°C	Catalina +23°C	2
+786	B1	test/OOD	Туркменистан +28°C	Vasīān +21°C	Turkmenistan +28°C	2
+787	B1	test/OOD	Солнце: Восход Солнца 06:03, Заход Солнца 20:21.	The Sun: Sunrise 06:58, Sunset 17:54.	Sunrise is 06:03, sunset is 20:21.	7
+788	B1	test/OOD	Йезд +35°C	Gürpınar +12°C	The journey is +35°C.	2
+789	B1	test/OOD	+27 ... +31 °C	+31 ... +38 °C	+27 ... +31 °C	4
+790	B1	test/OOD	Бушир +33°C	Uzungeçit +17°C	Bushy +33°C	2
+791	B1	test/OOD	Умм ас Сахик +33°C	Kızıltepe +27°C	Umm as Sahik +33°C	4
+792	B1	test/OOD	Ветер: умеренный , северо-западный, скорость 5-8 м/сек	Wind: fresh breeze , western, speed 32-36 km/h	Wind: moderate, northwest, speed 5-8 m/s	7
+793	B1	test/OOD	Фэрвью +12°C	Gresham +11°C	Fairy +12°C	2
+794	B1	test/OOD	Эскондидо +16°C	Arbon +17°C	Escondido is +16°C.	2
+795	B1	test/OOD	Тринидад +16°C	Aiquile +11°C	Trinidad and Tobago +16°C	2
+796	B1	test/OOD	Ветер: тихий , северо-восточный, скорость 1-2 м/сек	Wind: light breeze , eastern, speed 4-11 km/h	Wind: calm, northeast, speed 1-2 m/s	7
+797	B1	test/OOD	+34 ... +37 °C	+28 ... +32 °C	+34 ... +37 °C	4
+798	B1	test/OOD	Большевик +30°C	Sonqor +20°C	The Bolsheviks +30°C	2
+799	B1	test/OOD	Левелленд +27°C	K´allpa +10°C	This is Levelland +27°C.	2
+800	B1	test/OOD	Флагстафф +15°C	Punata +8°C	Flagstaff is +15°C.	2
+801	B1	test/OOD	Масджид-Солейман +35°C	Miqdadiyah +42°C SarPol-e-Zahab +37°C	Masjid-Sulayman +35°C	2
+802	B1	test/OOD	Васиан +28°C	Um Qasr +43°C	Vassian +28°C	2
+803	B1	test/OOD	Франкфорт сквер +22°C	Titāgarh +29°C	Frankfurt Square +22°C	3
+804	B1	test/OOD	Ветер: свежий , восточный, скорость 8-9 м/сек	Wind: gentle breeze , southwest, speed 11-14 km/h	Wind: fresh, eastern, speed 8-9 m/s	7
+805	B1	test/OOD	Блумфилд +20°C	Yotala +8°C	Bloomfield +20°C	2
+806	B1	test/OOD	Солнце: Восход Солнца 06:04, Заход Солнца 20:21.	The Sun: Sunrise 07:04, Sunset 18:01.	Sunrise is 06:04, sunset is 20:21.	7
+807	B1	test/OOD	Кангавар +26°C	Kermanshah +30°C	Kangaroo +26°C	2
+808	B1	test/OOD	Деминг +25°C	Presto +8°C	Deming is +25°C	2
+809	B1	test/OOD	Кортес +17°C	Maragua +5°C	Courtes at +17°C	2
+810	B1	test/OOD	Артижа +28°C	Villa Serrano +9°C	Artichoke is +28°C.	2
+811	B1	test/OOD	Ветер: умеренный , западный, скорость 7-8 м/сек	Wind: light breeze , southeast, speed 7-11 km/h	Wind: moderate, western, speed 7-8 m/s	7
+812	B1	test/OOD	+26 ... +31 °C	+25 ... +37 °C	+26 ... +31 °C	4
+813	B1	test/OOD	Мантено +21°C	Tāki +29°C	Manto is +21°C.	2
+814	B1	test/OOD	Мекка +30°C	Salt Lake +22°C	Mecca is +30°C	2
+815	B1	test/OOD	Ветер: слабый , восточный, скорость 3-6 м/сек	Wind: gentle breeze , northeast, speed 14-18 km/h	Wind: weak, eastern, speed 3-6 m/s	7
+816	B1	test/OOD	Ветер: слабый , восточный, скорость 3-5 м/сек	Wind: light air , eastern, speed 4-7 km/h	Wind: weak, eastern, speed 3-5 m/s	7
+817	B1	test/OOD	Линкольн +12°C	Keizer +12°C	Lincoln is +12°C.	2
+818	B1	test/OOD	+25 ... +28 °C	-1 ... +1 °C	+25 ... +28 °C	4
+819	B1	test/OOD	+21 ... +23 °C	+6 ... +10 °C	+21 ... +23 °C	4
+820	B1	test/OOD	Алеле +27°C	Rādhanpur +34°C	Aleluia +27°C	2
+821	B1	test/OOD	Ловингтон +27°C	General Enrique Mosconi +11°C	Lovington is 27°C.	2
+822	B1	test/OOD	Солнце: Восход Солнца 05:39, Заход Солнца 19:48.	The Sun: Sunrise 06:07, Sunset 20:59.	Sunrise at 5:39, sunset at 19:48.	7
+823	B1	test/OOD	Таба Сити +23°C	Katarillos +12°C	Toba City is +23°C	3
+824	B1	test/OOD	Мокена +21°C	Gurdaha +28°C	Mock is +21°C.	2
+825	B1	test/OOD	Амарилло +27°C	Chijmuri +9°C	Amarillo is +27°C	2
+826	B1	test/OOD	Тарут +33°C	Al Qaşr +29°C	The tarot is +33°C.	2
+827	B1	test/OOD	Текате +15°C	Summit Park +14°C	It's going to be +15°C.	2
+828	B1	test/OOD	+30 ... +40 °C	+14 ... +17 °C	+30 ... +40 °C	4
+829	B1	test/OOD	+21 ... +26 °C	-3 ... -2 °C	+21 ... +26 °C	4
+830	B1	test/OOD	Хорремабад +28°C	Aş Şuwayrah +43°C Delfan +28°C	Horemabad +28°C	2
+831	B1	test/OOD	Лос-Альгодонес +29°C	Cottonwood Heights +19°C	Los Algodones +29°C	2
+832	B1	test/OOD	Ветер: слабый , северный, скорость 3-4 м/сек	Wind: light breeze , southern, speed 4-11 km/h	Wind: weak, northern, speed 3-4 m/s	7
+833	B1	test/OOD	Уошугал +12°C	Mill Plain +12°C	It was +12°C.	2
+834	B1	test/OOD	Калипатрия +28°C	Oquirrh +21°C	Calipatria is +28°C.	2
+835	B1	test/OOD	Хикори Хилс +22°C	Badūria +28°C	Hickory Hills +22°C	3
+836	B1	test/OOD	Вейл +25°C	Moya Pampa +8°C	Whale is +25°C.	2
+837	B1	test/OOD	Солнце: Восход Солнца 06:11, Заход Солнца 20:07.	The Sun: Sunrise 04:55, Sunset 19:32.	Sunrise is at 06:11, sunset is at 20:07.	7
+838	B1	test/OOD	Хемет +16°C	Grand Junction +22°C	Hemeth +16°C	2
+839	B1	test/OOD	Беги-Сакар +31°C	Qorveh +18°C Dehlorān +32°C	Begi-Sakar +31°C	2
+840	B1	test/OOD	Грантс +19°C	Lintaca +8°C	Grants are +19°C.	2
+841	B1	test/OOD	Алпайн +15°C	Woods Cross +21°C	Alpine +15°C	2
+842	B1	test/OOD	Дех-э Кази +24°C	Baraniferho +24°C	Deeh-e Kazi is at +24°C.	3
+843	B1	test/OOD	Ардакан +36°C	Beşiri +24°C	Ardacan +36°C	2
+844	B1	test/OOD	Аламоса +9°C	Huajlaya +9°C	The Alamo +9°C	2
+845	B1	test/OOD	Хобарт +22°C	Bārāsat +29°C	Hobart is +22°C.	2
+846	B1	test/OOD	Тарут +33°C	Al Hasakah +28°C	The tarot is +33°C.	2
+847	B1	test/OOD	Гонбад-э-Габус +27°C	Pāveh +22°C	Gonbad-e-Gabus +27°C	2
+848	B1	test/OOD	Гормач +24°C	Saqqez +17°C	Grill is +24°C.	2
+849	B1	test/OOD	+24 ... +31 °C	+22 ... +31 °C	+24 ... +31 °C	4
+850	B1	test/OOD	Солнце: Восход Солнца 05:23, Заход Солнца 20:27.	The Sun: Sunrise 04:55, Sunset 18:26.	Sunrise is 5:23, sunset is 20:27.	7
+851	B1	test/OOD	Ветер: слабый , юго-восточный, скорость 4-5 м/сек	Wind: light breeze , northwest, speed 4-11 km/h	Wind: weak, southeast, speed 4-5 m/s	7
+852	B1	test/OOD	Фарах +33°C	Kifrī +33°C	Farage +33°C	2
+853	B1	test/OOD	+42 ... +46 °C	+43 ... +45 °C	+42 ... +46 °C	4
+854	B1	test/OOD	Относительная влажность воздуха: 9%	Relative humidity: 6-8%	Relative humidity of the air: 9%	4
+855	B1	test/OOD	Сидар Лейк +21°C	Tarakeswar +29°C	Cedar Lake is +21°C	3
+856	B1	test/OOD	Пуэбло +18°C	Mojocoya +11°C	It's only 18°C.	2
+857	B1	test/OOD	Хамадан +23°C	Deh-e Zarī +35°C	Hamadan +23°C	2
+858	B1	test/OOD	Ветер: лёгкий , северо-восточный, скорость 2-4 м/сек	Wind: light breeze , northeast, speed 7-11 km/h	Wind: light , northeast, speed 2-4 m/s	7
+859	B1	test/OOD	Пеория +30°C	Twin Falls +19°C	The peoria is +30°C.	2
+860	B1	test/OOD	+29 ... +35 °C	+2 ... +6 °C	+29 ... +35 °C	4
+861	B1	test/OOD	Бостония +16°C	Springville +19°C	Boston is +16°C.	2
+862	B1	test/OOD	+33 ... +36 °C	+10 ... +12 °C	+33 ... +36 °C	4
+863	B1	test/OOD	+25 ... +32 °C	+21 ... +29 °C	+25 ... +32 °C	4
+864	B1	test/OOD	Бард +27°C	Huata +8°C	The bar is +27°C.	2
+865	B1	test/OOD	Ветер: слабый , юго-западный, скорость 3-5 м/сек	Wind: gentle breeze , northern, speed 7-18 km/h	Wind: weak, southwest, speed 3-5 m/s	7
+866	B1	test/OOD	+29 ... +35 °C	+25 ... +30 °C	+29 ... +35 °C	4
+867	B1	test/OOD	Артижа +28°C	Pocpo +6°C	Artichoke is +28°C.	2
+868	B1	test/OOD	Ветер: слабый , восточный, скорость 3-6 м/сек	Wind: light breeze , eastern, speed 7-11 km/h	Wind: weak, eastern, speed 3-6 m/s	7
+869	B1	test/OOD	Розуэлл +27°C	Culpina +7°C	Roswell is 27°C.	2
+870	B1	test/OOD	Седона +21°C	Tapa Tapa +10°C	It 's a sedation . +21°C .	2
+871	B1	test/OOD	Чапарел +27°C	Villamontes +14°C	The chaparel is +27°C.	2
+872	B1	test/OOD	Карнабад +22°C	Mandalī +34°C	Karnataka +22°C	2
+873	B1	test/OOD	Леон +27°C	Paddhari +31°C	León +27°C	2
+874	B1	test/OOD	Тафуна +27°C	Vīsāvadar +28°C	Tafun +27°C	2
+875	B1	test/OOD	+29 ... +37 °C	+2 ... +7 °C	+29 ... +37 °C	4
+876	B1	test/OOD	Солнце: Восход Солнца 05:29, Заход Солнца 20:23.	The Sun: Sunrise 04:59, Sunset 18:25.	Sunrise is 5:29, sunset is 20:23.	7
+877	B1	test/OOD	Уэстерн Спрингс +21°C	Gobindapur +29°C	Western Springs is 21°C.	3
+878	B1	test/OOD	+29 ... +36 °C	+3 ... +8 °C	+29 ... +36 °C	4
+879	B1	test/OOD	Солнце: Восход Солнца 06:12, Заход Солнца 20:07.	The Sun: Sunrise 04:56, Sunset 19:32.	Sunrise is at 06:12, sunset is at 20:07.	7
+880	B1	test/OOD	Ветер: умеренный , северо-восточный, скорость 7-8 м/сек	Wind: moderate breeze , southwest, speed 25-29 km/h	Wind: moderate, northeast, speed 7-8 m/s	7
+881	B1	test/OOD	Рамона +15°C	Heber +15°C	Ramona +15°C	2
+882	B1	test/OOD	Название населённого пункта: Ленсинг	The name of the city or village: Krishnanagar	The name of the settlement: Lensing	4
+883	B1	test/OOD	Плейнвью +26°C	Juchuy Vilaque +11°C	Plainview is +26°C.	2
+884	B1	test/OOD	+31 ... +34 °C	+41 ... +45 °C	+31 ... +34 °C	4
+885	B1	test/OOD	+28 ... +29 °C	+27 ... +30 °C	+28 ... +29 °C	4
+886	B1	test/OOD	Ербент +32°C	Rāmhormoz +32°C	Erbent +32°C	2
+887	B1	test/OOD	+22 ... +27 °C	-1 ... +1 °C	+22 ... +27 °C	4
+888	B1	test/OOD	+28 ... +35 °C	+11 ... +13 °C	+28 ... +35 °C	4
+889	B1	test/OOD	Ветер: слабый , западный, скорость 4-6 м/сек	Wind: light breeze , northwest, speed 7-11 km/h	Wind: weak, western, speed 4-6 m/s	7
+890	B1	test/OOD	Палм-Дезерт +26°C	Park City +14°C	The Palm Desert +26°C	2
+891	B1	test/OOD	Кахриз +24°C	As Samawah +41°C	Kahriz +24°C	2
+892	B1	test/OOD	+38 ... +41 °C	+27 ... +28 °C	+38 ... +41 °C	4
+893	B1	test/OOD	Солнце: Восход Солнца 05:58, Заход Солнца 20:24.	The Sun: Sunrise 06:15, Sunset 20:28.	Sunrise at 05:58, sunset at 20:24.	7
+894	B1	test/OOD	Боруджен +22°C	Dargeçit +24°C	Bourgogne +22°C	2
+895	B1	test/OOD	+28 ... +34 °C	+24 ... +31 °C	+28 ... +34 °C	4
+896	B1	test/OOD	Солнце: Восход Солнца 05:28, Заход Солнца 20:24.	The Sun: Sunrise 04:58, Sunset 18:26.	Sunrise is 5:28, sunset is 20:24.	7
+897	B1	test/OOD	Эль Сентро +28°C	Kearns +22°C	El Centro is +28°C	3
+898	B1	test/OOD	+21 ... +26 °C	+8 ... +10 °C	+21 ... +26 °C	4
+899	B1	test/OOD	Фалаваржан +28°C	Hizan +18°C	Fallawarjan is +28°C	2
+900	B1	test/OOD	+30 ... +35 °C	+24 ... +30 °C	+30 ... +35 °C	4
+901	B1	test/OOD	Лайонс +21°C	Dumjor +29°C	Lions +21°C	2
+902	B1	test/OOD	Милифауна +27°C	Bhuj +30°C Sāyla +32°C	Mylifauna is +27°C.	2
+903	B1	test/OOD	Ветер: тихий , северный, скорость 0-2 м/сек	Wind: gentle breeze , southeast, speed 7-18 km/h	Wind: calm , northern, speed 0-2 m/s	7
+904	B1	test/OOD	Макминнвилл +12°C	Independence +12°C	McMinnville is +12°C.	2
+905	B1	test/OOD	Навахо +16°C	Poopó +1°C	The Navajo +16°C	2
+906	B1	test/OOD	Сок Виллидж +21°C	Pandua +29°C	The Village Juice +21°C	3
+907	B1	test/OOD	Карлсбад +18°C	Hailey +13°C	Carlsbad +18°C	2
+908	B1	test/OOD	Сусенгерд +38°C	Rāwandūz +22°C	Susengard is +38°C.	2
+909	B1	test/OOD	+21 ... +26 °C	+5 ... +7 °C	+21 ... +26 °C	4
+910	B1	test/OOD	Ветер: умеренный , восточный, скорость 4-7 м/сек	Wind: light air , northern, speed 4-7 km/h	Wind: moderate, eastern, speed 4-7 m/s	7
+911	B1	test/OOD	Дегаль +32°C	Malārd +26°C	Degalling at +32°C	2
+912	B1	test/OOD	Афак +38°C	Az Zubayr +43°C	Afak is +38°C.	2
+913	B1	test/OOD	+20 ... +29 °C	+6 ... +14 °C	+20 ... +29 °C	4
+914	B1	test/OOD	Бомонт +16°C	Rifle +17°C	Beaumont is +16°C.	2
+915	B1	test/OOD	+22 ... +25 °C	-3 ... -1 °C	+22 ... +25 °C	4
+916	B1	test/OOD	+22 ... +32 °C	-2 ... +4 °C	+22 ... +32 °C	4
+917	B1	test/OOD	Ветер: умеренный , западный, скорость 5-6 м/сек	Wind: fresh breeze , western, speed 32-36 km/h	Wind: moderate, western, speed 5-6 m/s	7
+918	B1	test/OOD	Ат Туби +33°C	Korkut +19°C	At Tubi +33°C	3
+919	B1	test/OOD	Плейнвью +26°C	Quilla Orko +11°C	Plainview is +26°C.	2
+920	B1	test/OOD	Лейк-Хавасу +30°C	Saratoga Springs +23°C	Lake Havasu is +30°C	2
+921	B1	test/OOD	Флоренс +30°C	Tapa Tapa +10°C	Florence is +30°C.	2
+922	B1	test/OOD	Омидийе +38°C	Pervari +15°C	It is +38°C.	2
+923	B1	test/OOD	Нурали +26°C	Mehrān +44°C	Nurali +26°C	2
+924	B1	test/OOD	Текущее время в Берналильо:	Current time in Shush:	The current time in Bernalillo:	4
+925	B1	test/OOD	+28 ... +35 °C	-1 ... +5 °C	+28 ... +35 °C	4
+926	B1	test/OOD	Лайл +21°C	Dubrājpur +28°C	Lyle is +21°C.	2
+927	B1	test/OOD	Грин +12°C	Redmond +11°C	The green +12°C	2
+928	B1	test/OOD	Солнце: Восход Солнца 06:05, Заход Солнца 20:21.	The Sun: Sunrise 07:04, Sunset 18:02.	Sunrise is 06:05, sunset is 20:21.	7
+929	B1	test/OOD	+31 ... +33 °C	+30 ... +31 °C	+31 ... +33 °C	4
+930	B1	test/OOD	+29 ... +35 °C	+12 ... +17 °C	+29 ... +35 °C	4
+931	B1	test/OOD	Гэллап +18°C	Tarija +9°C	Gallup is +18°C	2
+932	B1	test/OOD	Бивертон +13°C	Forest Grove +11°C	Beaverton is +13°C.	2
+933	B1	test/OOD	Феникс +31°C	Rexburg +19°C	Phoenix is 31°C.	2
+934	B1	test/OOD	Лейси +11°C	Olympia +11°C	It 's +11°C .	2
+935	B1	test/OOD	Гхорайан +28°C	Ābdānān +28°C Kahrīz +22°C	Ghorayan +28°C	2
+936	B1	test/OOD	Сан-Фелипе +29°C	American Fork +20°C	San Felipe +29°C	2
+937	B1	test/OOD	Вудленд Парк +12°C	Mairana +12°C	Woodland Park is +12°C	3
+938	B1	test/OOD	+28 ... +33 °C	+31 ... +36 °C	+28 ... +33 °C	4
+939	B1	test/OOD	Имени Молотова +29°C	Varpol +22°C Delfan +18°C	The names of Molotov +29°C	3
+940	B1	test/OOD	Ветер: лёгкий , северный, скорость 1-4 м/сек	Wind: gentle breeze , northern, speed 11-18 km/h	Wind: light, north, speed 1-4 m/s	7
+941	B1	test/OOD	Саффорд +25°C	Tartagal +11°C	Saffford +25°C	2
+942	B1	test/OOD	Кларендон Хилс +22°C	Pānchla +28°C	Clarendon Hills is 22°C.	3
+943	B1	test/OOD	Тихуана +17°C	West Haven +22°C Ogden +20°C	Tijuana is +17°C.	2
+944	B1	test/OOD	Примо Тапия +17°C	Clinton +23°C Payson +20°C	Prime of Tapia +17°C	3
+945	B1	test/OOD	Менифи +17°C	Riverton +19°C	Manifi +17°C	2
+946	B1	test/OOD	Биджар +21°C	Al Manqaf +42°C	Biggar +21°C	2
+947	B1	test/OOD	Сарагоса +28°C	Aiquile +11°C	Zaragoza +28°C	2
+948	B1	test/OOD	Мэйвуд +21°C	Raghudebbati +28°C	Maywood is 21°C.	2
+949	B1	test/OOD	Джонгиех +39°C	Mubārak al Kabīr +40°C	In the jungle +39°C	2
+950	B1	test/OOD	Гриффит +22°C	Memāri +29°C	The graphite is +22°C.	2
+951	B1	test/OOD	Фортуна Футхилс +29°C	Midvale +22°C	Fortuna Foothills is +29°C.	3
+952	B1	test/OOD	+32 ... +37 °C	+32 ... +36 °C	+32 ... +37 °C	4
+953	B1	test/OOD	+39 ... +45 °C	+37 ... +42 °C	+39 ... +45 °C	4
+954	B1	test/OOD	+23 ... +30 °C	+28 ... +30 °C	+23 ... +30 °C	4
+955	B1	test/OOD	+24 ... +28 °C	+19 ... +20 °C	+24 ... +28 °C	4
+956	B1	test/OOD	Росарито +17°C	Smithfield +17°C	Rosarito is +17°C	2
+957	B1	test/OOD	+37 ... +41 °C	+28 ... +29 °C	+37 ... +41 °C	4
+958	B1	test/OOD	Ветер: слабый , восточный, скорость 3-6 м/сек	Wind: light breeze , southern, speed 7-11 km/h	Wind: weak, eastern, speed 3-6 m/s	7
+959	B1	test/OOD	Эстасьон Коауила +28°C	Millcreek +22°C	Coahuila railway station +28°C	3
+960	B1	test/OOD	Паскан +18°C	Ma‘şūmābād +18°C	Pascagnan is +18°C.	2
+961	B1	test/OOD	Гоцарх +27°C	Mehrān +33°C	Gozarh +27°C	2
+962	B1	test/OOD	Рахимах +33°C	Mardin +26°C	The Rahims +33°C	2
+963	B1	test/OOD	Молалла +12°C	Albany +12°C Corvallis +11°C	Molla is +12°C.	2
+964	B1	test/OOD	Жаванруд +21°C	Al ‘Azīzīyah +43°C	Jawanrud +21°C	2
+965	B1	test/OOD	Газанджик +31°C	Karaj +25°C Baqubah +34°C	Gazandjik +31°C	2
+966	B1	test/OOD	Ромеовилл +21°C	Kharar +29°C	Romeoville is +21°C.	2
+967	B1	test/OOD	Вайни +24°C	Jodiya Bandar +30°C	Vineyards +24°C	2
+968	B1	test/OOD	Монмут +12°C	Monmouth +12°C	Monmouth is +12°C.	2
+969	B1	test/OOD	Гонабад +29°C	+31 ... +33 °C	Gonabad +29°C	2
+970	B1	test/OOD	Энтони +26°C	Colluma +3°C	Anthony is +26°C.	2
+971	B1	test/OOD	Уэстчестер +21°C	Sainthia +28°C	Westchester is +21°C.	2
+972	B1	test/OOD	Форт Блисс +27°C	Pilaya +9°C	Fort Bliss is +27°C.	3
+973	B1	test/OOD	Солнце: Восход Солнца 05:59, Заход Солнца 20:23.	The Sun: Sunrise 06:15, Sunset 20:28.	Sunrise at 05:59, sunset at 20:23.	7
+974	B1	test/OOD	Ассенсьон +23°C	Entre Ríos +9°C	Ascension is +23°C.	2
+975	B1	test/OOD	Азизиях +37°C	Shush +44°C	Asia is +37°C	2
+976	B1	test/OOD	Ким +19°C	Cliza +9°C	Kim +19°C	2
+977	B1	test/OOD	Ветер: слабый , западный, скорость 3-5 м/сек	Wind: gentle breeze , northwest, speed 14-18 km/h	Wind: weak, western, speed 3-5 m/s	7
+978	B1	test/OOD	Джолит +21°C	Pujali +28°C	Joliet is +21°C.	2
+979	B1	test/OOD	+21 ... +26 °C	+31 ... +37 °C	+21 ... +26 °C	4
+980	B1	test/OOD	Ветер: тихий , юго-западный, скорость 1-2 м/сек	Wind: gentle breeze , northern, speed 14-18 km/h	Wind: calm, southwest, speed 1-2 m/s	7
+981	B1	test/OOD	+27 ... +32 °C	+31 ... +37 °C	+27 ... +32 °C	4
+982	B1	test/OOD	Канон-Сити +15°C	Colquiri -1°C	Canon City +15°C	2
+983	B1	test/OOD	Ветер: умеренный , восточный, скорость 5-6 м/сек	Wind: moderate breeze , southwest, speed 22-25 km/h	Wind: moderate, eastern, speed 5-6 m/s	7
+984	B1	test/OOD	Борджер +28°C	Uyacti Hacienda +12°C	Borger is +28°C.	2
+985	B1	test/OOD	Кортес +17°C	Capinota +10°C	Courtes at +17°C	2
+986	B1	test/OOD	Сокорро +27°C	Vallegrande +9°C	Socorro +27°C	2
+987	B1	test/OOD	+40 ... +45 °C	+43 ... +46 °C	+40 ... +45 °C	4
+988	B1	test/OOD	Чам Чар +28°C	Ilam +31°C	Chams of Char +28°C	3
+989	B1	test/OOD	Камас +12°C	Salmon Creek +12°C	Camas is +12°C	2
+990	B1	test/OOD	Мидлотиан +22°C	Gobārdānga +28°C	Midlothian +22°C	2
+991	B1	test/OOD	Харк +33°C	Kumçatı +23°C	Hark +33°C	2
+992	B1	test/OOD	Гэллап +18°C	Chaunaca +5°C	Gallup is +18°C	2
+993	B1	test/OOD	Южная Голландия +22°C	Kālna +29°C	South Holland +22°C	3
+994	B1	test/OOD	Кадис +19°C	Robāţ Karīm +27°C	+19°C	2
+995	B1	test/OOD	Ветер: свежий , восточный, скорость 9-11 м/сек	Wind: fresh breeze , southwest, speed 25-32 km/h	Wind: fresh, eastern, speed 9-11 m/s	7
+996	B1	test/OOD	Ранчо Сан Диего +16°C	Kaysville +20°C	Rancho of San Diego +16°C	4
+997	B1	test/OOD	Ветер: тихий , северо-восточный, скорость 0-2 м/сек	Wind: light breeze , eastern, speed 7-11 km/h	Wind: calm, northeast, speed 0-2 m/s	7
+998	B1	test/OOD	Бендер-э-Генаве +34°C	Uludere +20°C Becuh +18°C Balveren +19°C	Bender-e-Geneva +34°C	2
+999	B1	test/OOD	Калексико +28°C	Riverton +21°C	It 's a classic . +28°C .	2
